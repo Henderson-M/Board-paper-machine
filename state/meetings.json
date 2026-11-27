@@ -97,7 +97,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-05-27T12:45:48Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-05-27T12:45:48Z",
     "papers": null,
@@ -235,7 +235,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T12:45:48Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-05-27T12:45:48Z",
     "papers": null,
@@ -2110,7 +2110,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T13:07:43Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-05-27T13:07:43Z",
     "papers": null,
@@ -3383,7 +3383,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-05-27T13:09:43Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-05-27T13:09:43Z",
     "papers": null,
@@ -4483,7 +4483,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -5078,7 +5078,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -5213,7 +5213,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -6563,7 +6563,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": "2026-11-12T13:27:00.181903+00:00",
@@ -7741,7 +7741,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -7850,7 +7850,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -8739,7 +8739,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -9357,7 +9357,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -10048,7 +10048,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -10274,7 +10274,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -10489,7 +10489,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -10542,16 +10542,22 @@
      "first_seen": "2026-11-27T10:29:24Z"
     }
    ],
-   "status": "papers_found",
+   "status": "analysed",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
-   "notes": "[2026-11-27] Pack detected (run-20261127-100313), analysis pending.",
-   "last_verified": "2026-11-23T13:12:00Z"
+   "notes": "[2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
+   "last_verified": "2026-11-23T13:12:00Z",
+   "summary_path": "summaries/RHW_2026-11-25.md",
+   "tier_counts": {
+    "lead": 2,
+    "watch": 7,
+    "foi": 2
+   }
   },
   {
    "id": "RNU:2026-07-29",
@@ -11550,7 +11556,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -11673,7 +11679,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -11781,7 +11787,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -11910,7 +11916,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -12272,7 +12278,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -12461,7 +12467,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -12586,7 +12592,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -15545,7 +15551,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -15694,7 +15700,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -16659,7 +16665,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -16800,7 +16806,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -17957,7 +17963,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -18087,7 +18093,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -18238,7 +18244,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -19782,7 +19788,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -20155,7 +20161,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -20650,7 +20656,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -20792,7 +20798,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -21198,7 +21204,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -21449,7 +21455,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -21589,7 +21595,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -21765,7 +21771,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-05-27T15:18:52Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -21935,7 +21941,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-05-27T15:18:52Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -22416,7 +22422,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-05-27T15:20:55Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -22609,7 +22615,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:20:55Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -22730,7 +22736,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-05-27T15:20:55Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -23311,16 +23317,22 @@
      "first_seen": "2026-11-27T10:29:24Z"
     }
    ],
-   "status": "papers_found",
+   "status": "analysed",
    "first_seen": "2026-05-27T15:20:55Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
-   "notes": "Detected via Playwright fallback (WebFetch was blocked). | [2026-11-27] Pack detected (run-20261127-100313), analysis pending.",
-   "last_verified": "2026-11-23T13:12:00Z"
+   "notes": "Detected via Playwright fallback (WebFetch was blocked). | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
+   "last_verified": "2026-11-23T13:12:00Z",
+   "summary_path": "summaries/RPY_2026-11-25.md",
+   "tier_counts": {
+    "lead": 3,
+    "watch": 7,
+    "foi": 3
+   }
   },
   {
    "id": "RR7:2026-05-27",
@@ -23440,7 +23452,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-05-27T15:20:55Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -24364,7 +24376,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T16:02:50Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -25345,7 +25357,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-05-27T16:02:50Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": null,
     "papers": "2026-11-10T17:51:31.308111+00:00",
@@ -25668,7 +25680,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-06-05T08:52:37Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-11-03T14:05:00Z",
     "papers": null,
@@ -25892,7 +25904,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-06-05T08:52:37Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-06-05T08:56:10Z",
     "papers": null,
@@ -27910,7 +27922,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-06-09T18:31:30",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-06-09T19:10:18",
     "papers": null,
@@ -28757,7 +28769,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-06-11T18:04:05.857911+00:00",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-06-11T18:09:11.460120+00:00",
     "papers": null,
@@ -29764,7 +29776,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-06-24T09:49:55Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-06-24T10:35:49Z",
     "papers": null,
@@ -30037,7 +30049,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-06-24T09:49:55Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-06-24T10:35:49Z",
     "papers": null,
@@ -30712,7 +30724,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-06-24T09:49:55Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-06-24T10:35:49Z",
     "papers": null,
@@ -30911,7 +30923,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-06-29T09:18:15Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-06-29T10:06:26Z",
     "papers": null,
@@ -31650,7 +31662,7 @@
    "status": "date_found",
    "pack_files": [],
    "first_seen": "2026-07-01T11:48:28Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-07-01T12:00:00Z",
     "papers": null,
@@ -33555,7 +33567,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-07-13T12:00:00Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-07-13T12:20:45Z",
     "papers": null,
@@ -33575,7 +33587,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-07-13T12:00:00Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-07-13T12:20:45Z",
     "papers": null,
@@ -33595,7 +33607,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-07-13T12:00:00Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-07-13T12:20:45Z",
     "papers": null,
@@ -33614,7 +33626,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-07-13T12:00:00Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-07-13T12:20:45Z",
     "papers": null,
@@ -34076,7 +34088,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-07-16T10:06:00Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-07-16T10:22:00Z",
     "papers": null,
@@ -34301,7 +34313,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-07-16T10:06:00Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-07-16T10:22:00Z",
     "papers": null,
@@ -34800,7 +34812,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-07-20T15:26:43Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-07-21T10:31:26Z",
     "papers": null,
@@ -35528,7 +35540,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-07-23T17:15:00Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-07-23T17:40:00Z",
     "papers": null,
@@ -36991,16 +37003,22 @@
      "kind": "pdf"
     }
    ],
-   "status": "papers_found",
+   "status": "analysed",
    "first_seen": "2026-08-03T12:00:00Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-08-03T15:55:00Z",
     "papers": null,
     "summary": null
    },
-   "notes": "[2026-08-03] detected via playwright; literal evidence: November 2026 calendar grid, Thursday column, day 26 cell labelled 'Board of Directors public meetings' | [2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending.",
-   "last_verified": "2026-11-23T13:35:36Z"
+   "notes": "[2026-08-03] detected via playwright; literal evidence: November 2026 calendar grid, Thursday column, day 26 cell labelled 'Board of Directors public meetings' | [2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
+   "last_verified": "2026-11-23T13:35:36Z",
+   "summary_path": "summaries/RAJ_2026-11-26.md",
+   "tier_counts": {
+    "lead": 7,
+    "watch": 2,
+    "foi": 2
+   }
   },
   {
    "id": "REM:2027-01-14",
@@ -37625,7 +37643,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-08-24T11:51:34Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-27T10:05:29Z",
    "alerts_sent": {
     "date": "2026-08-24T13:51:36Z",
@@ -37700,7 +37718,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-08-24T11:51:34Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-27T10:05:29Z",
    "alerts_sent": {
     "date": "2026-08-24T13:51:36Z",
@@ -38842,7 +38860,7 @@
    "source_url": "https://www.westlondon.nhs.uk/about-us/trust-board/board-meetings",
    "status": "date_found",
    "detected": "2026-09-10T08:25:34Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-27T10:05:29Z",
    "alerts_sent": {
     "date": "2026-09-10T22:01:10Z"
@@ -39076,7 +39094,7 @@
     }
    ],
    "first_seen": "2026-09-15T12:00:00Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-23T13:12:00Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
@@ -39179,7 +39197,7 @@
     }
    ],
    "first_seen": "2026-09-15T12:00:00Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-23T13:12:00Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
@@ -42743,16 +42761,22 @@
      "first_seen": "2026-11-27T10:29:24Z"
     }
    ],
-   "status": "papers_found",
+   "status": "analysed",
    "first_seen": "2026-09-28T19:27:11Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-09-28T20:53:13Z",
     "papers": null,
     "summary": null
    },
    "last_verified": "2026-11-23T13:35:36Z",
-   "notes": "[2026-09-28] detected via agent scan (run-20260928-201453); literal evidence: Upcoming Board meetings: Public Board – Thursday 26 November 2026 in person | [2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending."
+   "notes": "[2026-09-28] detected via agent scan (run-20260928-201453); literal evidence: Upcoming Board meetings: Public Board – Thursday 26 November 2026 in person | [2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
+   "summary_path": "summaries/RXY_2026-11-26.md",
+   "tier_counts": {
+    "lead": 4,
+    "watch": 8,
+    "foi": 2
+   }
   },
   {
    "id": "RMY:2026-10-01",
@@ -42998,7 +43022,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-10-01T14:09:36Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-10-01T20:02:58Z",
     "papers": null,
@@ -43152,7 +43176,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-10-01T14:57:25Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-10-01T20:02:58Z",
     "papers": null,
@@ -43192,7 +43216,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-10-05T09:27:48Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-10-05T11:29:13Z",
     "papers": null,
@@ -43459,7 +43483,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-10-08T11:29:41Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-10-08T11:55:36Z",
     "papers": null,
@@ -43595,7 +43619,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-10-18T10:58:59Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-27T10:05:29Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
@@ -43655,7 +43679,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-10-18T10:58:59Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-27T10:05:29Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
@@ -43913,7 +43937,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-10-20T14:39:47Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-23T13:12:00Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
@@ -44332,7 +44356,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-10-22T09:30:04Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-23T13:12:00Z",
    "alerts_sent": {
     "date": "2026-10-22T09:42:32Z",
@@ -44764,7 +44788,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-10-29T13:01:39Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-10-29T14:04:45Z",
     "papers": null,
@@ -44811,7 +44835,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-10-29T13:01:39Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-10-29T14:04:45Z",
     "papers": null,
@@ -44871,7 +44895,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-10-29T13:01:39Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-10-29T14:04:45Z",
     "papers": null,
@@ -45880,7 +45904,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-05T10:14:03Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "alerts_sent": {
     "date": "2026-11-05T16:39:46Z",
     "papers": null,
@@ -48670,7 +48694,7 @@
    ],
    "status": "analysed",
    "first_seen": "2026-11-27T10:29:24Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
     "date": null,
@@ -48707,7 +48731,7 @@
    ],
    "status": "papers_found",
    "first_seen": "2026-11-27T10:29:24Z",
-   "last_checked": "2026-11-27T16:27:57Z",
+   "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
     "date": null,
@@ -48785,6 +48809,75 @@
     "summary": null
    },
    "notes": "[2026-11-27] Detected via pack_next_meeting (run-20261127-100313); literal evidence: 15.  Date and time of next meeting – Thursday 28 January 2027 - 14:00 | date_source: pack",
+   "detected_method": "pack_next_meeting",
+   "_new_run": "run-20261127-100313"
+  },
+  {
+   "id": "RXY:2027-01-28",
+   "ods_code": "RXY",
+   "org_type": "trust",
+   "org_name": "Kent and Medway NHS and Social Care Partnership Trust",
+   "date": "2027-01-28",
+   "title": "Board meeting",
+   "source_url": "https://www.kentmedwaymentalhealth.nhs.uk/media/pirlgaqn/public-board-meeting-pack-261126-v4.pdf",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-11-27T16:31:51Z",
+   "last_checked": "2026-11-27T16:31:51Z",
+   "last_verified": "2026-11-27T16:31:51Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-11-27] Detected via pack_next_meeting (run-20261127-100313); literal evidence: Date of Next Meeting: Thursday, 28th January 2027 | date_source: pack",
+   "detected_method": "pack_next_meeting",
+   "_new_run": "run-20261127-100313"
+  },
+  {
+   "id": "RHW:2027-01-27",
+   "ods_code": "RHW",
+   "org_type": "trust",
+   "org_name": "Royal Berkshire NHS Foundation Trust",
+   "date": "2027-01-27",
+   "title": "Board meeting",
+   "source_url": "http://www.royalberkshire.nhs.uk/media/hzapl0pg/public-board-25-november-2026.pdf",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-11-27T16:31:51Z",
+   "last_checked": "2026-11-27T16:31:51Z",
+   "last_verified": "2026-11-27T16:31:51Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-11-27] Detected via pack_next_meeting (run-20261127-100313); literal evidence: 13 Date of Next Meeting: Wednesday 27 January 2027 at 09.00am | date_source: pack",
+   "detected_method": "pack_next_meeting",
+   "_new_run": "run-20261127-100313"
+  },
+  {
+   "id": "RPY:2027-03-24",
+   "ods_code": "RPY",
+   "org_type": "trust",
+   "org_name": "The Royal Marsden NHS Foundation Trust",
+   "date": "2027-03-24",
+   "title": "Board meeting",
+   "source_url": "https://www.royalmarsden.nhs.uk/sites/default/files/2026-11/Public%20Board%20Pack%2025%20November%202026%20FINAL.pdf",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-11-27T16:31:51Z",
+   "last_checked": "2026-11-27T16:31:51Z",
+   "last_verified": "2026-11-27T16:31:51Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-11-27] Detected via pack_next_meeting (run-20261127-100313); literal evidence: Date of next Public Board Meeting: 24 March 2027 | date_source: pack",
    "detected_method": "pack_next_meeting",
    "_new_run": "run-20261127-100313"
   }
@@ -49900,7 +49993,7 @@
    "error": "Four future dates (17 Jun / 5 Aug / 7 Oct / 2 Dec 2026) retracted as unverifiable - sourced from the dead 2018 board page and inconsistent with the trust's real Thursday, monthly, no-August pattern. Correction sent to Zoe."
   }
  ],
- "_last_full_scan": "2026-11-27T16:27:57Z",
+ "_last_full_scan": "2026-11-27T16:31:51Z",
  "_test_scan_note": "Initial test scan covered 3 orgs only: RAE, RFF, QOQ. Full scan covers all 296.",
  "_last_partial_scan": {
   "ts": "2026-08-06T09:58:24Z",
@@ -49908,7 +50001,7 @@
   "note": "packs-only sweep, window 2026-08-04..2026-08-16. 23 in-window meetings checked (11 already analysed on 3 Aug excluded by status). 9 distinct new packs detected and analysed across 11 meetings (RWW/RY2 share one group pack; RMP/RWJ share one joint pack). Watchlist: 8 orgs polled, 0 new packs. No packs yet for the 11-13 Aug meetings."
  },
  "_last_scan": {
-  "at": "2026-11-27T16:27:57Z",
+  "at": "2026-11-27T16:31:51Z",
   "run_id": "run-20261127-100313",
   "kind": "full sweep (dry-run)",
   "operator": "Henry"
