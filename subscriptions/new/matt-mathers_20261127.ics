@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RR7-2027-01-27@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Gateshead Health NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.gatesheadhealth.nhs.uk/wp-content/uploads/2026/11/Board-of-Directors-Part-1-November-2026.pdf
+URL:https://www.gatesheadhealth.nhs.uk/wp-content/uploads/2026/11/Board-of-Directors-Part-1-November-2026.pdf
+END:VEVENT
+END:VCALENDAR

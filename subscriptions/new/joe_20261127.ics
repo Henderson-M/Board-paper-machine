@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RH8-2027-01-27@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Royal Devon University Healthcare NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.royaldevon.nhs.uk/media/i0wfx2vx/rduh-board-of-directors-public-20261125-meeting-book-for-website.pdf
+URL:https://www.royaldevon.nhs.uk/media/i0wfx2vx/rduh-board-of-directors-public-20261125-meeting-book-for-website.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:RA9-2027-01-07@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Torbay and South Devon NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.torbayandsouthdevon.nhs.uk/about-us/board-meetings/
+URL:https://www.torbayandsouthdevon.nhs.uk/about-us/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RA9-2027-03-04@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Torbay and South Devon NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.torbayandsouthdevon.nhs.uk/about-us/board-meetings/
+URL:https://www.torbayandsouthdevon.nhs.uk/about-us/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RA9-2027-07-01@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Torbay and South Devon NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.torbayandsouthdevon.nhs.uk/about-us/board-meetings/
+URL:https://www.torbayandsouthdevon.nhs.uk/about-us/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RA9-2027-09-02@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Torbay and South Devon NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.torbayandsouthdevon.nhs.uk/about-us/board-meetings/
+URL:https://www.torbayandsouthdevon.nhs.uk/about-us/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RA9-2027-11-04@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Torbay and South Devon NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.torbayandsouthdevon.nhs.uk/about-us/board-meetings/
+URL:https://www.torbayandsouthdevon.nhs.uk/about-us/board-meetings/
+END:VEVENT
+END:VCALENDAR

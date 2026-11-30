@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RTK-2027-01-27@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Ashford and St Peter's Hospitals NHS Foundation Trust — Public Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.ashfordstpeters.nhs.uk/meetings
+URL:https://www.ashfordstpeters.nhs.uk/meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RXY-2027-01-28@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Kent and Medway NHS and Social Care Partnership Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kentmedwaymentalhealth.nhs.uk/media/pirlgaqn/public-board-meeting-pack-261126-v4.pdf
+URL:https://www.kentmedwaymentalhealth.nhs.uk/media/pirlgaqn/public-board-meeting-pack-261126-v4.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:RYD-2027-04-08@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:South East Coast Ambulance Service NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.secamb.nhs.uk/what-we-do/about-us/trust-board-meeting-dates-and-papers/
+URL:https://www.secamb.nhs.uk/what-we-do/about-us/trust-board-meeting-dates-and-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RYD-2027-06-03@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:South East Coast Ambulance Service NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.secamb.nhs.uk/what-we-do/about-us/trust-board-meeting-dates-and-papers/
+URL:https://www.secamb.nhs.uk/what-we-do/about-us/trust-board-meeting-dates-and-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RYD-2027-08-05@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:South East Coast Ambulance Service NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.secamb.nhs.uk/what-we-do/about-us/trust-board-meeting-dates-and-papers/
+URL:https://www.secamb.nhs.uk/what-we-do/about-us/trust-board-meeting-dates-and-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RYD-2027-10-07@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:South East Coast Ambulance Service NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.secamb.nhs.uk/what-we-do/about-us/trust-board-meeting-dates-and-papers/
+URL:https://www.secamb.nhs.uk/what-we-do/about-us/trust-board-meeting-dates-and-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RX2-2026-12-17@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Sussex Partnership NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+URL:https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RX2-2027-04-08@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Sussex Partnership NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+URL:https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RX2-2027-06-24@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Sussex Partnership NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+URL:https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RX2-2027-08-12@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Sussex Partnership NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+URL:https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RX2-2027-10-07@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Sussex Partnership NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+URL:https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RX2-2027-12-09@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Sussex Partnership NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+URL:https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RX2-2028-02-10@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:Sussex Partnership NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+URL:https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings
+END:VEVENT
+END:VCALENDAR

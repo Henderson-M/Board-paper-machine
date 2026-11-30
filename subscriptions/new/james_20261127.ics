@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RGP-2027-06-02@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:James Paget University Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RGP-2027-08-04@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:James Paget University Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RGP-2027-10-06@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:James Paget University Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RGP-2027-12-01@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:James Paget University Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RM1-2027-06-02@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Norfolk and Norwich University Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RM1-2027-08-04@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Norfolk and Norwich University Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RM1-2027-10-06@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Norfolk and Norwich University Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RM1-2027-12-01@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Norfolk and Norwich University Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RCX-2027-06-02@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:The Queen Elizabeth Hospital King's Lynn NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RCX-2027-08-04@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:The Queen Elizabeth Hospital King's Lynn NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RCX-2027-10-06@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:The Queen Elizabeth Hospital King's Lynn NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RCX-2027-12-01@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:The Queen Elizabeth Hospital King's Lynn NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RGR-2027-01-29@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:West Suffolk NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.wsh.nhs.uk/asset-library/trust-board-meeting-pack-27-november-20261.pdf
+URL:https://www.wsh.nhs.uk/asset-library/trust-board-meeting-pack-27-november-20261.pdf
+END:VEVENT
+END:VCALENDAR

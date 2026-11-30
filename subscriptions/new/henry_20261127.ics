@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RXE-2027-01-28@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Rotherham Doncaster and South Humber NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.rdash.nhs.uk/wp-content/uploads/2026/11/Board-of-Directors-26.11.2026-Agenda-Pack-A-v2.pdf
+URL:https://www.rdash.nhs.uk/wp-content/uploads/2026/11/Board-of-Directors-26.11.2026-Agenda-Pack-A-v2.pdf
+END:VEVENT
+END:VCALENDAR

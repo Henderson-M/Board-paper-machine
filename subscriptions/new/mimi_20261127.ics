@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RTH-2027-01-20@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Oxford University Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+URL:https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RTH-2027-03-10@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Oxford University Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+URL:https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RTH-2027-05-12@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Oxford University Hospitals NHS Foundation Trust — Trust Board
+DESCRIPTION:Detected by Board paper machine. Source: https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+URL:https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RTH-2027-07-14@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Oxford University Hospitals NHS Foundation Trust — Trust Board
+DESCRIPTION:Detected by Board paper machine. Source: https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+URL:https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RTH-2027-09-08@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Oxford University Hospitals NHS Foundation Trust — Trust Board
+DESCRIPTION:Detected by Board paper machine. Source: https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+URL:https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RTH-2027-11-10@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Oxford University Hospitals NHS Foundation Trust — Trust Board
+DESCRIPTION:Detected by Board paper machine. Source: https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+URL:https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RTH-2028-01-19@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Oxford University Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+URL:https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RTH-2028-03-08@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:Oxford University Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+URL:https://www.ouh.nhs.uk/about/trust-board/meetings-and-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RHW-2027-01-27@board-paper-machine.hsj
+DTSTAMP:20261130T100657Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Royal Berkshire NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: http://www.royalberkshire.nhs.uk/media/hzapl0pg/public-board-25-november-2026.pdf
+URL:http://www.royalberkshire.nhs.uk/media/hzapl0pg/public-board-25-november-2026.pdf
+END:VEVENT
+END:VCALENDAR

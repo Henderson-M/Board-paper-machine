@@ -1,0 +1,40 @@
+[
+ {
+  "id": "withdrawn:alison",
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[Board paper machine] 1 meeting(s) withdrawn — please delete from your calendar",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261127_alison_withdrawn.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/withdrawn/alison_20261127.ics"
+  ],
+  "_meeting_ids": [
+   "RX2:2026-12-10"
+  ]
+ },
+ {
+  "id": "withdrawn:caitlin",
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[Board paper machine] 1 meeting(s) withdrawn — please delete from your calendar",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261127_caitlin_withdrawn.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/withdrawn/caitlin_20261127.ics"
+  ],
+  "_meeting_ids": [
+   "RLT:2026-11-30"
+  ]
+ },
+ {
+  "id": "withdrawn:emily",
+  "to": "emily.townsend@hsj.co.uk",
+  "subject": "[Board paper machine] 3 meeting(s) withdrawn — please delete from your calendar",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261127_emily_withdrawn.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/withdrawn/emily_20261127.ics"
+  ],
+  "_meeting_ids": [
+   "RWR:2026-12-17",
+   "RWR:2027-02-25",
+   "S1Y5D:2026-12-18"
+  ]
+ }
+]

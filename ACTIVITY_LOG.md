@@ -1,3 +1,44 @@
+## 2026-11-27 to 2026-11-30: Full dry-run sweep - 62 packs ready to send (incl. the unsent 23 Nov backlog), nothing sent
+
+Henry asked for a full run on Fri 27 Nov. It hit the 5-hour session limit twice (Friday afternoon and
+Friday evening) and was finished on Mon 30 Nov. Nothing has been emailed and nothing has been pushed -
+the push is blocked in the session and has to be run by Henry (`git push origin main`).
+
+The 23 Nov run had also died at the limit with nothing sent and no log entry: 26 packs analysed, 3
+more summaries written but never committed, 10 packs unread, 9 dates and 3 withdrawals unsent. This
+run picked all of that up.
+
+**Scan (27 Nov):** fetched origin first (level). `prescan.py` resolved 151 of 239 orgs; twelve
+Sonnet agents read the other 87 pages (never more than six at once). Papers pages for all 82
+in-window meetings were read deterministically first; the watchlist poll found RDaSH and Gateshead
+packs whose meetings were not in state at all.
+
+**Dates:** 62 date alerts drafted (new 2027/28 lists for Torbay, Norfolk and Waveney group, Oxford
+University Hospitals, Sussex Partnership, SECAmb, plus next-meeting dates read from packs).
+Retracted: Sussex Partnership 10 Dec (page now says 17 Dec), Central East ICB 18 Dec (page now says
+"Future meeting dates: TBC"), Oxford 27 Jan and 24 Mar 2027 (page lists 20 Jan and 10 Mar; never
+alerted). Withdrawal alerts drafted for Alison, Emily and Caitlin, including the three left over
+from 23 Nov.
+
+**Packs:** 32 analysed this run on Fable (three at a time), 3 recovered from 23 Nov, 27 already
+analysed on 23 Nov - 62 packs, 69 papers alerts. South West Yorkshire Partnership and the
+Devon/Cornwall ICB files refuse local downloads but came through WebFetch. Cheshire and Wirral 25 Nov
+returns 403 on every route - Zoe gets a "found but could not read" alert instead of a summary.
+
+**Not recorded / needs a human:** Barnsley's page prints "Thursday 7 January 2026" and "Thursday
+4 March 2026" (look like 2027 typos; 4 March left in place, 7 January not recorded). SWYPFT's
+1 Dec agenda prints the next meeting as "Tuesday 26 January 2026" - parked. Norfolk and Suffolk ICB
+16 Dec is not on the ICB's (stale) dates page - left in place. Mid Yorkshire's page shows
+"Thursday 14 January" with no year - not recorded. Salisbury's "10 Nov" was the BSW group board of
+5 Nov, already alerted. WMAS 25 Nov has an agenda web page only, no papers. Frimley 6 Nov still
+unreadable. Lancashire Teaching's 3 Dec pack has its finance and performance papers "to follow".
+Gloucestershire Health and Care's summary is from the first version of the pack; a v2 has replaced it.
+Aged out with no papers: Clatterbridge 4 Nov, Blackpool 5 Nov.
+
+**To send:** manifests `dates_`, `papers_`, `withdraw_`, `unreadable_` and `runreport_manifest_20261127.json`
+(84 emails, checked with `send_batch.py --dry-run`). `alerts_sent` is null on all of them. The scan
+is three days old, so anything published since Friday is not in it.
+
 ## 2026-11-19 (live send): All 22 emails sent - 0 failures
 
 Henry approved the send after the push (the push had to be run from his own terminal; the session safety check refused it). Re-fetched origin first (0 ahead/behind, nothing already alerted by anyone else), then sent via `send_batch.py`: 6 date alerts, 15 papers alerts and the operator run report to Henry, 22/22 ok (`send_results_20261119.json`). `alerts_sent.date` and `alerts_sent.papers` stamped from the ok:true rows only. The "needs a human check" items went to Henry in the run report; the individual correspondents were NOT separately told.
