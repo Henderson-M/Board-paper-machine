@@ -1,3 +1,11 @@
+## 2026-11-30: Live send of the 27-30 Nov batch - 84/84 emails delivered
+
+Henry approved the send. Fetched origin first (9 ahead / 0 behind) and checked that none of the meetings had
+already been alerted on the remote. All 84 emails went: 10 date emails, 69 papers emails (62 packs), 3 withdrawal
+emails, 1 unreadable-pack email (Cheshire and Wirral, to Zoe) and the run report to Henry. No failures.
+alerts_sent stamped from the send results only: 55 meetings for dates, 72 for papers, 5 for withdrawals.
+Still not pushed - Henry needs to run `git push origin main` so colleagues' runs see this state.
+
 ## 2026-11-27 to 2026-11-30: Full dry-run sweep - 62 packs ready to send (incl. the unsent 23 Nov backlog), nothing sent
 
 Henry asked for a full run on Fri 27 Nov. It hit the 5-hour session limit twice (Friday afternoon and

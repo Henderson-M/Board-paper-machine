@@ -100,7 +100,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-05-27T12:45:48Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -1817,7 +1817,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": "2026-05-27T13:07:43Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -2242,7 +2242,8 @@
    "alerts_sent": {
     "date": "2026-05-27T13:07:43Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-11-30T11:36:17Z"
    },
    "notes": "[2026-11-27] Retracted (run-20261127-100313): the trust's board meetings page no longer lists 10 December; it now reads \"Our next Board meeting in public: Thursday 17 December 2026: 10.00 - 13.00, Portland House, Worthing\". 17 December recorded as a new date.",
    "last_verified": "2026-11-23T13:12:00Z",
@@ -2717,7 +2718,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": "2026-05-27T13:09:43Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -3386,7 +3387,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-05-27T13:09:43Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -4582,7 +4583,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -4748,7 +4749,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is. Joint board with RL4: one pack, one summary (copy of RL4).",
@@ -4951,7 +4952,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -5216,7 +5217,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -5886,7 +5887,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -6071,7 +6072,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -6410,7 +6411,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -7154,7 +7155,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -7859,7 +7860,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -8551,7 +8552,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -8748,7 +8749,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack analysed by the 23 Nov run from the first version of the combined papers (recovered by run-20261127-100313). The trust has since replaced it with a \"v2\" file, which has NOT been re-read. DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -9811,7 +9812,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -9932,7 +9933,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -10553,7 +10554,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -10669,7 +10670,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -11092,7 +11093,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -12287,7 +12288,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -12818,7 +12819,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -13609,7 +13610,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is. Joint board with QJM: one pack, one summary (copy of QJM).",
@@ -13733,7 +13734,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -13851,7 +13852,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is. Joint board with QJM: one pack, one summary (copy of QJM).",
@@ -13973,7 +13974,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -14089,7 +14090,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is. Joint board with QOC: one pack, one summary (copy of QOC).",
@@ -14845,7 +14846,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -15461,7 +15462,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -15566,7 +15567,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -15715,7 +15716,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Joint board with QJK: one pack, one summary (copy). | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -16098,7 +16099,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -16341,7 +16342,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is. Joint board with QUY: one pack, one summary (copy of QUY).",
@@ -16463,7 +16464,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -16821,7 +16822,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -18108,7 +18109,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Joint board with RCX: one pack, one summary (copy). | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -18265,7 +18266,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -18633,7 +18634,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -18748,7 +18749,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -19815,7 +19816,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -20684,7 +20685,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -21629,7 +21630,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -21805,7 +21806,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "NWUHG Group Board — joint with the other 2 trusts in the group. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Joint board with RCX: one pack, one summary (copy). | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -21981,7 +21982,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "NWUHG Group Board — joint with the other 2 trusts in the group. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -22468,7 +22469,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked). | [2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -22782,7 +22783,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked). | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -23365,7 +23366,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked). | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -23498,7 +23499,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked). | [2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -25841,7 +25842,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": "2026-06-05T08:56:10Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -25951,7 +25952,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-06-05T08:56:10Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -27975,7 +27976,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-06-09T19:10:18",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -28828,7 +28829,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-06-11T18:09:11.460120+00:00",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "last_verified": "2026-11-23T13:12:00Z",
@@ -30114,7 +30115,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-06-24T10:35:49Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -30795,7 +30796,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-06-24T10:35:49Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -33622,7 +33623,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": "2026-07-13T12:20:45Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13 | [2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -34172,7 +34173,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-07-16T10:22:00Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Joint board with RLT: one pack, one summary (copy). | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -34902,7 +34903,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-07-21T10:31:26Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "detection": {
@@ -35636,7 +35637,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-07-23T17:40:00Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack analysed by the 23 Nov run (summary written after its last checkpoint; recovered and committed by run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -37101,7 +37102,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-08-03T15:55:00Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-08-03] detected via playwright; literal evidence: November 2026 calendar grid, Thursday column, day 26 cell labelled 'Board of Directors public meetings' | [2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -39191,7 +39192,7 @@
    "last_verified": "2026-11-23T13:12:00Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "detected 2026-09-15 | [2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -42118,7 +42119,8 @@
    "alerts_sent": {
     "date": "2026-09-17T17:53:09Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-11-30T11:36:17Z"
    },
    "notes": "detected 2026-09-17 (run-20260917-162940): literal: '18 December 2026, Venue TBC'; 18 Dec 2026 is a Friday, matches the published cadence | [2026-11-27] Retracted (run-20261127-100313): 18 December is no longer on the ICB's board dates page, which now reads \"Next board meeting Date - Friday 4 December 2026\" and \"Future meeting dates: TBC\".",
    "date_review": null,
@@ -42859,7 +42861,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-09-28T20:53:13Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "last_verified": "2026-11-23T13:35:36Z",
@@ -43118,7 +43120,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-10-01T20:02:58Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "last_verified": "2026-11-23T13:12:00Z",
@@ -43272,7 +43274,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-10-01T20:02:58Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "last_verified": "2026-10-01T14:57:25Z",
@@ -43956,7 +43958,7 @@
    "last_verified": "2026-11-19T10:57:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-10-20] detected via prescan (run-20261020-153121); literal evidence: 'Nov 19 Group Board Meeting Event date and time: 19 November 2026, 9.30am-1.00pm'. Replaces 12 Nov, no longer on the page. | [2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -43984,7 +43986,7 @@
    "last_verified": "2026-11-19T10:57:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-10-20] detected via prescan (run-20261020-153121); literal evidence: 'Nov 19 Group Board Meeting Event date and time: 19 November 2026, 9.30am-1.00pm'. Replaces 12 Nov, no longer on the page. | [2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is. Joint board with REM: one pack, one summary (copy of REM).",
@@ -44040,7 +44042,7 @@
    "last_verified": "2026-11-23T13:12:00Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-10-20] date_source: pack. 22 Oct pack agenda p.1: 'Date and time of the next meeting Thursday 26th November 2026 at 2:00pm'. | [2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-27] Pack analysed by the 23 Nov run (summary written after its last checkpoint; recovered and committed by run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -44459,7 +44461,7 @@
    "last_verified": "2026-11-23T13:12:00Z",
    "alerts_sent": {
     "date": "2026-10-22T09:42:32Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-10-22] date_source: pack. 27 Oct pack agenda item 16 (pp.4-5): 'The next Trust Board meeting held in public will be held on 1 December 2026'. Not on the schedule page, so Step 5b will report it unverifiable, not contradicted. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -44937,7 +44939,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "alerts_sent": {
     "date": "2026-10-29T14:04:45Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "Literal on trust-board page list ('26 November 2026 / 4 February 2027 / 25 March 2027'). schedule_url corrected to this page this run. Detected 2026-10-29 (run-20261029-124159). | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -45203,7 +45205,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": "2026-11-03T14:05:00Z",
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-02] run-20261102-105043: Oct 2026 board pack agenda item 20: '9:30am on Thursday 26 November 2026' | date_source: pack | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -45800,7 +45802,8 @@
    "alerts_sent": {
     "date": "2026-11-05T16:39:46Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-11-30T11:36:17Z"
    },
    "notes": "[2026-11-23] Retracted (run-20261123-130926): not a meeting: the page says 'The Joint Board will next meet on Wednesday 2 December 2026'; Monday 30 November is the deadline to register to attend",
    "last_verified": "2026-11-23T13:12:00Z",
@@ -46087,7 +46090,8 @@
    "alerts_sent": {
     "date": "2026-11-05T16:39:46Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-11-30T11:36:17Z"
    },
    "notes": "[2026-11-23] Retracted (run-20261123-130926): the trust's 2026/27 table lists 17 December as a Private meeting, not a public board",
    "_prev_status": "date_found",
@@ -46109,7 +46113,8 @@
    "alerts_sent": {
     "date": "2026-11-05T16:39:46Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-11-30T11:36:17Z"
    },
    "notes": "[2026-11-23] Retracted (run-20261123-130926): the trust's 2026/27 table lists 25 February as a Private meeting, not a public board",
    "_prev_status": "date_found",
@@ -47654,7 +47659,7 @@
    "last_checked": "2026-11-23T13:35:36Z",
    "last_verified": "2026-11-23T13:35:36Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -47677,7 +47682,7 @@
    "last_checked": "2026-11-23T13:35:36Z",
    "last_verified": "2026-11-23T13:35:36Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -47707,7 +47712,7 @@
    "last_verified": "2026-11-23T13:35:36Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-23] Detected via prescan_literal (run-20261123-130926); literal evidence: Upcoming Board meetings Next meeting 25 November 2026 | [2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -47731,7 +47736,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "last_verified": "2026-11-23T14:10:21Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -47754,7 +47759,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "last_verified": "2026-11-23T14:10:21Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -47777,7 +47782,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "last_verified": "2026-11-23T14:10:21Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -47800,7 +47805,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "last_verified": "2026-11-23T14:10:21Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -47823,7 +47828,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "last_verified": "2026-11-23T14:10:21Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -47846,7 +47851,7 @@
    "last_checked": "2026-11-23T14:10:21Z",
    "last_verified": "2026-11-23T14:10:21Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -47869,7 +47874,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -47892,7 +47897,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -47915,7 +47920,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -47938,7 +47943,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -47961,7 +47966,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -47984,7 +47989,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48007,7 +48012,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48030,7 +48035,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48053,7 +48058,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48076,7 +48081,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48099,7 +48104,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48122,7 +48127,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48145,7 +48150,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48168,7 +48173,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48191,7 +48196,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48214,7 +48219,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48237,7 +48242,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48260,7 +48265,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48283,7 +48288,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48306,7 +48311,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48329,7 +48334,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48352,7 +48357,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48375,7 +48380,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48398,7 +48403,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48421,7 +48426,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48444,7 +48449,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48467,7 +48472,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48490,7 +48495,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48513,7 +48518,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48536,7 +48541,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48559,7 +48564,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48582,7 +48587,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48605,7 +48610,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48628,7 +48633,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48651,7 +48656,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48674,7 +48679,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48697,7 +48702,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48720,7 +48725,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48743,7 +48748,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48766,7 +48771,7 @@
    "last_checked": "2026-11-27T10:29:24Z",
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48803,7 +48808,7 @@
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Detected via pack_cover (run-20261127-100313); literal evidence: meeting date read from the pack cover; pack found by watchlist poll (new file vs known_files); meeting date read from pack cover; no prior state entry | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -48840,7 +48845,7 @@
    "last_verified": "2026-11-27T10:29:24Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
    "notes": "[2026-11-27] Detected via pack_cover (run-20261127-100313); literal evidence: meeting date read from the pack cover; pack found by watchlist poll (new file vs known_files); meeting date read from pack cover; no prior state entry | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
@@ -48892,7 +48897,7 @@
    "last_checked": "2026-11-27T16:23:22Z",
    "last_verified": "2026-11-27T16:23:22Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48915,7 +48920,7 @@
    "last_checked": "2026-11-27T16:27:57Z",
    "last_verified": "2026-11-27T16:27:57Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48938,7 +48943,7 @@
    "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-27T16:31:51Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48961,7 +48966,7 @@
    "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-27T16:31:51Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -48984,7 +48989,7 @@
    "last_checked": "2026-11-27T16:31:51Z",
    "last_verified": "2026-11-27T16:31:51Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -49007,7 +49012,7 @@
    "last_checked": "2026-11-27T16:35:15Z",
    "last_verified": "2026-11-27T16:35:15Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
@@ -49030,7 +49035,7 @@
    "last_checked": "2026-11-30T10:06:38Z",
    "last_verified": "2026-11-30T10:06:38Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
