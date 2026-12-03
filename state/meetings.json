@@ -242,7 +242,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "QOQ:2026-07-15",
@@ -815,14 +815,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T12:45:48Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "QOQ:2027-03-17",
@@ -835,14 +835,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T12:45:48Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RPA:2026-07-01",
@@ -2117,7 +2117,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RX2:2026-06-18",
@@ -2398,7 +2398,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RXX:2026-07-08",
@@ -2472,7 +2472,7 @@
     "summary": null
    },
    "notes": " | [2026-11-03] Verified: site back up after 2-Nov HTTP 500 outage; page lists 'Public Board Meeting: 8 Dec 2026, 14:00-16:30'.",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RYY:2026-07-15",
@@ -3639,7 +3639,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RP7:2027-02-11",
@@ -4176,7 +4176,7 @@
     "first_date_alert": "2026-05-27T13:09:43Z"
    },
    "notes": "Joint with UH Northamptonshire (RNQ/RNS) — shared 'Boards in Common' meetings. Worth a cluster_id. | [2026-08-17] Retracted by full re-verification: not present on the org's schedule page. Page lists: 2026-09-03. | [2026-10-18] REINSTATED: the schedule page now literally lists 'Thursday 10 December 2026 9.30am Cumulus Room, Leicester Diabetes Centre, Leicester General Hospital'. It was withdrawn on 2026-08-17 when the page showed only 3 Sep; re-alerted as a new date this run.",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RX1:2026-07-09",
@@ -4491,7 +4491,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "R1A:2026-07-16",
@@ -5086,7 +5086,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RLT:2026-06-03",
@@ -6174,14 +6174,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RCF:2027-03-04",
@@ -7755,7 +7755,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RGR:2026-06-05",
@@ -9255,14 +9255,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RAN:2027-05-06",
@@ -9275,14 +9275,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RP4:2026-06-18",
@@ -9444,7 +9444,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RRU:2027-03-11",
@@ -9617,7 +9617,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RWK:2026-07-23",
@@ -10200,7 +10200,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "R1C:2027-02-09",
@@ -11243,7 +11243,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RW1:2027-02-09",
@@ -11570,7 +11570,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RMP:2027-02-04",
@@ -11930,7 +11930,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RWJ:2027-02-04",
@@ -12501,7 +12501,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -12509,7 +12509,7 @@
    },
    "notes": null,
    "_previous_source_url": "https://whh.nhs.uk/about-us/how-we-work/board-meetings-and-papers/",
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RY2:2026-06-03",
@@ -12626,7 +12626,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -12634,7 +12634,7 @@
    },
    "notes": null,
    "_previous_source_url": "https://bridgewater.nhs.uk/about-us/how-we-work/board-meetings-and-papers/",
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RX8:2026-07-24",
@@ -13530,7 +13530,7 @@
    "source_url": "https://blackcountry.icb.nhs.uk/about-us/how-we-make-decisions",
    "papers_url": null,
    "pack_files": [],
-   "status": "date_found",
+   "status": "retracted",
    "first_seen": "2026-05-27T14:16:11Z",
    "last_checked": "2026-09-21T14:27:13Z",
    "alerts_sent": {
@@ -13538,7 +13538,12 @@
     "papers": null,
     "summary": null
    },
-   "notes": null
+   "notes": " | [2026-12-03] Retracted (run-20261203-104047): Not a real date: the papers table lists \"08 December 2025\"; there is no 8 December 2026 entry.",
+   "date_review": {
+    "reviewed": "2026-12-03T13:37:11Z",
+    "verdict": "retracted",
+    "reason_plain": "Not a real date: the papers table lists \"08 December 2025\"; there is no 8 December 2026 entry."
+   }
   },
   {
    "id": "QJ2:2026-07-16",
@@ -15590,14 +15595,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "QJK:2027-03-25",
@@ -15610,14 +15615,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "QT6:2026-07-30",
@@ -15739,14 +15744,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "QT6:2027-03-25",
@@ -15759,14 +15764,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RXY:2026-05-28",
@@ -16118,7 +16123,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -16138,7 +16143,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
@@ -17443,14 +17448,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "REF:2027-03-07",
@@ -17613,7 +17618,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RJE:2027-02-10",
@@ -17730,7 +17735,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RJR:2026-07-21",
@@ -17853,14 +17858,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RJR:2027-03-23",
@@ -17873,14 +17878,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T15:02:01Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RK5:2026-06-04",
@@ -17983,7 +17988,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RM1:2026-06-03",
@@ -19083,7 +19088,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RWP:2026-06-09",
@@ -19258,7 +19263,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RWV:2026-07-21",
@@ -20978,7 +20983,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RXW:2027-02-11",
@@ -21243,7 +21248,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RYE:2026-06-03",
@@ -21494,7 +21499,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RYW:2027-02-04",
@@ -22133,7 +22138,7 @@
     "summary": null
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked).",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "QPM:2026-06-18",
@@ -22237,7 +22242,7 @@
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked).",
    "_previous_source_url": "https://www.icnorthamptonshire.org.uk/icbboardmeetings/",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "QUY:2026-05-27",
@@ -25759,7 +25764,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RV5:2026-07-28",
@@ -25929,7 +25934,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RT1:2026-12-02",
@@ -27522,7 +27527,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "S0E4D:2026-07-15",
@@ -27744,7 +27749,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RY4:2027-02-09",
@@ -27871,14 +27876,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-06-09T18:31:30",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-06-09T19:10:18",
     "papers": null,
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RAN:2027-11-04",
@@ -27891,14 +27896,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-06-09T18:31:30",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-06-09T19:10:18",
     "papers": null,
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RMC:2026-07-30",
@@ -29086,7 +29091,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RJ7:2026-07-09",
@@ -29769,7 +29774,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "R1L:2026-08-05",
@@ -29859,14 +29864,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-06-24T09:49:55Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-06-24T10:35:49Z",
     "papers": null,
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RJ8:2026-07-01",
@@ -30474,7 +30479,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RTQ:2026-09-10",
@@ -31743,7 +31748,8 @@
     "papers": null,
     "summary": null
    },
-   "id": "RQW:2026-12-03"
+   "id": "RQW:2026-12-03",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "ods_code": "RQW",
@@ -33669,7 +33675,7 @@
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RMY:2026-12-03",
@@ -33688,7 +33694,8 @@
     "papers": null,
     "summary": null
    },
-   "notes": "detected in full sweep 2026-07-13"
+   "notes": "detected in full sweep 2026-07-13",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RW5:2026-12-03",
@@ -34931,7 +34938,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-07-20T15:26:43Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-07-21T10:31:26Z",
     "papers": null,
@@ -34942,7 +34949,7 @@
     "verified_via": "pdf_text",
     "literal_source_verified": true
    },
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RWR:2027-03-24",
@@ -34955,7 +34962,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-07-20T15:26:43Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-07-21T10:31:26Z",
     "papers": null,
@@ -34966,7 +34973,7 @@
     "verified_via": "pdf_text",
     "literal_source_verified": true
    },
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RBQ:2026-09-17",
@@ -35667,7 +35674,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-08T11:21:37Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RYF:2027-01-04",
@@ -36006,14 +36013,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-07-27T12:00:00Z",
-   "last_checked": "2026-11-16T10:55:00Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-07-27T12:20:00Z",
     "papers": null,
     "summary": null
    },
    "notes": "[2026-07-21] Own page now carries historic dates only - should be repointed to the UHL group board page. | [2026-07-13] lhch.nhs.uk scan_url only shows past group dates (15 Jan, 12 Mar 2026). LHCH board now sits at NHS University Hospitals of Liverpool Group level - forthcoming group board 16 Jul 2026 confirmed via uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings (Playwright). Bimonthly; Sep/Nov 2026 + Jan/Mar 2027 expected but exact dates not yet published. Recommend switching scan_url to the UHL group board page.",
-   "last_verified": "2026-10-08T11:21:37Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RBQ:2027-03-11",
@@ -36026,14 +36033,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-07-27T12:00:00Z",
-   "last_checked": "2026-11-16T10:55:00Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-07-27T12:20:00Z",
     "papers": null,
     "summary": null
    },
    "notes": "[2026-07-21] Own page now carries historic dates only - should be repointed to the UHL group board page. | [2026-07-13] lhch.nhs.uk scan_url only shows past group dates (15 Jan, 12 Mar 2026). LHCH board now sits at NHS University Hospitals of Liverpool Group level - forthcoming group board 16 Jul 2026 confirmed via uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings (Playwright). Bimonthly; Sep/Nov 2026 + Jan/Mar 2027 expected but exact dates not yet published. Recommend switching scan_url to the UHL group board page.",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RTQ:2026-10-01",
@@ -37125,14 +37132,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-08-03T12:00:00Z",
-   "last_checked": "2026-11-16T10:55:00Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-08-03T15:55:00Z",
     "papers": null,
     "summary": null
    },
    "notes": "[2026-08-03] detected via deterministic; literal evidence: Jan 14 Group Board Meeting Event date and time: 14 January 2027, 9.30am-1.00pm",
-   "last_verified": "2026-10-08T11:21:37Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RAJ:2027-01-28",
@@ -37145,14 +37152,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-08-03T12:00:00Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-08-03T15:55:00Z",
     "papers": null,
     "summary": null
    },
    "notes": "[2026-08-03] detected via playwright; literal evidence: January 2027 calendar grid, Thursday column, day 28 cell labelled 'Board of Directors public meetings'",
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RY7:2027-02-03",
@@ -37205,14 +37212,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-08-03T12:00:00Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-08-03T15:55:00Z",
     "papers": null,
     "summary": null
    },
    "notes": "[2026-08-03] detected via playwright; literal evidence: March 2027 calendar grid, Thursday column, day 25 cell labelled 'Board of Directors public meetings'",
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "QYG:2026-07-30",
@@ -37490,14 +37497,14 @@
    "source_url": "https://royalcornwallhospitals.nhs.uk/organisation/board-meetings/",
    "status": "date_found",
    "first_seen": "2026-08-17T16:00:00Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-08-17T16:00:00Z",
     "papers": null,
     "summary": null
    },
    "notes": "[2026-08-17] Corrects the retracted REF:2027-03-07. Page reads 'Thursday 4 March 2027'.",
-   "last_verified": "2026-11-23T14:10:21Z"
+   "last_verified": "2026-12-03T13:37:11Z"
   },
   {
    "id": "RDY:2026-08-11",
@@ -37738,7 +37745,7 @@
    "status": "date_found",
    "first_seen": "2026-08-24T11:51:34Z",
    "last_checked": "2026-11-30T10:06:38Z",
-   "last_verified": "2026-11-27T10:05:29Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-08-24T13:51:36Z",
     "papers": null,
@@ -37812,8 +37819,8 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-08-24T11:51:34Z",
-   "last_checked": "2026-11-30T10:06:38Z",
-   "last_verified": "2026-11-27T10:05:29Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-08-24T13:51:36Z",
     "papers": null,
@@ -38955,7 +38962,7 @@
    "status": "date_found",
    "detected": "2026-09-10T08:25:34Z",
    "last_checked": "2026-11-30T10:06:38Z",
-   "last_verified": "2026-11-27T10:05:29Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-10T22:01:10Z"
    }
@@ -39123,7 +39130,7 @@
    "pack_files": [],
    "first_seen": "2026-09-15T12:00:00Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-15T12:00:00Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
     "papers": null,
@@ -39143,7 +39150,7 @@
    "pack_files": [],
    "first_seen": "2026-09-15T12:00:00Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-15T12:00:00Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
     "papers": null,
@@ -39163,7 +39170,7 @@
    "pack_files": [],
    "first_seen": "2026-09-15T12:00:00Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-15T12:00:00Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
     "papers": null,
@@ -39215,7 +39222,7 @@
    "pack_files": [],
    "first_seen": "2026-09-15T12:00:00Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-15T12:00:00Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
     "papers": null,
@@ -39235,7 +39242,7 @@
    "pack_files": [],
    "first_seen": "2026-09-15T12:00:00Z",
    "last_checked": "2026-09-21T14:27:13Z",
-   "last_verified": "2026-09-15T12:00:00Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
     "papers": null,
@@ -39332,7 +39339,7 @@
    "pack_files": [],
    "first_seen": "2026-09-15T12:00:00Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-15T12:00:00Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
     "papers": null,
@@ -39463,7 +39470,7 @@
    "pack_files": [],
    "first_seen": "2026-09-15T12:00:00Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-15T12:00:00Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
     "papers": null,
@@ -39483,7 +39490,7 @@
    "pack_files": [],
    "first_seen": "2026-09-15T12:00:00Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-15T12:00:00Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
     "papers": null,
@@ -39503,7 +39510,7 @@
    "pack_files": [],
    "first_seen": "2026-09-15T12:00:00Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-15T12:00:00Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
     "papers": null,
@@ -39608,7 +39615,7 @@
    "status": "date_found",
    "first_seen": "2026-09-17T15:59:44Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-17T15:59:44Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-17T17:53:09Z",
     "papers": null,
@@ -39630,7 +39637,7 @@
    "status": "date_found",
    "first_seen": "2026-09-17T15:59:44Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-17T15:59:44Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-17T17:53:09Z",
     "papers": null,
@@ -39652,7 +39659,7 @@
    "status": "date_found",
    "first_seen": "2026-09-17T15:59:44Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-17T15:59:44Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-17T17:53:09Z",
     "papers": null,
@@ -39674,7 +39681,7 @@
    "status": "date_found",
    "first_seen": "2026-09-17T15:59:44Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-17T15:59:44Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-17T17:53:09Z",
     "papers": null,
@@ -39696,7 +39703,7 @@
    "status": "date_found",
    "first_seen": "2026-09-17T15:59:44Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-17T15:59:44Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-17T17:53:09Z",
     "papers": null,
@@ -39718,7 +39725,7 @@
    "status": "date_found",
    "first_seen": "2026-09-17T15:59:44Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-17T15:59:44Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-17T17:53:09Z",
     "papers": null,
@@ -39828,7 +39835,7 @@
    "status": "date_found",
    "first_seen": "2026-09-17T15:59:44Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-17T15:59:44Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-17T17:53:09Z",
     "papers": null,
@@ -42163,7 +42170,7 @@
    "status": "date_found",
    "first_seen": "2026-09-17T17:55:00Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-09-17T17:55:00Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-09-17T17:53:09Z",
     "papers": null,
@@ -42619,7 +42626,7 @@
     "summary": null
    },
    "notes": "detected 2026-12-15 via prescan; literal source: 15 December 2026",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RAL:2026-09-24",
@@ -43323,7 +43330,7 @@
     "papers": null,
     "summary": null
    },
-   "last_verified": "2026-11-27T10:05:29Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "notes": "[2026-10-05] detected via prescan literal HTML (run-20261005-100838); literal evidence: \"Our next Trust Board Meeting will take place on Thursday 3 December 2026\""
   },
   {
@@ -43721,7 +43728,7 @@
    "status": "date_found",
    "first_seen": "2026-10-18T10:58:59Z",
    "last_checked": "2026-11-30T10:06:38Z",
-   "last_verified": "2026-11-27T10:05:29Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
     "papers": null,
@@ -43781,7 +43788,7 @@
    "status": "date_found",
    "first_seen": "2026-10-18T10:58:59Z",
    "last_checked": "2026-11-30T10:06:38Z",
-   "last_verified": "2026-11-27T10:05:29Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
     "papers": null,
@@ -44876,7 +44883,7 @@
     "summary": null
    },
    "notes": "Literal on page: '17 December 2026 (new date)'. Replaces 26 Nov 2026, which the page no longer lists (26 Nov retracted this run, never alerted). Detected 2026-10-29 (run-20261029-124159).",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RKB:2026-12-03",
@@ -44896,7 +44903,7 @@
     "summary": null
    },
    "notes": "Literal in page's 2026-27 list ('3rd December 2026'); day/suffix/month split across HTML tags, which is why the deterministic parser missed it. Detected 2026-10-29 (run-20261029-124159).",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RKB:2027-02-04",
@@ -45311,8 +45318,8 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-03T13:30:00Z",
-   "last_checked": "2026-11-23T14:10:21Z",
-   "last_verified": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-11-03T14:06:00Z",
     "papers": null,
@@ -45357,7 +45364,8 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": "",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "QF7:2027-11-03",
@@ -45376,7 +45384,8 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": "",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "QF7:2028-01-05",
@@ -45395,7 +45404,8 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": "",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "QF7:2028-03-01",
@@ -45414,7 +45424,8 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": "",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "QK1:2026-12-14",
@@ -45434,7 +45445,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "QK1:2027-10-15",
@@ -45445,7 +45456,7 @@
    "source_url": "https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/",
    "papers_url": null,
    "pack_files": [],
-   "status": "date_found",
+   "status": "retracted",
    "first_seen": "2026-11-05T10:14:03Z",
    "last_checked": "2026-11-16T10:55:00Z",
    "alerts_sent": {
@@ -45453,7 +45464,12 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": " | [2026-12-03] Retracted (run-20261203-104047): Not a real date: the LLR/Northants joint board page lists \"15 October 2026\" (a past meeting) and its forward schedule runs only to 18 Feb 2027. The 2027 entry was a year-shift error by the machine.",
+   "date_review": {
+    "reviewed": "2026-12-03T13:37:11Z",
+    "verdict": "retracted",
+    "reason_plain": "Not a real date: the LLR/Northants joint board page lists \"15 October 2026\" (a past meeting) and its forward schedule runs only to 18 Feb 2027. The 2027 entry was a year-shift error by the machine."
+   }
   },
   {
    "id": "QKS:2027-03-10",
@@ -45513,7 +45529,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "QPM:2027-10-15",
@@ -45524,7 +45540,7 @@
    "source_url": "https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/",
    "papers_url": null,
    "pack_files": [],
-   "status": "date_found",
+   "status": "retracted",
    "first_seen": "2026-11-05T10:14:03Z",
    "last_checked": "2026-11-16T10:55:00Z",
    "alerts_sent": {
@@ -45532,7 +45548,12 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": " | [2026-12-03] Retracted (run-20261203-104047): Not a real date: the LLR/Northants joint board page lists \"15 October 2026\" (a past meeting) and its forward schedule runs only to 18 Feb 2027. The 2027 entry was a year-shift error by the machine.",
+   "date_review": {
+    "reviewed": "2026-12-03T13:37:11Z",
+    "verdict": "retracted",
+    "reason_plain": "Not a real date: the LLR/Northants joint board page lists \"15 October 2026\" (a past meeting) and its forward schedule runs only to 18 Feb 2027. The 2027 entry was a year-shift error by the machine."
+   }
   },
   {
    "id": "R1D:2027-05-17",
@@ -45571,7 +45592,8 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": "",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RAE:2027-05-27",
@@ -45630,7 +45652,8 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": "",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RAE:2027-11-25",
@@ -45649,7 +45672,8 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": "",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RAE:2028-01-27",
@@ -45668,7 +45692,8 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": "",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RAE:2028-03-30",
@@ -45687,7 +45712,8 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": "",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RAL:2026-11-05",
@@ -45732,7 +45758,8 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": "",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RFS:2026-11-05",
@@ -45777,7 +45804,7 @@
    "source_url": "https://www.stgeorges.nhs.uk/about/our-board/board-meetings/",
    "papers_url": null,
    "pack_files": [],
-   "status": "date_found",
+   "status": "retracted",
    "first_seen": "2026-11-05T10:14:03Z",
    "last_checked": "2026-11-05T10:14:03Z",
    "alerts_sent": {
@@ -45785,7 +45812,12 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": " | [2026-12-03] Retracted (run-20261203-104047): Not a real date: 6 November 2027 is a Saturday. The page lists \"6 November 2026\" (a past meeting) and its schedule runs only to 4 March 2027. Year-shift error by the machine.",
+   "date_review": {
+    "reviewed": "2026-12-03T13:37:11Z",
+    "verdict": "retracted",
+    "reason_plain": "Not a real date: 6 November 2027 is a Saturday. The page lists \"6 November 2026\" (a past meeting) and its schedule runs only to 4 March 2027. Year-shift error by the machine."
+   }
   },
   {
    "id": "RLT:2026-11-30",
@@ -45848,7 +45880,8 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": "",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RRK:2026-11-18",
@@ -45882,7 +45915,7 @@
    "source_url": "https://www.leicspart.nhs.uk/about-us/trust-board/",
    "papers_url": null,
    "pack_files": [],
-   "status": "date_found",
+   "status": "retracted",
    "first_seen": "2026-11-05T10:14:03Z",
    "last_checked": "2026-11-16T10:55:00Z",
    "alerts_sent": {
@@ -45890,7 +45923,12 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": " | [2026-12-03] Retracted (run-20261203-104047): Not a real date: the page lists \"Tuesday 24 November 2026\" (a past meeting) and its schedule runs only to 30 March 2027. Year-shift error by the machine.",
+   "date_review": {
+    "reviewed": "2026-12-03T13:37:11Z",
+    "verdict": "retracted",
+    "reason_plain": "Not a real date: the page lists \"Tuesday 24 November 2026\" (a past meeting) and its schedule runs only to 30 March 2027. Year-shift error by the machine."
+   }
   },
   {
    "id": "RTX:2027-01-06",
@@ -45972,7 +46010,8 @@
     "papers": null,
     "summary": null
    },
-   "notes": ""
+   "notes": "",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RYR:2026-11-10",
@@ -46019,7 +46058,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RN3:2026-11-05",
@@ -46893,7 +46932,8 @@
     "summary": null
    },
    "notes": "Detected 2026-11-16T10:55:00Z via prescan.py literal extraction (run-20261116-105038)",
-   "detected_method": "prescan_literal"
+   "detected_method": "prescan_literal",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RJ6:2027-01-11",
@@ -47002,7 +47042,7 @@
    "source_url": "https://www.uhsussex.nhs.uk/about/board/board-meetings/",
    "papers_url": null,
    "pack_files": [],
-   "status": "date_found",
+   "status": "retracted",
    "first_seen": "2026-11-16T10:55:00Z",
    "last_checked": "2026-11-16T10:55:00Z",
    "alerts_sent": {
@@ -47010,9 +47050,14 @@
     "papers": null,
     "summary": null
    },
-   "notes": "Detected 2026-11-16T10:55:00Z via prescan.py literal extraction (run-20261116-105038)",
+   "notes": "Detected 2026-11-16T10:55:00Z via prescan.py literal extraction (run-20261116-105038) | [2026-12-03] Retracted (run-20261203-104047): Not a meeting: the page says questions must be submitted \"before 10:00am on Tuesday 8 December 2026\" for the public board on Thursday 10 December 2026, which stays in your calendar.",
    "detected_method": "prescan_literal",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z",
+   "date_review": {
+    "reviewed": "2026-12-03T13:37:11Z",
+    "verdict": "retracted",
+    "reason_plain": "Not a meeting: the page says questions must be submitted \"before 10:00am on Tuesday 8 December 2026\" for the public board on Thursday 10 December 2026, which stays in your calendar."
+   }
   },
   {
    "id": "RYR:2026-12-10",
@@ -47034,7 +47079,7 @@
    },
    "notes": "Detected 2026-11-16T10:55:00Z via prescan.py literal extraction (run-20261116-105038)",
    "detected_method": "prescan_literal",
-   "last_verified": "2026-11-27T10:05:29Z"
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RKB:2026-11-18",
@@ -47170,7 +47215,8 @@
     "summary": null
    },
    "notes": "Detected 2026-11-19T12:00:00Z via prescan.py literal extraction (run-20261119-105510)",
-   "detected_method": "prescan_literal"
+   "detected_method": "prescan_literal",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "QKK:2027-02-23",
@@ -47323,7 +47369,8 @@
     "summary": null
    },
    "notes": "Detected 2026-11-19T12:00:00Z via prescan.py literal extraction (run-20261119-105510)",
-   "detected_method": "prescan_literal"
+   "detected_method": "prescan_literal",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RV9:2027-11-24",
@@ -47344,7 +47391,8 @@
     "summary": null
    },
    "notes": "Detected 2026-11-19T12:00:00Z via prescan.py literal extraction (run-20261119-105510)",
-   "detected_method": "prescan_literal"
+   "detected_method": "prescan_literal",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RYY:2027-01-20",
@@ -47453,7 +47501,8 @@
     "summary": null
    },
    "notes": "Detected 2026-11-19T12:00:00Z via prescan.py literal extraction (run-20261119-105510)",
-   "detected_method": "prescan_literal"
+   "detected_method": "prescan_literal",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RYY:2027-11-17",
@@ -47474,7 +47523,8 @@
     "summary": null
    },
    "notes": "Detected 2026-11-19T12:00:00Z via prescan.py literal extraction (run-20261119-105510)",
-   "detected_method": "prescan_literal"
+   "detected_method": "prescan_literal",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RYY:2028-01-19",
@@ -47495,7 +47545,8 @@
     "summary": null
    },
    "notes": "Detected 2026-11-19T12:00:00Z via prescan.py literal extraction (run-20261119-105510)",
-   "detected_method": "prescan_literal"
+   "detected_method": "prescan_literal",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RYY:2028-03-15",
@@ -47516,7 +47567,8 @@
     "summary": null
    },
    "notes": "Detected 2026-11-19T12:00:00Z via prescan.py literal extraction (run-20261119-105510)",
-   "detected_method": "prescan_literal"
+   "detected_method": "prescan_literal",
+   "last_verified": "2026-12-03T10:46:43Z"
   },
   {
    "id": "RTQ:2027-01-28",
@@ -47733,7 +47785,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-23T13:35:36Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "last_verified": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
@@ -47756,7 +47808,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-23T13:35:36Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "last_verified": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
@@ -47779,7 +47831,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-23T13:35:36Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "last_verified": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
@@ -47802,7 +47854,7 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-23T13:35:36Z",
-   "last_checked": "2026-11-23T14:10:21Z",
+   "last_checked": "2026-12-03T13:37:11Z",
    "last_verified": "2026-11-23T14:10:21Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
@@ -48262,8 +48314,8 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-27T10:29:24Z",
-   "last_checked": "2026-11-27T10:29:24Z",
-   "last_verified": "2026-11-27T10:29:24Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
@@ -48285,8 +48337,8 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-27T10:29:24Z",
-   "last_checked": "2026-11-27T10:29:24Z",
-   "last_verified": "2026-11-27T10:29:24Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
@@ -48308,8 +48360,8 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-27T10:29:24Z",
-   "last_checked": "2026-11-27T10:29:24Z",
-   "last_verified": "2026-11-27T10:29:24Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
@@ -48331,8 +48383,8 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-27T10:29:24Z",
-   "last_checked": "2026-11-27T10:29:24Z",
-   "last_verified": "2026-11-27T10:29:24Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
@@ -48355,7 +48407,7 @@
    "status": "date_found",
    "first_seen": "2026-11-27T10:29:24Z",
    "last_checked": "2026-11-27T10:29:24Z",
-   "last_verified": "2026-11-27T10:29:24Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
@@ -48378,7 +48430,7 @@
    "status": "date_found",
    "first_seen": "2026-11-27T10:29:24Z",
    "last_checked": "2026-11-27T10:29:24Z",
-   "last_verified": "2026-11-27T10:29:24Z",
+   "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
@@ -48630,8 +48682,8 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-27T10:29:24Z",
-   "last_checked": "2026-11-27T10:29:24Z",
-   "last_verified": "2026-11-27T10:29:24Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
@@ -48653,8 +48705,8 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-27T10:29:24Z",
-   "last_checked": "2026-11-27T10:29:24Z",
-   "last_verified": "2026-11-27T10:29:24Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
@@ -48676,8 +48728,8 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-27T10:29:24Z",
-   "last_checked": "2026-11-27T10:29:24Z",
-   "last_verified": "2026-11-27T10:29:24Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
@@ -48699,8 +48751,8 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-27T10:29:24Z",
-   "last_checked": "2026-11-27T10:29:24Z",
-   "last_verified": "2026-11-27T10:29:24Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
@@ -48722,8 +48774,8 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-27T10:29:24Z",
-   "last_checked": "2026-11-27T10:29:24Z",
-   "last_verified": "2026-11-27T10:29:24Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
@@ -48940,8 +48992,8 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-11-27T16:31:51Z",
-   "last_checked": "2026-11-27T16:31:51Z",
-   "last_verified": "2026-11-27T16:31:51Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
@@ -49042,6 +49094,190 @@
    "notes": "[2026-11-27] Detected via pack_next_meeting (run-20261127-100313); literal evidence: Date and Time of Next Meeting – 9.30am on Wednesday 27th January 2027 | date_source: pack",
    "detected_method": "pack_next_meeting",
    "_new_run": "run-20261127-100313"
+  },
+  {
+   "id": "RAL:2027-02-03",
+   "ods_code": "RAL",
+   "org_type": "trust",
+   "org_name": "Royal Free London NHS Foundation Trust",
+   "date": "2027-02-03",
+   "title": "Board meeting",
+   "source_url": "https://www.royalfree.nhs.uk/about-us/trust-board/trust-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-03T13:37:11Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-03] Detected via prescan.py literal extraction (run-20261203-104047); literal evidence: bruary 2027 Feb 03 Trust board meeting Event date and time: 3 February 2027, 9am-11am Event Categories: Trust board meetings Event desc",
+   "detected_method": "prescan_literal",
+   "_new_run": "run-20261203-104047"
+  },
+  {
+   "id": "RDU:2027-01-13",
+   "ods_code": "RDU",
+   "org_type": "trust",
+   "org_name": "Frimley Health NHS Foundation Trust",
+   "date": "2027-01-13",
+   "title": "Board meeting",
+   "source_url": "https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-03T13:37:11Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-03] Detected via prescan.py literal extraction (run-20261203-104047); literal evidence: moved from Fridays to Wednesdays. Date Time Venue Wednesday 13 January 2027 10am - 12:30pm Lecture Theatre, PGMC, Wexham Park Hospital",
+   "detected_method": "prescan_literal",
+   "_new_run": "run-20261203-104047"
+  },
+  {
+   "id": "RDU:2027-03-10",
+   "ods_code": "RDU",
+   "org_type": "trust",
+   "org_name": "Frimley Health NHS Foundation Trust",
+   "date": "2027-03-10",
+   "title": "Board meeting",
+   "source_url": "https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-03T13:37:11Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-03] Detected via prescan.py literal extraction (run-20261203-104047); literal evidence: :30pm Lecture Theatre, PGMC, Wexham Park Hospital Wednesday 10 March 2027 10am - 12:30pm Boardroom, Frimley Park Hospital Wednesday 1",
+   "detected_method": "prescan_literal",
+   "_new_run": "run-20261203-104047"
+  },
+  {
+   "id": "RDU:2027-05-12",
+   "ods_code": "RDU",
+   "org_type": "trust",
+   "org_name": "Frimley Health NHS Foundation Trust",
+   "date": "2027-05-12",
+   "title": "Board meeting",
+   "source_url": "https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-03T13:37:11Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-03] Detected via prescan.py literal extraction (run-20261203-104047); literal evidence: 7 10am - 12:30pm Boardroom, Frimley Park Hospital Wednesday 12 May 2027 10am - 12:30pm TBC Wednesday 14 July 2027 10am - 12:30pm Bo",
+   "detected_method": "prescan_literal",
+   "_new_run": "run-20261203-104047"
+  },
+  {
+   "id": "RDU:2027-07-14",
+   "ods_code": "RDU",
+   "org_type": "trust",
+   "org_name": "Frimley Health NHS Foundation Trust",
+   "date": "2027-07-14",
+   "title": "Board meeting",
+   "source_url": "https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-03T13:37:11Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-03] Detected via prescan.py literal extraction (run-20261203-104047); literal evidence: Hospital Wednesday 12 May 2027 10am - 12:30pm TBC Wednesday 14 July 2027 10am - 12:30pm Boardroom, Frimley Park Hospital Wednesday 8",
+   "detected_method": "prescan_literal",
+   "_new_run": "run-20261203-104047"
+  },
+  {
+   "id": "RDU:2027-09-08",
+   "ods_code": "RDU",
+   "org_type": "trust",
+   "org_name": "Frimley Health NHS Foundation Trust",
+   "date": "2027-09-08",
+   "title": "Board meeting",
+   "source_url": "https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-03T13:37:11Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-03] Detected via prescan.py literal extraction (run-20261203-104047); literal evidence: 7 10am - 12:30pm Boardroom, Frimley Park Hospital Wednesday 8 September 2027 10am - 12:30pm TBC Wednesday 10 November 2027 10am - 12:30p",
+   "detected_method": "prescan_literal",
+   "_new_run": "run-20261203-104047"
+  },
+  {
+   "id": "RDU:2027-11-10",
+   "ods_code": "RDU",
+   "org_type": "trust",
+   "org_name": "Frimley Health NHS Foundation Trust",
+   "date": "2027-11-10",
+   "title": "Board meeting",
+   "source_url": "https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-03T13:37:11Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-03] Detected via prescan.py literal extraction (run-20261203-104047); literal evidence: tal Wednesday 8 September 2027 10am - 12:30pm TBC Wednesday 10 November 2027 10am - 12:30pm TBC Meeting agendas and papers File type Tit",
+   "detected_method": "prescan_literal",
+   "_new_run": "run-20261203-104047"
+  },
+  {
+   "id": "RX3:2027-01-28",
+   "ods_code": "RX3",
+   "org_type": "trust",
+   "org_name": "Tees, Esk and Wear Valleys NHS Foundation Trust",
+   "date": "2027-01-28",
+   "title": "Board meeting",
+   "source_url": "https://www.tewv.nhs.uk/about/board/papers-previous-board-meetings/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-03T13:37:11Z",
+   "last_checked": "2026-12-03T13:37:11Z",
+   "last_verified": "2026-12-03T13:37:11Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-03] Detected via prescan.py literal extraction (run-20261203-104047); literal evidence: etings and papers The next meeting will be held on Thursday 28 January 2027 at West Park Hospital, Darlington. The agenda and associate",
+   "detected_method": "prescan_literal",
+   "_new_run": "run-20261203-104047"
   }
  ],
  "_scan_errors": [
