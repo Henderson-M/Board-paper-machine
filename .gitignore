@@ -24,3 +24,6 @@ tmp_scan/
 
 # stray local bundle, not part of the repo
 board-paper-machine-files.zip
+
+# personal Claude Code settings (push permission etc.)
+.claude/settings.local.json

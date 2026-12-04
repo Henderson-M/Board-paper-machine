@@ -2132,7 +2132,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": "2026-05-27T13:07:43Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -4514,7 +4514,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -5117,7 +5117,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -9417,7 +9417,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "[2026-11-27] GOSH page lists 19 November with no papers link; page looks unchanged since July.",
@@ -10116,7 +10116,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -10566,7 +10566,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -11641,7 +11641,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -11772,7 +11772,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -12017,7 +12017,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -12582,7 +12582,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -12715,7 +12715,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -16801,7 +16801,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -17737,7 +17737,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -18115,7 +18115,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -19422,7 +19422,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -21022,7 +21022,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -21436,7 +21436,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -21695,7 +21695,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -22875,7 +22875,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked).",
@@ -24645,7 +24645,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "Detected via Group C re-extraction (visible_text).",
@@ -30072,7 +30072,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": "2026-06-24T10:35:49Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -31239,7 +31239,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": "2026-06-29T10:06:26Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "",
@@ -31986,7 +31986,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": "2026-07-01T12:00:00Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "id": "RQW:2026-12-03",
@@ -33900,7 +33900,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": "2026-07-13T12:20:45Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
@@ -33948,7 +33948,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": "2026-07-13T12:20:45Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
@@ -33976,7 +33976,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": "2026-07-13T12:20:45Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
@@ -34684,7 +34684,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": "2026-07-16T10:22:00Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": null,
@@ -38029,7 +38029,7 @@
    "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-08-24T13:51:36Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "Detected 2026-08-24 full sweep; literal-source verified against the org schedule page.",
@@ -38112,7 +38112,7 @@
    "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
     "date": "2026-08-24T13:51:36Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "Detected 2026-08-24 full sweep; literal-source verified against the org schedule page.",
@@ -43624,7 +43624,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": "2026-10-05T11:29:13Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "last_verified": "2026-12-03T10:46:43Z",
@@ -44037,7 +44037,7 @@
    "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "[2026-10-18] detected via prescan (run-20261018-113533); literal evidence: Upcoming group board meeting dates Thursday 3 December 2026 Thursday 7 January 2027 Thursday 4 March 2027",
@@ -44105,7 +44105,7 @@
    "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "[2026-10-18] detected via prescan (run-20261018-113533); literal evidence: Upcoming group board meeting dates Thursday 3 December 2026 Thursday 7 January 2027 Thursday 4 March 2027 | Same group board as RTR; date alert sent once under RTR (same correspondent).",
@@ -44790,7 +44790,8 @@
    "alerts_sent": {
     "date": "2026-10-22T09:42:32Z",
     "papers": "2026-11-30T11:36:17Z",
-    "summary": null
+    "summary": null,
+    "papers_supplement": "2026-12-04T11:19:26Z"
    },
    "notes": "[2026-10-22] date_source: pack. 27 Oct pack agenda item 16 (pp.4-5): 'The next Trust Board meeting held in public will be held on 1 December 2026'. Not on the schedule page, so Step 5b will report it unverifiable, not contradicted. | [2026-11-27] Pack detected (run-20261127-100313), analysis pending. | [2026-11-27] Pack analysed (run-20261127-100313). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is. | [2026-12-03] v2 pack (456pp) replaced v1; added papers analysed as a supplement (run-20261203-104047).",
    "summary_path": "summaries/RXG_2026-12-01.md",
@@ -45228,7 +45229,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": "2026-10-29T14:04:45Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "Literal in page's 2026-27 list ('3rd December 2026'); day/suffix/month split across HTML tags, which is why the deterministic parser missed it. Detected 2026-10-29 (run-20261029-124159).",
@@ -45349,7 +45350,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": "2026-10-29T14:04:45Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "Literal on page under heading '2026 Meeting dates': '25 November' (year from heading; last Wednesday cadence stated on page). schedule_url corrected this run. Detected 2026-10-29 (run-20261029-124159). | [2026-11-27] Homerton papers page read fine; nothing published for 25 November.",
@@ -45800,7 +45801,8 @@
    "alerts_sent": {
     "date": "2026-11-05T16:39:46Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-12-04T11:19:26Z"
    },
    "notes": " | [2026-12-03] Retracted (run-20261203-104047): Not a real date: the LLR/Northants joint board page lists \"15 October 2026\" (a past meeting) and its forward schedule runs only to 18 Feb 2027. The 2027 entry was a year-shift error by the machine.",
    "date_review": {
@@ -45884,7 +45886,8 @@
    "alerts_sent": {
     "date": "2026-11-05T16:39:46Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-12-04T11:19:26Z"
    },
    "notes": " | [2026-12-03] Retracted (run-20261203-104047): Not a real date: the LLR/Northants joint board page lists \"15 October 2026\" (a past meeting) and its forward schedule runs only to 18 Feb 2027. The 2027 entry was a year-shift error by the machine.",
    "date_review": {
@@ -46148,7 +46151,8 @@
    "alerts_sent": {
     "date": "2026-11-05T16:39:46Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-12-04T11:19:26Z"
    },
    "notes": " | [2026-12-03] Retracted (run-20261203-104047): Not a real date: 6 November 2027 is a Saturday. The page lists \"6 November 2026\" (a past meeting) and its schedule runs only to 4 March 2027. Year-shift error by the machine.",
    "date_review": {
@@ -46259,7 +46263,8 @@
    "alerts_sent": {
     "date": "2026-11-05T16:39:46Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-12-04T11:19:26Z"
    },
    "notes": " | [2026-12-03] Retracted (run-20261203-104047): Not a real date: the page lists \"Tuesday 24 November 2026\" (a past meeting) and its schedule runs only to 30 March 2027. Year-shift error by the machine.",
    "date_review": {
@@ -46399,7 +46404,7 @@
    "last_checked": "2026-12-04T10:01:46Z",
    "alerts_sent": {
     "date": "2026-11-05T16:39:46Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "",
@@ -47394,7 +47399,8 @@
    "alerts_sent": {
     "date": "2026-11-16T14:05:00Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-12-04T11:19:26Z"
    },
    "notes": "Detected 2026-11-16T10:55:00Z via prescan.py literal extraction (run-20261116-105038) | [2026-12-03] Retracted (run-20261203-104047): Not a meeting: the page says questions must be submitted \"before 10:00am on Tuesday 8 December 2026\" for the public board on Thursday 10 December 2026, which stays in your calendar.",
    "detected_method": "prescan_literal",
@@ -48763,7 +48769,7 @@
    "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
-    "papers": null,
+    "papers": "2026-12-04T11:19:26Z",
     "summary": null
    },
    "notes": "[2026-11-27] Detected via prescan_literal (run-20261127-100313); literal evidence: 's Hospital, Sheen and Richmond Rooms, Roehampton, SW15 5PN 3 December 2026 - ESTH Board Meeting (Public) - Whitehall Lecture Theatre,",
@@ -49464,7 +49470,7 @@
    "last_checked": "2026-12-03T13:37:11Z",
    "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-04T11:19:26Z",
     "papers": null,
     "summary": null
    },
@@ -49487,7 +49493,7 @@
    "last_checked": "2026-12-03T13:37:11Z",
    "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-04T11:19:26Z",
     "papers": null,
     "summary": null
    },
@@ -49510,7 +49516,7 @@
    "last_checked": "2026-12-03T13:37:11Z",
    "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-04T11:19:26Z",
     "papers": null,
     "summary": null
    },
@@ -49533,7 +49539,7 @@
    "last_checked": "2026-12-03T13:37:11Z",
    "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-04T11:19:26Z",
     "papers": null,
     "summary": null
    },
@@ -49556,7 +49562,7 @@
    "last_checked": "2026-12-03T13:37:11Z",
    "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-04T11:19:26Z",
     "papers": null,
     "summary": null
    },
@@ -49579,7 +49585,7 @@
    "last_checked": "2026-12-03T13:37:11Z",
    "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-04T11:19:26Z",
     "papers": null,
     "summary": null
    },
@@ -49602,7 +49608,7 @@
    "last_checked": "2026-12-03T13:37:11Z",
    "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-04T11:19:26Z",
     "papers": null,
     "summary": null
    },
@@ -49625,7 +49631,7 @@
    "last_checked": "2026-12-03T13:37:11Z",
    "last_verified": "2026-12-03T13:37:11Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-04T11:19:26Z",
     "papers": null,
     "summary": null
    },

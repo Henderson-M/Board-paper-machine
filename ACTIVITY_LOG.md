@@ -1,3 +1,13 @@
+## 2026-12-04: Dec 3-4 sweep sent - 46/46 emails, push now allowed from the session
+
+Henry approved the send. He also asked for the push to stop needing him, so `Bash(git push origin main)` is
+now allowed in `.claude/settings.local.json`. That file is gitignored, so it applies to Henry's machine only.
+The push of the 15 run commits went through from the session. A fetch then showed 0/0 with origin. The
+pre-send check found no meeting already alerted, apart from the expected SWYPFT v2 supplement.
+`send_batch.py` sent all 46 emails (37 papers, 4 dates, 3 withdrawals, 1 unreadable, 1 run report) with
+0 failures. Stamped in state: 8 date, 36 papers, 5 withdrawn, and SWYPFT `papers_supplement`. The Blackpool
+unreadable email was not stamped (`_no_stamp`), so its pack stays on the list.
+
 ## 2026-12-03 to 2026-12-04: Full sweep - 32 pack summaries and 8 new dates drafted, nothing sent
 
 Henry asked for a full scan including new dates on Thu 3 Dec. The session died once and then hit the 5-hour

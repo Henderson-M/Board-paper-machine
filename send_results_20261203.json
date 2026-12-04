@@ -1,0 +1,324 @@
+[
+ {
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[Board paper machine] 1 new meeting date(s) detected",
+  "id": "dates:ella",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[Board paper machine] 1 new meeting date(s) detected",
+  "id": "dates:matt-discombe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "matt.mathers@hsj.co.uk",
+  "subject": "[Board paper machine] 1 new meeting date(s) detected",
+  "id": "dates:matt-mathers",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "mimi.launder@hsj.co.uk",
+  "subject": "[Board paper machine] 6 new meeting date(s) detected",
+  "id": "dates:mimi",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "emily.townsend@hsj.co.uk",
+  "subject": "[PAPERS] Essex Partnership University NHS Foundation Trust board \u2014 Wednesday 2 December 2026 \u2014 4 leads",
+  "id": "papers:R1L_2026-12-02:emily",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[PAPERS] Royal Free London NHS Foundation Trust board \u2014 Wednesday 2 December 2026 \u2014 5 leads",
+  "id": "papers:RAL_2026-12-02:matt-discombe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[PAPERS] Royal Free London NHS Foundation Trust board \u2014 Wednesday 2 December 2026 \u2014 5 leads",
+  "id": "papers:RAL_2026-12-02:ella",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[PAPERS] North East London NHS Foundation Trust board \u2014 Tuesday 1 December 2026 \u2014 5 leads",
+  "id": "papers:RAT_2026-12-01:matt-discombe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[PAPERS] North East London NHS Foundation Trust board \u2014 Tuesday 1 December 2026 \u2014 5 leads",
+  "id": "papers:RAT_2026-12-01:ella",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "zoe.tidman@hsj.co.uk",
+  "subject": "[PAPERS] The Clatterbridge Cancer Centre NHS Foundation Trust board \u2014 Wednesday 2 December 2026 \u2014 1 leads",
+  "id": "papers:REN_2026-12-02:zoe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "zoe.tidman@hsj.co.uk",
+  "subject": "[PAPERS] The Walton Centre NHS Foundation Trust board \u2014 Thursday 3 December 2026 \u2014 5 leads",
+  "id": "papers:RET_2026-12-03:zoe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "mimi.launder@hsj.co.uk",
+  "subject": "[PAPERS] Portsmouth Hospitals University National Health Service Trust and Isle of Wight NHS Trust board \u2014 Wednesday 2 December 2026 \u2014 7 leads",
+  "id": "papers:RHU_2026-12-02:mimi",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] University Hospitals of North Midlands NHS Trust board \u2014 Wednesday 9 December 2026 \u2014 6 leads",
+  "id": "papers:RJE_2026-12-09:caitlin",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "annabelle.collins@hsj.co.uk",
+  "subject": "[PAPERS] Sherwood Forest Hospitals NHS Foundation Trust board \u2014 Thursday 3 December 2026 \u2014 6 leads",
+  "id": "papers:RK5_2026-12-03:annabelle",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] University Hospitals Coventry and Warwickshire NHS Trust board \u2014 Thursday 3 December 2026 \u2014 5 leads",
+  "id": "papers:RKB_2026-12-03:caitlin",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] The Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust board \u2014 Wednesday 2 December 2026 \u2014 5 leads",
+  "id": "papers:RL1_2026-12-02:caitlin",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] Wye Valley NHS Trust board \u2014 Thursday 3 December 2026 \u2014 2 leads",
+  "id": "papers:RLQ_2026-12-03:caitlin",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "nick.kituno@hsj.co.uk",
+  "subject": "[PAPERS] Tameside and Glossop Integrated Care NHS Foundation Trust and Stockport NHS Foundation Trust board \u2014 Thursday 3 December 2026 \u2014 3 leads",
+  "id": "papers:RMP_2026-12-03:nick",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "james.illman@hsj.co.uk",
+  "subject": "[PAPERS] Norfolk and Suffolk NHS Foundation Trust board \u2014 Thursday 3 December 2026 \u2014 4 leads",
+  "id": "papers:RMY_2026-12-03:james",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "annabelle.collins@hsj.co.uk",
+  "subject": "[PAPERS] Kettering General Hospital NHS Foundation Trust and Northampton General Hospital NHS Trust board \u2014 Friday 4 December 2026 \u2014 6 leads",
+  "id": "papers:RNQ_2026-12-04:annabelle",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[PAPERS] Great Ormond Street Hospital for Children NHS Foundation Trust board \u2014 Thursday 19 November 2026 \u2014 4 leads",
+  "id": "papers:RP4_2026-11-19:matt-discombe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[PAPERS] Great Ormond Street Hospital for Children NHS Foundation Trust board \u2014 Thursday 19 November 2026 \u2014 4 leads",
+  "id": "papers:RP4_2026-11-19:ella",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "emily.townsend@hsj.co.uk",
+  "subject": "[PAPERS] The Princess Alexandra Hospital NHS Trust board \u2014 Thursday 3 December 2026 \u2014 3 leads",
+  "id": "papers:RQW_2026-12-03:emily",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[PAPERS] Homerton Healthcare NHS Foundation Trust board \u2014 Wednesday 25 November 2026 \u2014 3 leads",
+  "id": "papers:RQX_2026-11-25:matt-discombe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[PAPERS] Homerton Healthcare NHS Foundation Trust board \u2014 Wednesday 25 November 2026 \u2014 3 leads",
+  "id": "papers:RQX_2026-11-25:ella",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "nick.kituno@hsj.co.uk",
+  "subject": "[PAPERS] Wrightington, Wigan and Leigh Teaching Hospitals NHS Foundation Trust board \u2014 Wednesday 2 December 2026 \u2014 4 leads",
+  "id": "papers:RRF_2026-12-02:nick",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "matt.mathers@hsj.co.uk",
+  "subject": "[PAPERS] South Tees Hospitals NHS Foundation Trust and North Tees and Hartlepool NHS Foundation Trust board \u2014 Thursday 3 December 2026 \u2014 5 leads",
+  "id": "papers:RTR_2026-12-03:matt-mathers",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[PAPERS] Epsom and St Helier University Hospitals NHS Trust board \u2014 Thursday 3 December 2026 \u2014 5 leads",
+  "id": "papers:RVR_2026-12-03:ella",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[PAPERS] East Kent Hospitals University NHS Foundation Trust board \u2014 Thursday 3 December 2026 \u2014 9 leads",
+  "id": "papers:RVV_2026-12-03:alison",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "zoe.tidman@hsj.co.uk",
+  "subject": "[PAPERS] Lancashire and South Cumbria NHS Foundation Trust board \u2014 Thursday 3 December 2026 \u2014 4 leads",
+  "id": "papers:RW5_2026-12-03:zoe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[PAPERS] East London NHS Foundation Trust board \u2014 Thursday 3 December 2026 \u2014 5 leads",
+  "id": "papers:RWK_2026-12-03:matt-discombe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[PAPERS] East London NHS Foundation Trust board \u2014 Thursday 3 December 2026 \u2014 5 leads",
+  "id": "papers:RWK_2026-12-03:ella",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] Worcestershire Acute Hospitals NHS Trust board \u2014 Tuesday 8 December 2026 \u2014 6 leads",
+  "id": "papers:RWP_2026-12-08:caitlin",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "zoe.tidman@hsj.co.uk",
+  "subject": "[PAPERS] Warrington and Halton Teaching Hospitals NHS Foundation Trust and Bridgewater Community Healthcare NHS Foundation Trust board \u2014 Wednesday 2 December 2026 \u2014 7 leads",
+  "id": "papers:RWW_2026-12-02:zoe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "henry.anderson@hsj.co.uk",
+  "subject": "[PAPERS] South West Yorkshire Partnership NHS Foundation Trust board \u2014 Tuesday 1 December 2026 (v2: added papers) \u2014 2 leads",
+  "id": "papers:RXG_2026-12-01_v2:henry",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "matt.mathers@hsj.co.uk",
+  "subject": "[PAPERS] County Durham and Darlington NHS Foundation Trust board \u2014 Wednesday 2 December 2026 \u2014 7 leads",
+  "id": "papers:RXP_2026-12-02:matt-mathers",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] Birmingham and Solihull Mental Health NHS Foundation Trust board \u2014 Wednesday 2 December 2026 \u2014 6 leads",
+  "id": "papers:RXT_2026-12-02:caitlin",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "annabelle.collins@hsj.co.uk",
+  "subject": "[PAPERS] Derbyshire Community Health Services NHS Foundation Trust board \u2014 Thursday 3 December 2026 \u2014 3 leads",
+  "id": "papers:RY8_2026-12-03:annabelle",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[PAPERS] South East Coast Ambulance Service NHS Foundation Trust board \u2014 Thursday 3 December 2026 \u2014 4 leads",
+  "id": "papers:RYD_2026-12-03:alison",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] Birmingham Community Healthcare NHS Foundation Trust board \u2014 Thursday 3 December 2026 \u2014 3 leads",
+  "id": "papers:RYW_2026-12-03:caitlin",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "emily.townsend@hsj.co.uk",
+  "subject": "[PAPERS] Central East ICB board \u2014 Friday 4 December 2026 \u2014 5 leads",
+  "id": "papers:S1Y5D_2026-12-04:emily",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[Board paper machine] 1 meeting(s) withdrawn \u2014 please delete from your calendar",
+  "id": "withdrawn:alison",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "annabelle.collins@hsj.co.uk",
+  "subject": "[Board paper machine] 3 meeting(s) withdrawn \u2014 please delete from your calendar",
+  "id": "withdrawn:annabelle",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[Board paper machine] 1 meeting(s) withdrawn \u2014 please delete from your calendar",
+  "id": "withdrawn:ella",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "zoe.tidman@hsj.co.uk",
+  "subject": "[Board paper machine] Blackpool Teaching Hospitals NHS Foundation Trust (RXL) \u2014 a pack was found but could not be read \u2014 can you check?",
+  "id": "unreadable:RXL_2026-12-03:zoe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "henry.anderson@hsj.co.uk",
+  "subject": "[Board paper machine] Run report \u2014 3-4 Dec 2026 \u2014 8 dates, 32 packs, 1 org needs attention",
+  "id": "runreport:henry",
+  "ok": true,
+  "err": ""
+ }
+]
