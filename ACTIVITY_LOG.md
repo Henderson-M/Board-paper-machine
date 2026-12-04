@@ -1,3 +1,10 @@
+## 2026-12-04: Ella no longer copied on Matt Discombe's trusts
+
+Henry asked for Ella to get only her own patch. The open-ended rule in `data/recipient_overrides.json` that
+copied her on everything sent to Matt Discombe now expires on 3 Dec, so it is not live from today's runs on.
+Ella's own orgs are unchanged. Her full calendar snapshot (`subscriptions/ella.ics`) will drop Matt's meetings
+when the next run rebuilds it. No withdrawal emails were sent for Matt's meetings already in her calendar.
+
 ## 2026-12-04: Dec 3-4 sweep sent - 46/46 emails, push now allowed from the session
 
 Henry approved the send. He also asked for the push to stop needing him, so `Bash(git push origin main)` is

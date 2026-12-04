@@ -198,7 +198,7 @@ Worked failure (2026-08-17): EMAS/RX9's `url` is `/next-board-meeting`, a page t
 - **Match.** If the rule's `when_recipient` is in this org's recipient set, add every name in `add_recipients` to the recipient set, **de-duplicated**, with the same `"TBC"`/no-email handling as a primary (a rule name with no email in `correspondents.json` is logged and skipped).
 - **Kind filter.** `applies_to` limits which alert kinds the added name receives: `"date"` covers date alerts (Step 9) and the delta `.ics`; `"papers"` covers papers alerts (Step 10) and the DATE-UNKNOWN watchlist alert (Step 7b). Only treat the added name as a recipient for the kinds listed. A rule listing both makes the added name a full co-recipient of that org, exactly as if they were in `additional_correspondents` — including their subscription `.ics` snapshot (Step 7) and their delta `.ics` for date alerts.
 
-An override never *removes* a recipient and never changes who the primary correspondent is — it only adds shadow recipients for a bounded window. (Current live rule: copy **Ella** on everything that goes to **Matt Discombe** until 2026-10-28.)
+An override never *removes* a recipient and never changes who the primary correspondent is — it only adds shadow recipients for a bounded window. (No rule is currently live. The Ella-shadows-Matt-Discombe rules ran 2026-07-28 to 2026-10-28 and 2026-10-30 to 2026-12-03; Henry cancelled the second on 2026-12-04, so Ella now gets only her own patch.)
 
 ### Step 3 — Handle ICB clusters
 
