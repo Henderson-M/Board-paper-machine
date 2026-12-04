@@ -1,0 +1,55 @@
+[
+ {
+  "id": "dates:ella",
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[Board paper machine] 1 new meeting date(s) detected",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_ella_dates.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/new/ella_20261203.ics"
+  ],
+  "_meeting_ids": [
+   "RAL:2027-02-03"
+  ]
+ },
+ {
+  "id": "dates:matt-discombe",
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[Board paper machine] 1 new meeting date(s) detected",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_matt-discombe_dates.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/new/matt-discombe_20261203.ics"
+  ],
+  "_meeting_ids": [
+   "RAL:2027-02-03"
+  ]
+ },
+ {
+  "id": "dates:matt-mathers",
+  "to": "matt.mathers@hsj.co.uk",
+  "subject": "[Board paper machine] 1 new meeting date(s) detected",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_matt-mathers_dates.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/new/matt-mathers_20261203.ics"
+  ],
+  "_meeting_ids": [
+   "RX3:2027-01-28"
+  ]
+ },
+ {
+  "id": "dates:mimi",
+  "to": "mimi.launder@hsj.co.uk",
+  "subject": "[Board paper machine] 6 new meeting date(s) detected",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_mimi_dates.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/new/mimi_20261203.ics"
+  ],
+  "_meeting_ids": [
+   "RDU:2027-01-13",
+   "RDU:2027-03-10",
+   "RDU:2027-05-12",
+   "RDU:2027-07-14",
+   "RDU:2027-09-08",
+   "RDU:2027-11-10"
+  ]
+ }
+]

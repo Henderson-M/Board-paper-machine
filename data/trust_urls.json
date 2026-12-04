@@ -2038,7 +2038,9 @@
   "ics": "North East London",
   "correspondent": "Matt Discombe",
   "url": "https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings",
-  "schedule_url": null
+  "schedule_url": null,
+  "papers_url": "https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings/trust-board-papers",
+  "notes": " [2026-12-03] papers_url set to https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings/trust-board-papers (was None); Dec 2026 pack found there, not on the meetings page."
  },
  {
   "ods_code": "R0B",
@@ -2193,7 +2195,7 @@
   "ics": "North East and North Cumbria",
   "correspondent": "Matt Mathers",
   "url": "https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-meetings-and-papers",
-  "notes": "[2026-08-03] Papers live in a year-tabbed document library. 2026/27 tab is /navigate/3201/23922 (2025/26 was /navigate/2507/23922 and stops at March 2026). Update the tab each financial year. | [2026-10-05] papers_url set to https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-meetings-and-papers/navigate/3201/23922 (was None); found by run-20261005-100838 pack hunt.",
+  "notes": "[2026-08-03] Papers live in a year-tabbed document library. 2026/27 tab is /navigate/3201/23922 (2025/26 was /navigate/2507/23922 and stops at March 2026). Update the tab each financial year. | [2026-10-05] papers_url set to https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-meetings-and-papers/navigate/3201/23922 (was None); found by run-20261005-100838 pack hunt. [2026-12-03] papers_url set to https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-meetings-and-papers/navigate/3201/23922 (was https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-meetings-and-papers/navigate/3201/23922); Dec 2026 pack found there, not on the meetings page.",
   "schedule_url": null,
   "papers_url": "https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-meetings-and-papers/navigate/3201/23922"
  },

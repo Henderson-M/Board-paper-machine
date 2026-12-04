@@ -1,3 +1,31 @@
+## 2026-12-03 to 2026-12-04: Full sweep - 32 pack summaries and 8 new dates drafted, nothing sent
+
+Henry asked for a full scan including new dates on Thu 3 Dec. The session died once and then hit the 5-hour
+limit on Thursday afternoon; it was finished on Fri 4 Dec. Nothing has been emailed or pushed. The push still
+has to be run by Henry (`git push origin main`).
+
+**Scan:** fetched origin first (0 behind; 10 ahead from 27-30 Nov, still unpushed). `prescan.py` resolved 149
+of 239 orgs. Three Sonnet agents read the 31 orgs that weren't routine no-schedule cases. Two more checked
+in-window meetings with no pack found, and one checked the re-verify contradictions. A zero-cost link re-check
+on 4 Dec caught three packs uploaded overnight: UHNM 9 Dec, Worcestershire 8 Dec and RJAH 2 Dec.
+
+**Dates:** 8 new (Frimley x6 for 2027, Royal Free 3 Feb, TEWV 28 Jan). Every agent-found date was already in
+state and is now re-confirmed. Retracted: QK1/QPM 15 Oct 2027, RJ7 6 Nov 2027 and RT5 24 Nov 2027 (year-shift
+errors; the pages list the same days in 2026), RYR 8 Dec (questions deadline) and QUA 8 Dec (a 2025 row).
+Withdrawal emails are drafted for Alison, Annabelle and Ella. Not recorded: Humber 25 Jul 2027 (Sunday),
+Airedale "Wednesday 4 March 2027" (a Thursday), Salisbury 3 Dec (page date stamp), Central East ICB
+"18 Dec" (draft minutes, conflicts with the 4 Dec meeting).
+
+**Packs:** 31 analysed on Fable, three at a time, plus a SWYPFT v2 supplement covering only the 207 pages added
+since the 27 Nov analysis. One pack each for the joint boards: Portsmouth/IoW, Tameside/Stockport,
+Warrington/Bridgewater, North/South Tees and Kettering/Northampton. Royal Papworth 3 Dec is a one-page agenda
+only. Blackpool 3 Dec is Incapsula-blocked on every route; Zoe gets a "found but could not read" email.
+CDDFT and ELFT papers_url corrected.
+
+**Still to do:** Henry pushes, then approves the send. Manifests: `dates_`, `papers_`, `withdraw_`,
+`unreadable_` and `runreport_manifest_20261203.json` (46 emails, dry-run checked). Aged out with no papers:
+Frimley 6 Nov, East Lancashire 11 Nov and Salisbury 10 Nov.
+
 ## 2026-11-30: Live send of the 27-30 Nov batch - 84/84 emails delivered
 
 Henry approved the send. Fetched origin first (9 ahead / 0 behind) and checked that none of the meetings had

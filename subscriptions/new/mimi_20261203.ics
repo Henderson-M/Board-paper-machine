@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RDU-2027-01-13@board-paper-machine.hsj
+DTSTAMP:20261204T100215Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Frimley Health NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board
+URL:https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board
+END:VEVENT
+BEGIN:VEVENT
+UID:RDU-2027-03-10@board-paper-machine.hsj
+DTSTAMP:20261204T100215Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Frimley Health NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board
+URL:https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board
+END:VEVENT
+BEGIN:VEVENT
+UID:RDU-2027-05-12@board-paper-machine.hsj
+DTSTAMP:20261204T100215Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Frimley Health NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board
+URL:https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board
+END:VEVENT
+BEGIN:VEVENT
+UID:RDU-2027-07-14@board-paper-machine.hsj
+DTSTAMP:20261204T100215Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Frimley Health NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board
+URL:https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board
+END:VEVENT
+BEGIN:VEVENT
+UID:RDU-2027-09-08@board-paper-machine.hsj
+DTSTAMP:20261204T100215Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Frimley Health NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board
+URL:https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board
+END:VEVENT
+BEGIN:VEVENT
+UID:RDU-2027-11-10@board-paper-machine.hsj
+DTSTAMP:20261204T100215Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Frimley Health NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board
+URL:https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board
+END:VEVENT
+END:VCALENDAR

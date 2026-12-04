@@ -1,0 +1,451 @@
+[
+ {
+  "id": "papers:R1L_2026-12-02:emily",
+  "to": "emily.townsend@hsj.co.uk",
+  "subject": "[PAPERS] Essex Partnership University NHS Foundation Trust board — Wednesday 2 December 2026 — 4 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_emily_papers_R1L_2026-12-02.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/R1L_2026-12-02.md"
+  ],
+  "_meeting_ids": [
+   "R1L:2026-12-02"
+  ]
+ },
+ {
+  "id": "papers:RAL_2026-12-02:matt-discombe",
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[PAPERS] Royal Free London NHS Foundation Trust board — Wednesday 2 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_matt-discombe_papers_RAL_2026-12-02.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RAL_2026-12-02.md"
+  ],
+  "_meeting_ids": [
+   "RAL:2026-12-02"
+  ]
+ },
+ {
+  "id": "papers:RAL_2026-12-02:ella",
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[PAPERS] Royal Free London NHS Foundation Trust board — Wednesday 2 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_ella_papers_RAL_2026-12-02.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RAL_2026-12-02.md"
+  ],
+  "_meeting_ids": [
+   "RAL:2026-12-02"
+  ]
+ },
+ {
+  "id": "papers:RAT_2026-12-01:matt-discombe",
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[PAPERS] North East London NHS Foundation Trust board — Tuesday 1 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_matt-discombe_papers_RAT_2026-12-01.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RAT_2026-12-01.md"
+  ],
+  "_meeting_ids": [
+   "RAT:2026-12-01"
+  ]
+ },
+ {
+  "id": "papers:RAT_2026-12-01:ella",
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[PAPERS] North East London NHS Foundation Trust board — Tuesday 1 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_ella_papers_RAT_2026-12-01.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RAT_2026-12-01.md"
+  ],
+  "_meeting_ids": [
+   "RAT:2026-12-01"
+  ]
+ },
+ {
+  "id": "papers:REN_2026-12-02:zoe",
+  "to": "zoe.tidman@hsj.co.uk",
+  "subject": "[PAPERS] The Clatterbridge Cancer Centre NHS Foundation Trust board — Wednesday 2 December 2026 — 1 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_zoe_papers_REN_2026-12-02.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/REN_2026-12-02.md"
+  ],
+  "_meeting_ids": [
+   "REN:2026-12-02"
+  ]
+ },
+ {
+  "id": "papers:RET_2026-12-03:zoe",
+  "to": "zoe.tidman@hsj.co.uk",
+  "subject": "[PAPERS] The Walton Centre NHS Foundation Trust board — Thursday 3 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_zoe_papers_RET_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RET_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RET:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RHU_2026-12-02:mimi",
+  "to": "mimi.launder@hsj.co.uk",
+  "subject": "[PAPERS] Portsmouth Hospitals University National Health Service Trust and Isle of Wight NHS Trust board — Wednesday 2 December 2026 — 7 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_mimi_papers_RHU_2026-12-02.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RHU_2026-12-02.md"
+  ],
+  "_meeting_ids": [
+   "RHU:2026-12-02",
+   "R1F:2026-12-02"
+  ]
+ },
+ {
+  "id": "papers:RJE_2026-12-09:caitlin",
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] University Hospitals of North Midlands NHS Trust board — Wednesday 9 December 2026 — 6 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_caitlin_papers_RJE_2026-12-09.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RJE_2026-12-09.md"
+  ],
+  "_meeting_ids": [
+   "RJE:2026-12-09"
+  ]
+ },
+ {
+  "id": "papers:RK5_2026-12-03:annabelle",
+  "to": "annabelle.collins@hsj.co.uk",
+  "subject": "[PAPERS] Sherwood Forest Hospitals NHS Foundation Trust board — Thursday 3 December 2026 — 6 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_annabelle_papers_RK5_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RK5_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RK5:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RKB_2026-12-03:caitlin",
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] University Hospitals Coventry and Warwickshire NHS Trust board — Thursday 3 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_caitlin_papers_RKB_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RKB_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RKB:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RL1_2026-12-02:caitlin",
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] The Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust board — Wednesday 2 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_caitlin_papers_RL1_2026-12-02.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RL1_2026-12-02.md"
+  ],
+  "_meeting_ids": [
+   "RL1:2026-12-02"
+  ]
+ },
+ {
+  "id": "papers:RLQ_2026-12-03:caitlin",
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] Wye Valley NHS Trust board — Thursday 3 December 2026 — 2 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_caitlin_papers_RLQ_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RLQ_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RLQ:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RMP_2026-12-03:nick",
+  "to": "nick.kituno@hsj.co.uk",
+  "subject": "[PAPERS] Tameside and Glossop Integrated Care NHS Foundation Trust and Stockport NHS Foundation Trust board — Thursday 3 December 2026 — 3 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_nick_papers_RMP_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RMP_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RMP:2026-12-03",
+   "RWJ:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RMY_2026-12-03:james",
+  "to": "james.illman@hsj.co.uk",
+  "subject": "[PAPERS] Norfolk and Suffolk NHS Foundation Trust board — Thursday 3 December 2026 — 4 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_james_papers_RMY_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RMY_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RMY:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RNQ_2026-12-04:annabelle",
+  "to": "annabelle.collins@hsj.co.uk",
+  "subject": "[PAPERS] Kettering General Hospital NHS Foundation Trust and Northampton General Hospital NHS Trust board — Friday 4 December 2026 — 6 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_annabelle_papers_RNQ_2026-12-04.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RNQ_2026-12-04.md"
+  ],
+  "_meeting_ids": [
+   "RNQ:2026-12-04",
+   "RNS:2026-12-04"
+  ]
+ },
+ {
+  "id": "papers:RP4_2026-11-19:matt-discombe",
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[PAPERS] Great Ormond Street Hospital for Children NHS Foundation Trust board — Thursday 19 November 2026 — 4 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_matt-discombe_papers_RP4_2026-11-19.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RP4_2026-11-19.md"
+  ],
+  "_meeting_ids": [
+   "RP4:2026-11-19"
+  ]
+ },
+ {
+  "id": "papers:RP4_2026-11-19:ella",
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[PAPERS] Great Ormond Street Hospital for Children NHS Foundation Trust board — Thursday 19 November 2026 — 4 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_ella_papers_RP4_2026-11-19.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RP4_2026-11-19.md"
+  ],
+  "_meeting_ids": [
+   "RP4:2026-11-19"
+  ]
+ },
+ {
+  "id": "papers:RQW_2026-12-03:emily",
+  "to": "emily.townsend@hsj.co.uk",
+  "subject": "[PAPERS] The Princess Alexandra Hospital NHS Trust board — Thursday 3 December 2026 — 3 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_emily_papers_RQW_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RQW_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RQW:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RQX_2026-11-25:matt-discombe",
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[PAPERS] Homerton Healthcare NHS Foundation Trust board — Wednesday 25 November 2026 — 3 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_matt-discombe_papers_RQX_2026-11-25.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RQX_2026-11-25.md"
+  ],
+  "_meeting_ids": [
+   "RQX:2026-11-25"
+  ]
+ },
+ {
+  "id": "papers:RQX_2026-11-25:ella",
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[PAPERS] Homerton Healthcare NHS Foundation Trust board — Wednesday 25 November 2026 — 3 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_ella_papers_RQX_2026-11-25.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RQX_2026-11-25.md"
+  ],
+  "_meeting_ids": [
+   "RQX:2026-11-25"
+  ]
+ },
+ {
+  "id": "papers:RRF_2026-12-02:nick",
+  "to": "nick.kituno@hsj.co.uk",
+  "subject": "[PAPERS] Wrightington, Wigan and Leigh Teaching Hospitals NHS Foundation Trust board — Wednesday 2 December 2026 — 4 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_nick_papers_RRF_2026-12-02.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RRF_2026-12-02.md"
+  ],
+  "_meeting_ids": [
+   "RRF:2026-12-02"
+  ]
+ },
+ {
+  "id": "papers:RTR_2026-12-03:matt-mathers",
+  "to": "matt.mathers@hsj.co.uk",
+  "subject": "[PAPERS] South Tees Hospitals NHS Foundation Trust and North Tees and Hartlepool NHS Foundation Trust board — Thursday 3 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_matt-mathers_papers_RTR_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RTR_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RTR:2026-12-03",
+   "RVW:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RVR_2026-12-03:ella",
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[PAPERS] Epsom and St Helier University Hospitals NHS Trust board — Thursday 3 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_ella_papers_RVR_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RVR_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RVR:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RVV_2026-12-03:alison",
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[PAPERS] East Kent Hospitals University NHS Foundation Trust board — Thursday 3 December 2026 — 9 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_alison_papers_RVV_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RVV_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RVV:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RW5_2026-12-03:zoe",
+  "to": "zoe.tidman@hsj.co.uk",
+  "subject": "[PAPERS] Lancashire and South Cumbria NHS Foundation Trust board — Thursday 3 December 2026 — 4 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_zoe_papers_RW5_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RW5_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RW5:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RWK_2026-12-03:matt-discombe",
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[PAPERS] East London NHS Foundation Trust board — Thursday 3 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_matt-discombe_papers_RWK_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RWK_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RWK:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RWK_2026-12-03:ella",
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[PAPERS] East London NHS Foundation Trust board — Thursday 3 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_ella_papers_RWK_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RWK_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RWK:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RWP_2026-12-08:caitlin",
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] Worcestershire Acute Hospitals NHS Trust board — Tuesday 8 December 2026 — 6 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_caitlin_papers_RWP_2026-12-08.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RWP_2026-12-08.md"
+  ],
+  "_meeting_ids": [
+   "RWP:2026-12-08"
+  ]
+ },
+ {
+  "id": "papers:RWW_2026-12-02:zoe",
+  "to": "zoe.tidman@hsj.co.uk",
+  "subject": "[PAPERS] Warrington and Halton Teaching Hospitals NHS Foundation Trust and Bridgewater Community Healthcare NHS Foundation Trust board — Wednesday 2 December 2026 — 7 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_zoe_papers_RWW_2026-12-02.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RWW_2026-12-02.md"
+  ],
+  "_meeting_ids": [
+   "RWW:2026-12-02",
+   "RY2:2026-12-02"
+  ]
+ },
+ {
+  "id": "papers:RXG_2026-12-01_v2:henry",
+  "to": "henry.anderson@hsj.co.uk",
+  "subject": "[PAPERS] South West Yorkshire Partnership NHS Foundation Trust board — Tuesday 1 December 2026 (v2: added papers) — 2 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_henry_papers_RXG_2026-12-01_v2.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RXG_2026-12-01_v2.md"
+  ],
+  "_meeting_ids": [
+   "RXG:2026-12-01"
+  ]
+ },
+ {
+  "id": "papers:RXP_2026-12-02:matt-mathers",
+  "to": "matt.mathers@hsj.co.uk",
+  "subject": "[PAPERS] County Durham and Darlington NHS Foundation Trust board — Wednesday 2 December 2026 — 7 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_matt-mathers_papers_RXP_2026-12-02.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RXP_2026-12-02.md"
+  ],
+  "_meeting_ids": [
+   "RXP:2026-12-02"
+  ]
+ },
+ {
+  "id": "papers:RXT_2026-12-02:caitlin",
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] Birmingham and Solihull Mental Health NHS Foundation Trust board — Wednesday 2 December 2026 — 6 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_caitlin_papers_RXT_2026-12-02.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RXT_2026-12-02.md"
+  ],
+  "_meeting_ids": [
+   "RXT:2026-12-02"
+  ]
+ },
+ {
+  "id": "papers:RY8_2026-12-03:annabelle",
+  "to": "annabelle.collins@hsj.co.uk",
+  "subject": "[PAPERS] Derbyshire Community Health Services NHS Foundation Trust board — Thursday 3 December 2026 — 3 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_annabelle_papers_RY8_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RY8_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RY8:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RYD_2026-12-03:alison",
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[PAPERS] South East Coast Ambulance Service NHS Foundation Trust board — Thursday 3 December 2026 — 4 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_alison_papers_RYD_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RYD_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RYD:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:RYW_2026-12-03:caitlin",
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[PAPERS] Birmingham Community Healthcare NHS Foundation Trust board — Thursday 3 December 2026 — 3 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_caitlin_papers_RYW_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RYW_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "RYW:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:S1Y5D_2026-12-04:emily",
+  "to": "emily.townsend@hsj.co.uk",
+  "subject": "[PAPERS] Central East ICB board — Friday 4 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261203_emily_papers_S1Y5D_2026-12-04.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/S1Y5D_2026-12-04.md"
+  ],
+  "_meeting_ids": [
+   "S1Y5D:2026-12-04"
+  ]
+ }
+]
