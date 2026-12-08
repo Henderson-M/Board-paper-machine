@@ -2,7 +2,7 @@ Hi Henry,
 
 **Action for you:**
 1. Approve the send: 29 emails are drafted and dry-run checked (19 papers, 8 dates, 2 withdrawals) plus this report. Nothing has gone out. State is already pushed to GitHub.
-2. Two dates need a human check (neither retracted):
+2. Two dates need a human check (neither retracted). James has been emailed about both, plus Royal Papworth's agenda-only 3 Dec listing; Caitlin about WMAS's unlinked 25 Nov papers and its two December dates:
    - Norfolk and Suffolk ICB, 16 Dec (James, already alerted): the board page lists only 27 Jan and 24 Mar 2027, and the file the date came from is the agenda for a special meeting on 4 Nov.
    - ESNEFT January 2027 (James): state holds both 7 Jan and 14 Jan (14 Jan alerted). The page now lists 2027 dates only from May onwards, so it settles neither.
 3. On your beat, worth a check: North West Anglia's chair's report (8 Dec pack) summarises the national restructure as a transitional special health authority and an "NHS Group" inside DHSC. Not checked against primary sources. MPFT's pack also says ICB footprint decisions are paused to summer 2027.

@@ -1,3 +1,11 @@
+## 2026-12-08: 8 Dec sweep sent - 32/32 emails
+
+Henry approved the send and asked for the correspondents to be alerted about items needing a human check. The
+pre-send check found no meeting already alerted on GitHub. `send_batch.py` sent all 32 emails with no failures:
+19 papers, 8 dates, 2 withdrawals, 2 check requests and the run report. The check requests went to James
+(Norfolk and Suffolk ICB 16 Dec, ESNEFT 7 vs 14 Jan 2027, Royal Papworth 3 Dec agenda only) and Caitlin (WMAS
+25 Nov papers not linked; 9 Dec vs 16 Dec). Stamped from the send results only: 37 date, 21 papers, 3 withdrawn.
+
 ## 2026-12-08: Full sweep - 18 pack summaries and 37 new dates drafted, nothing sent
 
 Henry asked for a full run on Tue 8 Dec. It hit the 5-hour limit mid-afternoon with three analyses in flight. Two

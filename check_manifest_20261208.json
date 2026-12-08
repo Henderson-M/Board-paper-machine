@@ -1,0 +1,18 @@
+[
+ {
+  "id": "check:james",
+  "to": "james.illman@hsj.co.uk",
+  "subject": "[Board paper machine] 3 items on your patch need a human check",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261208_james_check.md",
+  "attach": [],
+  "_no_stamp": true
+ },
+ {
+  "id": "check:caitlin",
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[Board paper machine] WMAS papers and December date need a human check",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261208_caitlin_check.md",
+  "attach": [],
+  "_no_stamp": true
+ }
+]

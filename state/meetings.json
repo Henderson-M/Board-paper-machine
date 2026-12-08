@@ -2494,10 +2494,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": "2026-05-27T13:07:43Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-11-03] Verified: site back up after 2-Nov HTTP 500 outage; page lists 'Public Board Meeting: 8 Dec 2026, 14:00-16:30'. | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RXX_2026-12-08.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-11-03] Verified: site back up after 2-Nov HTTP 500 outage; page lists 'Public Board Meeting: 8 Dec 2026, 14:00-16:30'. | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RXX_2026-12-08.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RXX_2026-12-08.md"
   },
@@ -3828,10 +3828,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": "2026-05-27T13:09:43Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RP7_2026-12-10.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RP7_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RP7_2026-12-10.md"
   },
@@ -4470,12 +4470,12 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
-    "papers": null,
-    "summary": null,
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z",
     "withdrawn": "2026-08-17T18:00:00Z",
     "first_date_alert": "2026-05-27T13:09:43Z"
    },
-   "notes": "Joint with UH Northamptonshire (RNQ/RNS) — shared 'Boards in Common' meetings. Worth a cluster_id. | [2026-08-17] Retracted by full re-verification: not present on the org's schedule page. Page lists: 2026-09-03. | [2026-10-18] REINSTATED: the schedule page now literally lists 'Thursday 10 December 2026 9.30am Cumulus Room, Leicester Diabetes Centre, Leicester General Hospital'. It was withdrawn on 2026-08-17 when the page showed only 3 Sep; re-alerted as a new date this run. | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RWE_2026-12-10.md. DRY-RUN: alert composed, not sent.",
+   "notes": "Joint with UH Northamptonshire (RNQ/RNS) — shared 'Boards in Common' meetings. Worth a cluster_id. | [2026-08-17] Retracted by full re-verification: not present on the org's schedule page. Page lists: 2026-09-03. | [2026-10-18] REINSTATED: the schedule page now literally lists 'Thursday 10 December 2026 9.30am Cumulus Room, Leicester Diabetes Centre, Leicester General Hospital'. It was withdrawn on 2026-08-17 when the page showed only 3 Sep; re-alerted as a new date this run. | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RWE_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RWE_2026-12-10.md"
   },
@@ -9778,10 +9778,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RRU_2026-12-10.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RRU_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RRU_2026-12-10.md"
   },
@@ -9958,10 +9958,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RV3_2026-12-09.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RV3_2026-12-09.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RV3_2026-12-09.md"
   },
@@ -18164,10 +18164,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RJL_2026-12-10.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RJL_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RJL_2026-12-10.md"
   },
@@ -19532,10 +19532,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RJL_2026-12-10.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RJL_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RJL_2026-12-10.md"
   },
@@ -20683,10 +20683,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-11-16] reverify_dates.py flagged this as CONTRADICTED (page_dates: 2027-03-04, 2027-03-31) - hand-checked against its own evidence string and this is a matcher false positive, not a real contradiction: the page lists the sequence as \"...Thursday, 5 November 2026 Thursday, 3 December Thursday, 4 February Thursday, 4 March 2027\" - 3 December and 4 February are bare day-month with the year carried implicitly by the sequence (2026, then rolling into 2027), not stated adjacent to each one the way the matcher expects. 3 December 2026 is genuinely on the page. NOT retracted. last_verified left unset so the next reverify still tries it fresh rather than treating today as confirmation. | [2026-11-27] reverify flagged CONTRADICTED again - same matcher false positive documented on 2026-11-16 (bare day-month carries the year from the list). Not retracted. | [2026-12-03] Pack detected but unreadable: Incapsula block on the file for requests, headless and headed Playwright; WebFetch returned an empty page. | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RXL_2026-12-03.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-11-16] reverify_dates.py flagged this as CONTRADICTED (page_dates: 2027-03-04, 2027-03-31) - hand-checked against its own evidence string and this is a matcher false positive, not a real contradiction: the page lists the sequence as \"...Thursday, 5 November 2026 Thursday, 3 December Thursday, 4 February Thursday, 4 March 2027\" - 3 December and 4 February are bare day-month with the year carried implicitly by the sequence (2026, then rolling into 2027), not stated adjacent to each one the way the matcher expects. 3 December 2026 is genuinely on the page. NOT retracted. last_verified left unset so the next reverify still tries it fresh rather than treating today as confirmation. | [2026-11-27] reverify flagged CONTRADICTED again - same matcher false positive documented on 2026-11-16 (bare day-month carries the year from the list). Not retracted. | [2026-12-03] Pack detected but unreadable: Incapsula block on the file for requests, headless and headed Playwright; WebFetch returned an empty page. | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RXL_2026-12-03.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "summary_path": "summaries/RXL_2026-12-03.md"
   },
   {
@@ -21498,10 +21498,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RXW_2026-12-10.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RXW_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RXW_2026-12-10.md"
   },
@@ -22669,7 +22669,7 @@
    "first_seen": "2026-05-27T15:20:55Z",
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -22772,7 +22772,7 @@
    "first_seen": "2026-05-27T15:20:55Z",
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -26489,10 +26489,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": "2026-06-05T08:56:10Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RGN_2026-12-08.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RGN_2026-12-08.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RGN_2026-12-08.md"
   },
@@ -28089,10 +28089,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": "2026-06-09T19:10:18",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RGT_2026-12-09.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RGT_2026-12-09.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RGT_2026-12-09.md"
   },
@@ -28318,10 +28318,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": "2026-06-09T19:10:18",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RY4_2026-12-08.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RY4_2026-12-08.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RY4_2026-12-08.md"
   },
@@ -29667,10 +29667,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": "2026-06-15T12:00:00Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RRE_2026-12-10.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RRE_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RRE_2026-12-10.md"
   },
@@ -30367,10 +30367,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": "2026-06-24T10:35:49Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RXW_2026-12-10.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RXW_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RXW_2026-12-10.md"
   },
@@ -31167,10 +31167,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": "2026-06-24T10:35:49Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RTP_2026-12-10.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RTP_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RTP_2026-12-10.md"
   },
@@ -31794,7 +31794,8 @@
    "alerts_sent": {
     "date": "2026-06-29T10:06:26Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-12-08T21:14:31Z"
    },
    "notes": "[2026-12-08] Retracted (run-20261208-103334): Page says 'Effective July 2026, the GWH NHS FT Board was superseeded by the BSW Hospitals Group Board'; BSW Group dates listed are 2 Jul, 3 Sep, 5 Nov. No 10 December meeting. Alerted 29 Jun: withdrawal owed. | [2026-12-08] papers check: date_mismatch: GWH Trust Board table ends at 11 June 2026; page: 'Effective July 2026, the GWH NHS FT Board was superseeded by the BSW Hospitals Group Board.' BSW Group dates listed: 02 July, 03 September, 05 Novemb",
    "date_review": {
@@ -39727,7 +39728,9 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "last_verified": "2026-12-03T10:46:43Z",
    "alerts_sent": {
-    "date": "2026-09-10T22:01:10Z"
+    "date": "2026-09-10T22:01:10Z",
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
    "pack_files": [
     {
@@ -39737,7 +39740,7 @@
     }
    ],
    "summary_path": "summaries/RKL_2026-12-07.md",
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RKL_2026-12-07.md. DRY-RUN: alert composed, not sent."
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RKL_2026-12-07.md. Papers alert sent 2026-12-08T21:14:31Z."
   },
   {
    "id": "RXP:2026-09-24",
@@ -46088,10 +46091,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": "2026-11-03T14:05:00Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-11-02] run-20261102-105043: 13 Oct 2026 Board in Common pack: 'next part one (public) meeting ... 9.30am on Tuesday 08 December'. Year not printed; 2026 inferred from pack date and weekday (8 Dec 2026 is a Tuesday; in 2027 it is a Wednesday). | date_source: pack | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RBD_2026-12-08.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-11-02] run-20261102-105043: 13 Oct 2026 Board in Common pack: 'next part one (public) meeting ... 9.30am on Tuesday 08 December'. Year not printed; 2026 inferred from pack date and weekday (8 Dec 2026 is a Tuesday; in 2027 it is a Wednesday). | date_source: pack | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RBD_2026-12-08.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RBD_2026-12-08.md"
   },
@@ -46115,10 +46118,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": "2026-11-03T14:05:00Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-11-02] run-20261102-105043: Same Boards in Common pack as RBD:2026-12-08 (shared meeting). | date_source: pack | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RBD_2026-12-08.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-11-02] run-20261102-105043: Same Boards in Common pack as RBD:2026-12-08 (shared meeting). | date_source: pack | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RBD_2026-12-08.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "last_verified": "2026-11-02T12:05:00Z",
    "summary_path": "summaries/RBD_2026-12-08.md"
   },
@@ -46277,7 +46280,8 @@
    "alerts_sent": {
     "date": "2026-11-05T16:39:46Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-12-08T21:14:31Z"
    },
    "notes": "[2026-12-08] Retracted (run-20261208-103334): 14 December is only the public-questions deadline; the board meets in common with Northamptonshire ICB on Thursday 17 December 2026. Alerted 5 Nov: withdrawal owed. | [2026-12-08] papers check: date_mismatch: Shared LLR/Northants page shows only 'Board meeting will be held ... Thursday 17 December 2026 ... held in common with the Board of NHS Northamptonshire ICB. Meeting papers will be available nearer th",
    "last_verified": "2026-12-08T10:35:31Z",
@@ -46368,7 +46372,8 @@
    "alerts_sent": {
     "date": "2026-11-05T16:39:46Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-12-08T21:14:31Z"
    },
    "notes": "[2026-12-08] Retracted (run-20261208-103334): 14 December is only the public-questions deadline ('Questions received after 12:00pm on Monday 14 December 2026 may not be considered'); the LLR/Northamptonshire board meets in common on Thursday 17 December 2026. Alerted 5 Nov: withdrawal owed. | [2026-12-08] papers check: date_mismatch: Page: 'Board meeting will be held in person on Thursday 17 December 2026 at 09:30am ... in common' (Kettering, held in common with Northamptonshire). '14 December 2026' appears only as: 'Questions rec",
    "last_verified": "2026-12-08T10:35:31Z",
@@ -47940,10 +47945,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": "2026-11-16T14:05:00Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "Detected 2026-11-16T10:55:00Z via prescan.py literal extraction (run-20261116-105038) | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RYR_2026-12-10.md. DRY-RUN: alert composed, not sent.",
+   "notes": "Detected 2026-11-16T10:55:00Z via prescan.py literal extraction (run-20261116-105038) | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RYR_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "detected_method": "prescan_literal",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RYR_2026-12-10.md"
@@ -50169,7 +50174,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50192,7 +50197,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50215,7 +50220,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50238,7 +50243,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50261,7 +50266,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50284,7 +50289,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50307,7 +50312,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50330,7 +50335,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50353,7 +50358,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50376,7 +50381,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50399,7 +50404,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50422,7 +50427,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50445,7 +50450,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50468,7 +50473,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50491,7 +50496,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50514,7 +50519,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50537,7 +50542,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50560,7 +50565,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50583,7 +50588,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50606,7 +50611,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50629,7 +50634,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50652,7 +50657,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50675,7 +50680,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50698,7 +50703,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50722,7 +50727,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50746,7 +50751,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50770,7 +50775,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50794,7 +50799,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50818,7 +50823,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50842,7 +50847,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50865,7 +50870,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50888,7 +50893,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50911,7 +50916,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50934,7 +50939,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -50957,7 +50962,7 @@
    "last_checked": "2026-12-08T10:52:31Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
@@ -51016,10 +51021,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Meeting created from a late-published pack found by the papers watchlist (run-20261208-103334); date literal on the pack cover. | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RBT_2026-11-26.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Meeting created from a late-published pack found by the papers watchlist (run-20261208-103334); date literal on the pack cover. | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RBT_2026-11-26.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "detected_method": "watchlist_pack",
    "_new_run": "run-20261208-103334",
    "summary_path": "summaries/RBT_2026-11-26.md"
@@ -51045,10 +51050,10 @@
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-08T21:14:31Z",
+    "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Meeting created from a late-published pack found by the papers watchlist (run-20261208-103334); date literal on the pack cover. | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RRJ_2026-11-04.md. DRY-RUN: alert composed, not sent.",
+   "notes": "[2026-12-08] Meeting created from a late-published pack found by the papers watchlist (run-20261208-103334); date literal on the pack cover. | [2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RRJ_2026-11-04.md. Papers alert sent 2026-12-08T21:14:31Z.",
    "detected_method": "watchlist_pack",
    "_new_run": "run-20261208-103334",
    "summary_path": "summaries/RRJ_2026-11-04.md"
