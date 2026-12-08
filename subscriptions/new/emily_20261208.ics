@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:R1L-2027-02-03@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Essex Partnership University NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+URL:https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:R1L-2027-04-07@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Essex Partnership University NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+URL:https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:R1L-2027-06-02@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Essex Partnership University NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+URL:https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:R1L-2027-08-04@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Essex Partnership University NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+URL:https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:R1L-2027-10-06@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Essex Partnership University NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+URL:https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:R1L-2027-12-01@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Essex Partnership University NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+URL:https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+END:VEVENT
+END:VCALENDAR

@@ -4,7 +4,7 @@ PRODID:-//HSJ//Board paper machine//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:RKL-2026-06-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 SUMMARY:RKL — Trust Board papers Part 1 - June 2026
@@ -13,7 +13,7 @@ URL:https://www.westlondon.nhs.uk/about-us/trust-board/board-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:RAT-2026-06-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
 SUMMARY:RAT — Board of Directors (public)
@@ -22,7 +22,7 @@ URL:https://www.nelft.nhs.uk/about-us-board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:RAL-2026-06-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
 SUMMARY:RAL — Trust board meeting
@@ -31,7 +31,7 @@ URL:https://www.royalfree.nhs.uk/about-us/trust-board/trust-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RKL-2026-06-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:RKL — Trust Board Meeting (Part 1\, public)
@@ -40,7 +40,7 @@ URL:https://www.westlondon.nhs.uk/about-us/trust-board/board-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:QMF-2026-06-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260611
 DTEND;VALUE=DATE:20260612
 SUMMARY:QMF — North East London ICB Board Meeting
@@ -49,7 +49,7 @@ URL:https://northeastlondon.icb.nhs.uk/about-us/about-nhs-north-east-london/our-
 END:VEVENT
 BEGIN:VEVENT
 UID:Z9B2Z-2026-06-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260617
 DTEND;VALUE=DATE:20260618
 SUMMARY:Z9B2Z — West and North London Board of Members
@@ -58,7 +58,7 @@ URL:https://www.westandnorthlondon.icb.nhs.uk/how-we-are-run/meetings/w-plus-nl-
 END:VEVENT
 BEGIN:VEVENT
 UID:RP4-2026-06-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:RP4 — Trust Board Meeting
@@ -67,7 +67,7 @@ URL:https://www.gosh.nhs.uk/about-us/who-we-are/organisational-structure/trust-b
 END:VEVENT
 BEGIN:VEVENT
 UID:RRU-2026-06-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:RRU — Public Board Meeting
@@ -76,7 +76,7 @@ URL:https://www.londonambulance.nhs.uk/about-us/how-we-are-run/trust-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:G6V2S-2026-06-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
 SUMMARY:G6V2S — NLFT Board (in Public) Meeting - Year-End
@@ -85,7 +85,7 @@ URL:https://www.northlondonmentalhealth.nhs.uk/meetings-and-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:RV3-2026-06-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:RV3 — Trust Board Meeting
@@ -94,7 +94,7 @@ URL:https://www.cnwl.nhs.uk/about/planning-performance-and-reports
 END:VEVENT
 BEGIN:VEVENT
 UID:RF4-2026-06-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260625
 DTEND;VALUE=DATE:20260626
 SUMMARY:RF4 — Extraordinary Trust Board (Public) - 2025-26 Annual Report and Accounts Presentation
@@ -103,7 +103,7 @@ URL:https://www.bhrhospitals.nhs.uk/papers-minutes/
 END:VEVENT
 BEGIN:VEVENT
 UID:RRV-2026-06-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260625
 DTEND;VALUE=DATE:20260626
 SUMMARY:RRV — Board meeting
@@ -112,7 +112,7 @@ URL:https://www.uclh.nhs.uk/about-us/who-we-are/board-directors/board-meetings-a
 END:VEVENT
 BEGIN:VEVENT
 UID:RQX-2026-07-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:RQX — Board Meeting
@@ -120,17 +120,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.homerton.nhs.uk
 URL:https://www.homerton.nhs.uk/board-papers/
 END:VEVENT
 BEGIN:VEVENT
-UID:RF4-2026-07-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260702
-DTEND;VALUE=DATE:20260703
-SUMMARY:RF4 — Trust Board (Public)
-DESCRIPTION:Detected by Board paper machine. Source: https://www.bhrhospitals.nhs.uk/papers-minutes/
-URL:https://www.bhrhospitals.nhs.uk/papers-minutes/
-END:VEVENT
-BEGIN:VEVENT
 UID:RAN-2026-07-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:RAN — Trust Board Meeting
@@ -138,8 +129,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.rnoh.nhs.uk/abo
 URL:https://www.rnoh.nhs.uk/about-us/corporate-information/board-meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:RF4-2026-07-02@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+SUMMARY:RF4 — Trust Board (Public)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.bhrhospitals.nhs.uk/papers-minutes/
+URL:https://www.bhrhospitals.nhs.uk/papers-minutes/
+END:VEVENT
+BEGIN:VEVENT
 UID:R1H-2026-07-08@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260708
 DTEND;VALUE=DATE:20260709
 SUMMARY:R1H — Trust Board (Part 1\, public)
@@ -148,7 +148,7 @@ URL:https://www.bartshealth.nhs.uk/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RP4-2026-07-16@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260717
 SUMMARY:RP4 — Trust Board Meeting
@@ -157,7 +157,7 @@ URL:https://www.gosh.nhs.uk/about-us/who-we-are/organisational-structure/trust-b
 END:VEVENT
 BEGIN:VEVENT
 UID:Z9B2Z-2026-07-22@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:Z9B2Z — NHS West and North London Board Meeting
@@ -166,7 +166,7 @@ URL:https://www.westandnorthlondon.icb.nhs.uk/how-we-are-run/meetings/w-plus-nl-
 END:VEVENT
 BEGIN:VEVENT
 UID:RKE-2026-07-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260723
 DTEND;VALUE=DATE:20260724
 SUMMARY:RKE — Trust Board Meeting
@@ -174,17 +174,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.whittington.nhs
 URL:https://www.whittington.nhs.uk/default.asp?c=20208
 END:VEVENT
 BEGIN:VEVENT
-UID:RWK-2026-07-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260723
-DTEND;VALUE=DATE:20260724
-SUMMARY:RWK — Trust Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings
-URL:https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:RRV-2026-07-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260723
 DTEND;VALUE=DATE:20260724
 SUMMARY:RRV — Board meeting
@@ -192,8 +183,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.uclh.nhs.uk/abo
 URL:https://www.uclh.nhs.uk/about-us/who-we-are/board-directors/board-meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
+UID:RWK-2026-07-23@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+SUMMARY:RWK — Trust Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings
+URL:https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:G6V2S-2026-07-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260728
 DTEND;VALUE=DATE:20260729
 SUMMARY:G6V2S — NLFT Board (in Public) Meeting
@@ -201,17 +201,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.northlondonment
 URL:https://www.northlondonmentalhealth.nhs.uk/meetings-and-papers/
 END:VEVENT
 BEGIN:VEVENT
-UID:RAS-2026-07-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260728
-DTEND;VALUE=DATE:20260729
-SUMMARY:RAS — Board in Common - Public Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provider-group.nhs.uk/events
-URL:https://www.nwl-acute-provider-group.nhs.uk/events
-END:VEVENT
-BEGIN:VEVENT
 UID:R1K-2026-07-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260728
 DTEND;VALUE=DATE:20260729
 SUMMARY:R1K — Board in Common - Tuesday 28 July 2026
@@ -219,17 +210,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provi
 URL:https://www.nwl-acute-provider-collaborative.nhs.uk/events
 END:VEVENT
 BEGIN:VEVENT
-UID:RYJ-2026-07-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+UID:RAS-2026-07-28@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260728
 DTEND;VALUE=DATE:20260729
-SUMMARY:RYJ — Board in Common - Tuesday 28 July 2026
-DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provider-collaborative.nhs.uk/events
-URL:https://www.nwl-acute-provider-collaborative.nhs.uk/events
+SUMMARY:RAS — Board in Common - Public Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provider-group.nhs.uk/events
+URL:https://www.nwl-acute-provider-group.nhs.uk/events
 END:VEVENT
 BEGIN:VEVENT
 UID:RQM-2026-07-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260728
 DTEND;VALUE=DATE:20260729
 SUMMARY:RQM — Board in Common - Tuesday 28 July 2026
@@ -237,8 +228,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provi
 URL:https://www.nwl-acute-provider-collaborative.nhs.uk/events
 END:VEVENT
 BEGIN:VEVENT
+UID:RYJ-2026-07-28@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+SUMMARY:RYJ — Board in Common - Tuesday 28 July 2026
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provider-collaborative.nhs.uk/events
+URL:https://www.nwl-acute-provider-collaborative.nhs.uk/events
+END:VEVENT
+BEGIN:VEVENT
 UID:QMF-2026-07-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260729
 DTEND;VALUE=DATE:20260730
 SUMMARY:QMF — North East London ICB Board Meeting
@@ -247,7 +247,7 @@ URL:https://northeastlondon.icb.nhs.uk/about-us/about-nhs-north-east-london/our-
 END:VEVENT
 BEGIN:VEVENT
 UID:RAT-2026-07-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260730
 DTEND;VALUE=DATE:20260731
 SUMMARY:RAT — Public Board of Directors Meeting
@@ -256,7 +256,7 @@ URL:https://www.nelft.nhs.uk/about-us-board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:RQX-2026-07-31@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:RQX — Board of Directors Meeting (inferred from bi-monthly pattern)
@@ -265,7 +265,7 @@ URL:https://www.homerton.nhs.uk/board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:RAL-2026-09-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:RAL — Trust board meeting
@@ -274,7 +274,7 @@ URL:https://www.royalfree.nhs.uk/about-us/trust-board/trust-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RAN-2026-09-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:RAN — Trust Board Meeting
@@ -283,7 +283,7 @@ URL:https://www.rnoh.nhs.uk/about-us/corporate-information/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RF4-2026-09-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:RF4 — Trust Board (Public)
@@ -292,7 +292,7 @@ URL:https://www.bhrhospitals.nhs.uk/papers-minutes/
 END:VEVENT
 BEGIN:VEVENT
 UID:R1H-2026-09-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:R1H — Trust Board Meeting
@@ -301,7 +301,7 @@ URL:https://www.bartshealth.nhs.uk/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RKL-2026-09-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:RKL — Trust Board Meeting (Part 1\, public)
@@ -310,7 +310,7 @@ URL:https://www.westlondon.nhs.uk/about-us/trust-board/board-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:RRU-2026-09-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:RRU — Public Board Meeting
@@ -319,7 +319,7 @@ URL:https://www.londonambulance.nhs.uk/about-us/how-we-are-run/trust-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:G6V2S-2026-09-22@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:G6V2S — NLFT Board (in Public) Meeting
@@ -328,7 +328,7 @@ URL:https://www.northlondonmentalhealth.nhs.uk/meetings-and-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:Z9B2Z-2026-09-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:Z9B2Z — NHS West and North London Board of Members (AGM)
@@ -336,35 +336,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.westandnorthlon
 URL:https://www.westandnorthlondon.icb.nhs.uk/how-we-are-run/meetings/w-plus-nl-board-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:RAN-2026-09-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20260925
-SUMMARY:RAN — Annual General Meeting (AGM)
-DESCRIPTION:Detected by Board paper machine. Source: https://www.rnoh.nhs.uk/about-us/corporate-information/board-meetings
-URL:https://www.rnoh.nhs.uk/about-us/corporate-information/board-meetings
-END:VEVENT
-BEGIN:VEVENT
-UID:RWK-2026-09-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20260925
-SUMMARY:RWK — Trust Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings
-URL:https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings
-END:VEVENT
-BEGIN:VEVENT
-UID:RRV-2026-09-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20260925
-SUMMARY:RRV — Board meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.uclh.nhs.uk/about-us/who-we-are/board-directors/board-meetings-and-papers
-URL:https://www.uclh.nhs.uk/about-us/who-we-are/board-directors/board-meetings-and-papers
-END:VEVENT
-BEGIN:VEVENT
 UID:RAL-2026-09-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
 SUMMARY:RAL — Board meeting
@@ -372,8 +345,35 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.royalfree.nhs.u
 URL:https://www.royalfree.nhs.uk/about-us/trust-board/trust-board-meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:RAN-2026-09-24@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:RAN — Annual General Meeting (AGM)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.rnoh.nhs.uk/about-us/corporate-information/board-meetings
+URL:https://www.rnoh.nhs.uk/about-us/corporate-information/board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RRV-2026-09-24@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:RRV — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.uclh.nhs.uk/about-us/who-we-are/board-directors/board-meetings-and-papers
+URL:https://www.uclh.nhs.uk/about-us/who-we-are/board-directors/board-meetings-and-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:RWK-2026-09-24@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:RWK — Trust Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings
+URL:https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RKE-2026-09-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:RKE — Trust Board Meeting (2025-26 AGM)
@@ -381,26 +381,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.whittington.nhs
 URL:https://www.whittington.nhs.uk/default.asp?c=20208
 END:VEVENT
 BEGIN:VEVENT
-UID:RP4-2026-09-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-SUMMARY:RP4 — Trust Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.gosh.nhs.uk/about-us/who-we-are/organisational-structure/trust-board/trust-board-meetings/
-URL:https://www.gosh.nhs.uk/about-us/who-we-are/organisational-structure/trust-board/trust-board-meetings/
-END:VEVENT
-BEGIN:VEVENT
-UID:RV3-2026-09-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-SUMMARY:RV3 — Trust Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.cnwl.nhs.uk/about/planning-performance-and-reports
-URL:https://www.cnwl.nhs.uk/about/planning-performance-and-reports
-END:VEVENT
-BEGIN:VEVENT
 UID:QMF-2026-09-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:QMF — North East London ICB Board Meeting
@@ -408,8 +390,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://northeastlondon.icb
 URL:https://northeastlondon.icb.nhs.uk/about-us/about-nhs-north-east-london/our-board/board-meetings-and-papers/
 END:VEVENT
 BEGIN:VEVENT
+UID:RP4-2026-09-30@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:RP4 — Trust Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.gosh.nhs.uk/about-us/who-we-are/organisational-structure/trust-board/trust-board-meetings/
+URL:https://www.gosh.nhs.uk/about-us/who-we-are/organisational-structure/trust-board/trust-board-meetings/
+END:VEVENT
+BEGIN:VEVENT
 UID:RQX-2026-09-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:RQX — Board of Directors Meeting (inferred from bi-monthly pattern)
@@ -417,8 +408,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.homerton.nhs.uk
 URL:https://www.homerton.nhs.uk/board-papers/
 END:VEVENT
 BEGIN:VEVENT
+UID:RV3-2026-09-30@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:RV3 — Trust Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.cnwl.nhs.uk/about/planning-performance-and-reports
+URL:https://www.cnwl.nhs.uk/about/planning-performance-and-reports
+END:VEVENT
+BEGIN:VEVENT
 UID:RAL-2026-10-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:RAL — Trust Board Meeting
@@ -427,7 +427,7 @@ URL:https://www.royalfree.nhs.uk/about-us/trust-board/trust-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RAT-2026-10-13@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:RAT — Public Board of Directors Meeting
@@ -435,17 +435,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.nelft.nhs.uk/ab
 URL:https://www.nelft.nhs.uk/about-us-board-papers/
 END:VEVENT
 BEGIN:VEVENT
-UID:RAS-2026-10-20@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-SUMMARY:RAS — Board in Common - Public Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provider-group.nhs.uk/events
-URL:https://www.nwl-acute-provider-group.nhs.uk/events
-END:VEVENT
-BEGIN:VEVENT
 UID:R1K-2026-10-20@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:R1K — Board in Common - Tuesday 20 October 2026
@@ -453,17 +444,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provi
 URL:https://www.nwl-acute-provider-collaborative.nhs.uk/events
 END:VEVENT
 BEGIN:VEVENT
-UID:RYJ-2026-10-20@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+UID:RAS-2026-10-20@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:RYJ — Board in Common - Tuesday 20 October 2026
-DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provider-collaborative.nhs.uk/events
-URL:https://www.nwl-acute-provider-collaborative.nhs.uk/events
+SUMMARY:RAS — Board in Common - Public Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provider-group.nhs.uk/events
+URL:https://www.nwl-acute-provider-group.nhs.uk/events
 END:VEVENT
 BEGIN:VEVENT
 UID:RQM-2026-10-20@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:RQM — Board in Common - Tuesday 20 October 2026
@@ -471,17 +462,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provi
 URL:https://www.nwl-acute-provider-collaborative.nhs.uk/events
 END:VEVENT
 BEGIN:VEVENT
-UID:Z9B2Z-2026-10-21@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-SUMMARY:Z9B2Z — NHS West and North London Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.westandnorthlondon.icb.nhs.uk/how-we-are-run/meetings/w-plus-nl-board-meetings
-URL:https://www.westandnorthlondon.icb.nhs.uk/how-we-are-run/meetings/w-plus-nl-board-meetings
+UID:RYJ-2026-10-20@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:RYJ — Board in Common - Tuesday 20 October 2026
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provider-collaborative.nhs.uk/events
+URL:https://www.nwl-acute-provider-collaborative.nhs.uk/events
 END:VEVENT
 BEGIN:VEVENT
 UID:RKL-2026-10-21@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:RKL — Trust Board Meeting (Part 1\, public)
@@ -490,7 +481,7 @@ URL:https://www.westlondon.nhs.uk/about-us/trust-board/board-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:RV3-2026-10-21@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:RV3 — Board in Common (with Central London Community Healthcare and West London NHS Trust)
@@ -498,8 +489,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.cnwl.nhs.uk/abo
 URL:https://www.cnwl.nhs.uk/about/planning-performance-and-reports
 END:VEVENT
 BEGIN:VEVENT
+UID:Z9B2Z-2026-10-21@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Z9B2Z — NHS West and North London Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.westandnorthlondon.icb.nhs.uk/how-we-are-run/meetings/w-plus-nl-board-meetings
+URL:https://www.westandnorthlondon.icb.nhs.uk/how-we-are-run/meetings/w-plus-nl-board-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RAN-2026-11-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:RAN — Trust Board Meeting
@@ -508,7 +508,7 @@ URL:https://www.rnoh.nhs.uk/about-us/corporate-information/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RF4-2026-11-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:RF4 — Board meeting (public)
@@ -517,7 +517,7 @@ URL:https://www.bhrhospitals.nhs.uk/papers-minutes/
 END:VEVENT
 BEGIN:VEVENT
 UID:R1H-2026-11-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:R1H — Trust Board Meeting
@@ -526,7 +526,7 @@ URL:https://www.bartshealth.nhs.uk/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RP4-2026-11-19@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:RP4 — Trust Board Meeting
@@ -535,7 +535,7 @@ URL:https://www.gosh.nhs.uk/about-us/who-we-are/organisational-structure/trust-b
 END:VEVENT
 BEGIN:VEVENT
 UID:G6V2S-2026-11-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:G6V2S — NLFT Board (in Public) Meeting
@@ -544,7 +544,7 @@ URL:https://www.northlondonmentalhealth.nhs.uk/meetings-and-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:QMF-2026-11-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:QMF — North East London ICB Board Meeting
@@ -553,7 +553,7 @@ URL:https://northeastlondon.icb.nhs.uk/about-us/about-nhs-north-east-london/our-
 END:VEVENT
 BEGIN:VEVENT
 UID:RQX-2026-11-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:RQX — Board of Directors meeting in public
@@ -562,7 +562,7 @@ URL:https://www.homerton.nhs.uk/board-of-directors
 END:VEVENT
 BEGIN:VEVENT
 UID:RRV-2026-11-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:RRV — Board meeting
@@ -571,7 +571,7 @@ URL:https://www.uclh.nhs.uk/about-us/who-we-are/board-directors/board-meetings-a
 END:VEVENT
 BEGIN:VEVENT
 UID:RAT-2026-12-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:RAT — Public Board of Directors Meeting
@@ -580,7 +580,7 @@ URL:https://www.nelft.nhs.uk/about-us-board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:RAL-2026-12-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:RAL — Trust Board Meeting
@@ -589,7 +589,7 @@ URL:https://www.royalfree.nhs.uk/about-us/trust-board/trust-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RWK-2026-12-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:RWK — Trust Board Meeting
@@ -598,7 +598,7 @@ URL:https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:RKL-2026-12-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:RKL — Board Meeting - Part 1 (Open to Public)
@@ -607,7 +607,7 @@ URL:https://www.westlondon.nhs.uk/about-us/trust-board/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RV3-2026-12-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:RV3 — Trust Board Meeting
@@ -616,7 +616,7 @@ URL:https://www.cnwl.nhs.uk/about/planning-performance-and-reports
 END:VEVENT
 BEGIN:VEVENT
 UID:RRU-2026-12-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:RRU — Public Board Meeting
@@ -625,7 +625,7 @@ URL:https://www.londonambulance.nhs.uk/about-us/how-we-are-run/trust-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RKE-2026-12-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:RKE — Trust Board Meeting
@@ -634,7 +634,7 @@ URL:https://www.whittington.nhs.uk/default.asp?c=20208
 END:VEVENT
 BEGIN:VEVENT
 UID:R1H-2027-01-13@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:R1H — Trust Board Meeting
@@ -642,17 +642,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.bartshealth.nhs
 URL:https://www.bartshealth.nhs.uk/board-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:RWK-2027-01-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-SUMMARY:RWK — Trust Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings
-URL:https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:G6V2S-2027-01-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:G6V2S — NLFT Board (in Public) Meeting
@@ -660,17 +651,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.northlondonment
 URL:https://www.northlondonmentalhealth.nhs.uk/meetings-and-papers/
 END:VEVENT
 BEGIN:VEVENT
-UID:RAS-2027-01-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-SUMMARY:RAS — Board in Common - Public Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provider-group.nhs.uk/events
-URL:https://www.nwl-acute-provider-group.nhs.uk/events
-END:VEVENT
-BEGIN:VEVENT
 UID:R1K-2027-01-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:R1K — Board in Common - Tuesday 26 January 2027
@@ -678,17 +660,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provi
 URL:https://www.nwl-acute-provider-collaborative.nhs.uk/events
 END:VEVENT
 BEGIN:VEVENT
-UID:RYJ-2027-01-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+UID:RAS-2027-01-26@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:RYJ — Board in Common - Tuesday 26 January 2027
-DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provider-collaborative.nhs.uk/events
-URL:https://www.nwl-acute-provider-collaborative.nhs.uk/events
+SUMMARY:RAS — Board in Common - Public Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provider-group.nhs.uk/events
+URL:https://www.nwl-acute-provider-group.nhs.uk/events
 END:VEVENT
 BEGIN:VEVENT
 UID:RQM-2027-01-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:RQM — Board in Common - Tuesday 26 January 2027
@@ -696,8 +678,26 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provi
 URL:https://www.nwl-acute-provider-collaborative.nhs.uk/events
 END:VEVENT
 BEGIN:VEVENT
+UID:RWK-2027-01-26@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:RWK — Trust Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings
+URL:https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RYJ-2027-01-26@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:RYJ — Board in Common - Tuesday 26 January 2027
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nwl-acute-provider-collaborative.nhs.uk/events
+URL:https://www.nwl-acute-provider-collaborative.nhs.uk/events
+END:VEVENT
+BEGIN:VEVENT
 UID:Z9B2Z-2027-01-27@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Z9B2Z — NHS West and North London Board of Members
@@ -705,17 +705,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.westandnorthlon
 URL:https://www.westandnorthlondon.icb.nhs.uk/how-we-are-run/meetings/w-plus-nl-board-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:RKE-2027-01-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:RKE — Trust Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.whittington.nhs.uk/default.asp?c=20208
-URL:https://www.whittington.nhs.uk/default.asp?c=20208
-END:VEVENT
-BEGIN:VEVENT
 UID:QMF-2027-01-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:QMF — North East London ICB Board Meeting
@@ -723,8 +714,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://northeastlondon.icb
 URL:https://northeastlondon.icb.nhs.uk/about-us/about-nhs-north-east-london/our-board/board-meetings-and-papers/
 END:VEVENT
 BEGIN:VEVENT
+UID:RKE-2027-01-28@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:RKE — Trust Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.whittington.nhs.uk/default.asp?c=20208
+URL:https://www.whittington.nhs.uk/default.asp?c=20208
+END:VEVENT
+BEGIN:VEVENT
 UID:RRV-2027-01-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:University College London Hospitals NHS Foundation Trust — Board meeting
@@ -733,7 +733,7 @@ URL:https://www.uclh.nhs.uk/download_file/019fd810-d843-4f90-8f57-1211b88e439a/6
 END:VEVENT
 BEGIN:VEVENT
 UID:RAT-2027-02-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:RAT — Public Board of Directors Meeting
@@ -742,7 +742,7 @@ URL:https://www.nelft.nhs.uk/about-us-board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:RAL-2027-02-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Royal Free London NHS Foundation Trust — Board meeting
@@ -751,7 +751,7 @@ URL:https://www.royalfree.nhs.uk/about-us/trust-board/trust-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RAN-2027-03-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:RAN — Trust Board Meeting
@@ -760,7 +760,7 @@ URL:https://www.rnoh.nhs.uk/about-us/corporate-information/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:R1H-2027-03-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:R1H — Trust Board Meeting
@@ -769,7 +769,7 @@ URL:https://www.bartshealth.nhs.uk/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RV3-2027-03-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:RV3 — Board of Directors meeting
@@ -778,7 +778,7 @@ URL:https://www.cnwl.nhs.uk/about/planning-performance-and-reports
 END:VEVENT
 BEGIN:VEVENT
 UID:RRU-2027-03-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:RRU — Public Board Meeting
@@ -787,7 +787,7 @@ URL:https://www.londonambulance.nhs.uk/about-us/how-we-are-run/trust-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RWK-2027-03-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:RWK — Trust Board Meeting
@@ -796,7 +796,7 @@ URL:https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:G6V2S-2027-03-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:G6V2S — NLFT Board (in Public) Meeting
@@ -805,7 +805,7 @@ URL:https://www.northlondonmentalhealth.nhs.uk/meetings-and-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:RAT-2027-03-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:RAT — Public Board of Directors Meeting
@@ -814,7 +814,7 @@ URL:https://www.nelft.nhs.uk/about-us-board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:Z9B2Z-2027-03-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Z9B2Z — West and North London Board of Members
@@ -823,7 +823,7 @@ URL:https://www.westandnorthlondon.icb.nhs.uk/how-we-are-run/meetings/w-plus-nl-
 END:VEVENT
 BEGIN:VEVENT
 UID:RKE-2027-03-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:RKE — Trust Board Meeting
@@ -832,7 +832,7 @@ URL:https://www.whittington.nhs.uk/default.asp?c=20208
 END:VEVENT
 BEGIN:VEVENT
 UID:QMF-2027-03-31@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:QMF — North East London ICB Board Meeting
@@ -841,7 +841,7 @@ URL:https://northeastlondon.icb.nhs.uk/about-us/about-nhs-north-east-london/our-
 END:VEVENT
 BEGIN:VEVENT
 UID:RAN-2027-05-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:RAN — Trust Board Meeting
@@ -850,7 +850,7 @@ URL:https://www.rnoh.nhs.uk/about-us/corporate-information/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:R1H-2027-05-12@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:R1H — Trust Board Meeting
@@ -859,7 +859,7 @@ URL:https://www.bartshealth.nhs.uk/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RWK-2027-05-20@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:RWK — Trust Board Meeting
@@ -868,7 +868,7 @@ URL:https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:QMF-2027-05-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:North East London ICB — North East London ICB Board Meeting
@@ -877,7 +877,7 @@ URL:https://northeastlondon.icb.nhs.uk/board-meetings/north-east-london-icb-boar
 END:VEVENT
 BEGIN:VEVENT
 UID:RV3-2027-06-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:RV3 — Board of Directors meeting
@@ -886,7 +886,7 @@ URL:https://www.cnwl.nhs.uk/about/planning-performance-and-reports
 END:VEVENT
 BEGIN:VEVENT
 UID:RAN-2027-07-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:RAN — Trust Board Meeting
@@ -895,7 +895,7 @@ URL:https://www.rnoh.nhs.uk/about-us/corporate-information/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:R1H-2027-07-14@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:R1H — Trust Board Meeting
@@ -904,7 +904,7 @@ URL:https://www.bartshealth.nhs.uk/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RWK-2027-07-22@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:RWK — Trust Board Meeting
@@ -913,7 +913,7 @@ URL:https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:QMF-2027-07-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:North East London ICB — North East London ICB Board Meeting
@@ -922,7 +922,7 @@ URL:https://northeastlondon.icb.nhs.uk/board-meetings/north-east-london-icb-boar
 END:VEVENT
 BEGIN:VEVENT
 UID:RAN-2027-09-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:RAN — Trust Board Meeting
@@ -931,7 +931,7 @@ URL:https://www.rnoh.nhs.uk/about-us/corporate-information/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:R1H-2027-09-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:R1H — Board meeting
@@ -939,17 +939,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.bartshealth.nhs
 URL:https://www.bartshealth.nhs.uk/board-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:RV3-2027-09-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270929
-DTEND;VALUE=DATE:20270930
-SUMMARY:RV3 — Board of Directors meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.cnwl.nhs.uk/about/planning-performance-and-reports
-URL:https://www.cnwl.nhs.uk/about/planning-performance-and-reports
-END:VEVENT
-BEGIN:VEVENT
 UID:QMF-2027-09-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:North East London ICB — North East London ICB Board Meeting
@@ -957,8 +948,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://northeastlondon.icb
 URL:https://northeastlondon.icb.nhs.uk/board-meetings/north-east-london-icb-board-meeting-26/
 END:VEVENT
 BEGIN:VEVENT
+UID:RV3-2027-09-29@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:RV3 — Board of Directors meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.cnwl.nhs.uk/about/planning-performance-and-reports
+URL:https://www.cnwl.nhs.uk/about/planning-performance-and-reports
+END:VEVENT
+BEGIN:VEVENT
 UID:RWK-2027-09-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:RWK — Trust Board Meeting
@@ -967,7 +967,7 @@ URL:https://www.elft.nhs.uk/information-about-elft/our-board/trust-board-meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:RAN-2027-11-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:RAN — Trust Board Meeting
@@ -976,7 +976,7 @@ URL:https://www.rnoh.nhs.uk/about-us/corporate-information/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:R1H-2027-11-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271111
 SUMMARY:R1H — Trust Board Meeting
@@ -985,7 +985,7 @@ URL:https://www.bartshealth.nhs.uk/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:QMF-2027-11-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20271124
 DTEND;VALUE=DATE:20271125
 SUMMARY:North East London ICB — North East London ICB Board Meeting
@@ -994,7 +994,7 @@ URL:https://northeastlondon.icb.nhs.uk/board-meetings/north-east-london-icb-boar
 END:VEVENT
 BEGIN:VEVENT
 UID:RV3-2027-12-08@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20271208
 DTEND;VALUE=DATE:20271209
 SUMMARY:RV3 — Board of Directors meeting
@@ -1003,7 +1003,7 @@ URL:https://www.cnwl.nhs.uk/about/planning-performance-and-reports
 END:VEVENT
 BEGIN:VEVENT
 UID:R1H-2028-01-12@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20280112
 DTEND;VALUE=DATE:20280113
 SUMMARY:R1H — Trust Board Meeting
@@ -1012,7 +1012,7 @@ URL:https://www.bartshealth.nhs.uk/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:QMF-2028-01-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20280126
 DTEND;VALUE=DATE:20280127
 SUMMARY:North East London ICB — North East London ICB Board Meeting
@@ -1021,7 +1021,7 @@ URL:https://northeastlondon.icb.nhs.uk/board-meetings/north-east-london-icb-boar
 END:VEVENT
 BEGIN:VEVENT
 UID:R1H-2028-03-08@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20280308
 DTEND;VALUE=DATE:20280309
 SUMMARY:R1H — Trust Board Meeting
@@ -1030,7 +1030,7 @@ URL:https://www.bartshealth.nhs.uk/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:QMF-2028-03-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20280329
 DTEND;VALUE=DATE:20280330
 SUMMARY:North East London ICB — North East London ICB Board Meeting

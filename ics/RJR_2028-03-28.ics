@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RJR-2028-03-28@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20280328
+DTEND;VALUE=DATE:20280329
+SUMMARY:Countess of Chester Hospital NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
+URL:https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
+END:VEVENT
+END:VCALENDAR

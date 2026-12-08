@@ -4,7 +4,7 @@ PRODID:-//HSJ//Board paper machine//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:RBT-2026-06-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
 SUMMARY:RBT — Board of Directors meeting
@@ -13,7 +13,7 @@ URL:https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:RBL-2026-06-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
 SUMMARY:RBL — WUTH and WCHC Public Board Meeting
@@ -21,8 +21,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.wuth.nhs.uk/abo
 URL:https://www.wuth.nhs.uk/about-us/who-we-are/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
+UID:REN-2026-06-03@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
+SUMMARY:REN — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
+URL:https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RWW-2026-06-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
 SUMMARY:RWW — Trust Board Meeting
@@ -31,7 +40,7 @@ URL:https://whh.nhs.uk/about-us/how-we-work/board-meetings-and-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:RY2-2026-06-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
 SUMMARY:RY2 — Trust Board Meeting
@@ -39,17 +48,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://bridgewater.nhs.uk/
 URL:https://bridgewater.nhs.uk/about-us/how-we-work/board-meetings-and-papers/
 END:VEVENT
 BEGIN:VEVENT
-UID:REN-2026-06-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260603
-DTEND;VALUE=DATE:20260604
-SUMMARY:REN — Board meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
-URL:https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:RY7-2026-06-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
 SUMMARY:RY7 — Public Board meeting
@@ -57,8 +57,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.wchc.nhs.uk/abo
 URL:https://www.wchc.nhs.uk/about/board-governors/board-meetings-papers/
 END:VEVENT
 BEGIN:VEVENT
+UID:RBS-2026-06-04@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:RBS — Trust Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.alderhey.nhs.uk/about/publications/?type=board-papers
+URL:https://www.alderhey.nhs.uk/about/publications/?type=board-papers
+END:VEVENT
+BEGIN:VEVENT
 UID:RET-2026-06-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260604
 DTEND;VALUE=DATE:20260605
 SUMMARY:RET — Trust Board
@@ -67,7 +76,7 @@ URL:https://www.thewaltoncentre.nhs.uk/trust-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RXL-2026-06-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260604
 DTEND;VALUE=DATE:20260605
 SUMMARY:RXL — Board of Directors Meeting in Public
@@ -75,17 +84,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachi
 URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/previous-meetings-year
 END:VEVENT
 BEGIN:VEVENT
-UID:RBS-2026-06-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260604
-DTEND;VALUE=DATE:20260605
-SUMMARY:RBS — Trust Board meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.alderhey.nhs.uk/about/publications/?type=board-papers
-URL:https://www.alderhey.nhs.uk/about/publications/?type=board-papers
-END:VEVENT
-BEGIN:VEVENT
 UID:RXL-2026-06-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260609
 DTEND;VALUE=DATE:20260610
 SUMMARY:RXL — Board Meeting
@@ -93,17 +93,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachi
 URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:RET-2026-06-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
-SUMMARY:RET — Trust Board
-DESCRIPTION:Detected by Board paper machine. Source: https://www.thewaltoncentre.nhs.uk/trust-board/
-URL:https://www.thewaltoncentre.nhs.uk/trust-board/
-END:VEVENT
-BEGIN:VEVENT
 UID:RBS-2026-06-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
 SUMMARY:RBS — Extraordinary Trust Board meeting
@@ -111,8 +102,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.alderhey.nhs.uk
 URL:https://www.alderhey.nhs.uk/about/publications/?type=board-papers
 END:VEVENT
 BEGIN:VEVENT
+UID:RET-2026-06-23@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260624
+SUMMARY:RET — Trust Board
+DESCRIPTION:Detected by Board paper machine. Source: https://www.thewaltoncentre.nhs.uk/trust-board/
+URL:https://www.thewaltoncentre.nhs.uk/trust-board/
+END:VEVENT
+BEGIN:VEVENT
 UID:RBN-2026-06-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:RBN — Trust Board Meeting
@@ -120,17 +120,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.merseywestlancs
 URL:https://www.merseywestlancs.nhs.uk/trust-board-meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
-UID:RTX-2026-07-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20260702
-SUMMARY:RTX — Board of Directors meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.uhmb.nhs.uk/our-trust/trust-board-and-council-governor-meetings
-URL:https://www.uhmb.nhs.uk/our-trust/trust-board-and-council-governor-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:REN-2026-07-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:REN — Board meeting
@@ -138,26 +129,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.clatterbridgecc
 URL:https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:RXL-2026-07-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260702
-DTEND;VALUE=DATE:20260703
-SUMMARY:RXL — Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
-URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
-END:VEVENT
-BEGIN:VEVENT
-UID:RW5-2026-07-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260702
-DTEND;VALUE=DATE:20260703
-SUMMARY:RW5 — Board of Directors Public Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.lscft.nhs.uk/about-us/board/board-papers
-URL:https://www.lscft.nhs.uk/about-us/board/board-papers
+UID:RTX-2026-07-01@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:RTX — Board of Directors meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.uhmb.nhs.uk/our-trust/trust-board-and-council-governor-meetings
+URL:https://www.uhmb.nhs.uk/our-trust/trust-board-and-council-governor-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RJN-2026-07-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:East Cheshire NHS Trust — Trust Board Meeting
@@ -165,8 +147,26 @@ DESCRIPTION:Detected by Board paper machine. Source: https://trust.eastcheshire.
 URL:https://trust.eastcheshire.nhs.uk/board/reports-and-meetings/meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:RW5-2026-07-02@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+SUMMARY:RW5 — Board of Directors Public Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.lscft.nhs.uk/about-us/board/board-papers
+URL:https://www.lscft.nhs.uk/about-us/board/board-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:RXL-2026-07-02@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+SUMMARY:RXL — Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RXR-2026-07-08@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260708
 DTEND;VALUE=DATE:20260709
 SUMMARY:RXR — Trust Board meeting (Wednesday)
@@ -175,7 +175,7 @@ URL:https://elht.nhs.uk/about-us/our-trust-board/board-meetings-including-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:QE1-2026-07-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260709
 DTEND;VALUE=DATE:20260710
 SUMMARY:QE1 — 9 July 2026 Board Meeting
@@ -183,17 +183,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.lancashireandso
 URL:https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/board/meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
-UID:REM-2026-07-16@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260716
-DTEND;VALUE=DATE:20260717
-SUMMARY:REM — Group Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings
-URL:https://www.uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:RBQ-2026-07-16@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260717
 SUMMARY:RBQ — Group Board Meeting (NHS University Hospitals of Liverpool)
@@ -201,8 +192,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.lhch.nhs.uk/boa
 URL:https://www.lhch.nhs.uk/board-of-directors-meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:REM-2026-07-16@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:REM — Group Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings
+URL:https://www.uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RJR-2026-07-21@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
 SUMMARY:RJR — Board of Directors Meeting
@@ -211,7 +211,7 @@ URL:https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meet
 END:VEVENT
 BEGIN:VEVENT
 UID:RW4-2026-07-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260723
 DTEND;VALUE=DATE:20260724
 SUMMARY:RW4 — Board of Directors meeting
@@ -220,7 +220,7 @@ URL:https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetin
 END:VEVENT
 BEGIN:VEVENT
 UID:RBN-2026-07-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260729
 DTEND;VALUE=DATE:20260730
 SUMMARY:RBN — Trust Board Meeting
@@ -228,17 +228,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.merseywestlancs
 URL:https://www.merseywestlancs.nhs.uk/trust-board-meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
-UID:RBT-2026-07-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260730
-DTEND;VALUE=DATE:20260731
-SUMMARY:RBT — Board of Directors meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
-URL:https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
-END:VEVENT
-BEGIN:VEVENT
 UID:QYG-2026-07-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260730
 DTEND;VALUE=DATE:20260731
 SUMMARY:QYG — Meeting of the Board of NHS Cheshire and Merseyside (held in public)
@@ -246,8 +237,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.cheshireandmers
 URL:https://www.cheshireandmerseyside.nhs.uk/get-involved/meeting-and-event-archive/nhs-cheshire-and-merseyside-integrated-care-board/2026/30-july-2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:RBT-2026-07-30@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+SUMMARY:RBT — Board of Directors meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
+URL:https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
+END:VEVENT
+BEGIN:VEVENT
 UID:RWW-2026-08-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:RWW — Trust Board Meeting
@@ -256,7 +256,7 @@ URL:https://northcheshireandmersey.nhs.uk/about-us/how-we-work/board-meetings-an
 END:VEVENT
 BEGIN:VEVENT
 UID:RY2-2026-08-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:RY2 — Trust Board Meeting
@@ -265,7 +265,7 @@ URL:https://northcheshireandmersey.nhs.uk/about-us/how-we-work/board-meetings-an
 END:VEVENT
 BEGIN:VEVENT
 UID:RET-2026-08-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260806
 DTEND;VALUE=DATE:20260807
 SUMMARY:RET — Trust Board
@@ -273,17 +273,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.thewaltoncentre
 URL:https://www.thewaltoncentre.nhs.uk/trust-board/
 END:VEVENT
 BEGIN:VEVENT
-UID:RXN-2026-08-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260806
-DTEND;VALUE=DATE:20260807
-SUMMARY:RXN — Board of Directors
-DESCRIPTION:Detected by Board paper machine. Source: https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers
-URL:https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers
-END:VEVENT
-BEGIN:VEVENT
 UID:RXL-2026-08-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260806
 DTEND;VALUE=DATE:20260807
 SUMMARY:RXL — Board Meeting
@@ -291,8 +282,17 @@ DESCRIPTION:Detected by Board paper machine. Source:
 URL:
 END:VEVENT
 BEGIN:VEVENT
+UID:RXN-2026-08-06@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:RXN — Board of Directors
+DESCRIPTION:Detected by Board paper machine. Source: https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers
+URL:https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers
+END:VEVENT
+BEGIN:VEVENT
 UID:RBL-2026-09-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:RBL — WUTH and WCHC Public Board Meeting
@@ -301,7 +301,7 @@ URL:https://www.wuth.nhs.uk/about-us/who-we-are/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:REN-2026-09-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:REN — Board meeting
@@ -310,7 +310,7 @@ URL:https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-m
 END:VEVENT
 BEGIN:VEVENT
 UID:RTX-2026-09-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:RTX — Board of Directors meeting
@@ -319,7 +319,7 @@ URL:https://www.uhmb.nhs.uk/our-trust/trust-board-and-council-governor-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RY7-2026-09-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:RY7 — Board of Directors meeting (public)
@@ -327,17 +327,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.wchc.nhs.uk/abo
 URL:https://www.wchc.nhs.uk/about/board-governors/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
-UID:RXL-2026-09-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+UID:RBS-2026-09-03@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
-SUMMARY:RXL — Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
-URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+SUMMARY:RBS — Board of Directors public meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.alderhey.nhs.uk/about/publications/trust-board-meeting-3rd-september-2026/
+URL:https://www.alderhey.nhs.uk/about/publications/trust-board-meeting-3rd-september-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:RJN-2026-09-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:RJN — Public Trust Board
@@ -346,7 +346,7 @@ URL:https://trust.eastcheshire.nhs.uk/board/reports-and-meetings/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RW5-2026-09-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:RW5 — Board of Directors Meeting (date corrected from 8 Sep)
@@ -354,17 +354,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.lscft.nhs.uk/ab
 URL:https://www.lscft.nhs.uk/about-us/board-directors/board-papers
 END:VEVENT
 BEGIN:VEVENT
-UID:RBS-2026-09-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+UID:RXL-2026-09-03@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
-SUMMARY:RBS — Board of Directors public meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.alderhey.nhs.uk/about/publications/trust-board-meeting-3rd-september-2026/
-URL:https://www.alderhey.nhs.uk/about/publications/trust-board-meeting-3rd-september-2026/
+SUMMARY:RXL — Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RXR-2026-09-16@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:East Lancashire Hospitals NHS Trust — Trust Board (public)
@@ -373,7 +373,7 @@ URL:https://elht.nhs.uk/about-us/our-trust-board/board-meetings-including-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:QE1-2026-09-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:QE1 — 17 September 2026 Board Meeting
@@ -381,17 +381,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.lancashireandso
 URL:https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/board/meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
-UID:RW4-2026-09-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260917
-DTEND;VALUE=DATE:20260918
-SUMMARY:RW4 — Board of Directors meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetings
-URL:https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:RBQ-2026-09-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:RBQ — NHS University Hospitals of Liverpool Group Board Meeting (public)
@@ -400,7 +391,7 @@ URL:https://www.lhch.nhs.uk/board-of-directors-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:REM-2026-09-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:REM — Group Board Meeting (public\, live streamed)
@@ -408,8 +399,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.uhliverpool.nhs
 URL:https://www.uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:RW4-2026-09-17@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:RW4 — Board of Directors meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetings
+URL:https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RBT-2026-09-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
 SUMMARY:RBT — Board of Directors meeting
@@ -418,7 +418,7 @@ URL:https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:RJR-2026-09-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
 SUMMARY:RJR — Board of Directors Meeting
@@ -427,7 +427,7 @@ URL:https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meet
 END:VEVENT
 BEGIN:VEVENT
 UID:RBN-2026-09-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:RBN — Trust Board Meeting
@@ -436,7 +436,7 @@ URL:https://www.merseywestlancs.nhs.uk/trust-board-meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:RXA-2026-09-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:RXA — Board of Directors meeting in public\, 9.30am
@@ -444,44 +444,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.cwp.nhs.uk/abou
 URL:https://www.cwp.nhs.uk/about-us/our-board-and-governors/
 END:VEVENT
 BEGIN:VEVENT
-UID:RXL-2026-10-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:RXL — Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
-URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
-END:VEVENT
-BEGIN:VEVENT
-UID:RET-2026-10-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:RET — Trust Board
-DESCRIPTION:Detected by Board paper machine. Source: https://www.thewaltoncentre.nhs.uk/trust-board/
-URL:https://www.thewaltoncentre.nhs.uk/trust-board/
-END:VEVENT
-BEGIN:VEVENT
-UID:RXN-2026-10-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:RXN — Board of Directors
-DESCRIPTION:Detected by Board paper machine. Source: https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers
-URL:https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers
-END:VEVENT
-BEGIN:VEVENT
-UID:RW5-2026-10-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:RW5 — Board of Directors Public Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.lscft.nhs.uk/about-us/board/board-papers
-URL:https://www.lscft.nhs.uk/about-us/board/board-papers
-END:VEVENT
-BEGIN:VEVENT
 UID:RBS-2026-10-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:RBS — Board of Directors public meeting
@@ -489,8 +453,53 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.alderhey.nhs.uk
 URL:https://www.alderhey.nhs.uk/about/publications/trust-board-meeting-3rd-september-2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:RET-2026-10-01@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:RET — Trust Board
+DESCRIPTION:Detected by Board paper machine. Source: https://www.thewaltoncentre.nhs.uk/trust-board/
+URL:https://www.thewaltoncentre.nhs.uk/trust-board/
+END:VEVENT
+BEGIN:VEVENT
+UID:RW5-2026-10-01@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:RW5 — Board of Directors Public Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.lscft.nhs.uk/about-us/board/board-papers
+URL:https://www.lscft.nhs.uk/about-us/board/board-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:RXL-2026-10-01@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:RXL — Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RXN-2026-10-01@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:RXN — Board of Directors
+DESCRIPTION:Detected by Board paper machine. Source: https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers
+URL:https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:REN-2026-10-07@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:REN — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
+URL:https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RWW-2026-10-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:RWW — Trust Board Meeting
@@ -499,7 +508,7 @@ URL:https://northcheshireandmersey.nhs.uk/about-us/how-we-work/board-meetings-an
 END:VEVENT
 BEGIN:VEVENT
 UID:RY2-2026-10-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:RY2 — Trust Board Meeting
@@ -507,17 +516,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://northcheshireandmer
 URL:https://northcheshireandmersey.nhs.uk/about-us/how-we-work/board-meetings-and-papers/
 END:VEVENT
 BEGIN:VEVENT
-UID:REN-2026-10-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-SUMMARY:REN — Board meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
-URL:https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:RBN-2026-10-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:RBN — Trust Board Meeting
@@ -526,7 +526,7 @@ URL:https://www.merseywestlancs.nhs.uk/trust-board-meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:RBL-2026-11-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:RBL — WUTH and WCHC Public Board Meeting
@@ -535,7 +535,7 @@ URL:https://www.wuth.nhs.uk/about-us/who-we-are/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:REN-2026-11-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:REN — Board meeting
@@ -543,17 +543,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.clatterbridgecc
 URL:https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:RY7-2026-11-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:RY7 — Board of Directors meeting (public)
-DESCRIPTION:Detected by Board paper machine. Source: https://www.wchc.nhs.uk/about/board-governors/board-meetings/
-URL:https://www.wchc.nhs.uk/about/board-governors/board-meetings/
-END:VEVENT
-BEGIN:VEVENT
 UID:RTX-2026-11-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:RTX — Board of Directors
@@ -561,35 +552,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.uhmb.nhs.uk/our
 URL:https://www.uhmb.nhs.uk/our-trust/trust-board-and-council-governor-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:RXL-2026-11-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:RXL — Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
-URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
-END:VEVENT
-BEGIN:VEVENT
-UID:RW5-2026-11-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:RW5 — Board of Directors Public Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.lscft.nhs.uk/about-us/board/board-papers
-URL:https://www.lscft.nhs.uk/about-us/board/board-papers
-END:VEVENT
-BEGIN:VEVENT
-UID:RJN-2026-11-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:RJN — Trust Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://trust.eastcheshire.nhs.uk/board/reports-and-meetings/meetings
-URL:https://trust.eastcheshire.nhs.uk/board/reports-and-meetings/meetings
+UID:RY7-2026-11-04@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:RY7 — Board of Directors meeting (public)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.wchc.nhs.uk/about/board-governors/board-meetings/
+URL:https://www.wchc.nhs.uk/about/board-governors/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:QE1-2026-11-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:QE1 — Board meeting
@@ -597,8 +570,35 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.lancashireandso
 URL:https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/board/meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
+UID:RJN-2026-11-05@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:RJN — Trust Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://trust.eastcheshire.nhs.uk/board/reports-and-meetings/meetings
+URL:https://trust.eastcheshire.nhs.uk/board/reports-and-meetings/meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RW5-2026-11-05@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:RW5 — Board of Directors Public Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.lscft.nhs.uk/about-us/board/board-papers
+URL:https://www.lscft.nhs.uk/about-us/board/board-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:RXL-2026-11-05@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:RXL — Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RXR-2026-11-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:RXR — Trust Board meeting (Wednesday)
@@ -606,26 +606,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://elht.nhs.uk/about-u
 URL:https://elht.nhs.uk/about-us/our-trust-board/board-meetings-including-agenda-and-papers
 END:VEVENT
 BEGIN:VEVENT
-UID:RW4-2026-11-19@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:RW4 — Board of Directors meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetings
-URL:https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetings
-END:VEVENT
-BEGIN:VEVENT
-UID:REM-2026-11-19@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:REM — NHS University Hospitals of Liverpool Group Board Meeting (in public)
-DESCRIPTION:Detected by Board paper machine. Source: https://www.uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings
-URL:https://www.uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:RBQ-2026-11-19@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:RBQ — NHS University Hospitals of Liverpool Group Board Meeting (in public)
@@ -633,8 +615,26 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.uhliverpool.nhs
 URL:https://www.uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:REM-2026-11-19@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:REM — NHS University Hospitals of Liverpool Group Board Meeting (in public)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings
+URL:https://www.uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RW4-2026-11-19@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:RW4 — Board of Directors meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetings
+URL:https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RJR-2026-11-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:RJR — Board of Directors Meeting
@@ -643,7 +643,7 @@ URL:https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meet
 END:VEVENT
 BEGIN:VEVENT
 UID:RBN-2026-11-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:RBN — Trust Board Meeting
@@ -652,7 +652,7 @@ URL:https://www.merseywestlancs.nhs.uk/trust-board-meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:RXA-2026-11-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:RXA — Board of Directors meeting in public\, 9.30am
@@ -661,7 +661,7 @@ URL:https://www.cwp.nhs.uk/about-us/our-board-and-governors/
 END:VEVENT
 BEGIN:VEVENT
 UID:QYG-2026-11-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:QYG — Meeting in public of NHS Cheshire and Merseyside Integrated Care Board
@@ -669,8 +669,26 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.cheshireandmers
 URL:https://www.cheshireandmerseyside.nhs.uk/get-involved/meetings-and-events/
 END:VEVENT
 BEGIN:VEVENT
+UID:RBT-2026-11-26@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Mid Cheshire Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
+URL:https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
+END:VEVENT
+BEGIN:VEVENT
+UID:REN-2026-12-02@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:REN — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
+URL:https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RWW-2026-12-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:RWW — Trust Board Meeting
@@ -679,7 +697,7 @@ URL:https://northcheshireandmersey.nhs.uk/about-us/how-we-work/board-meetings-an
 END:VEVENT
 BEGIN:VEVENT
 UID:RY2-2026-12-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:RY2 — Trust Board Meeting
@@ -687,26 +705,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://northcheshireandmer
 URL:https://northcheshireandmersey.nhs.uk/about-us/how-we-work/board-meetings-and-papers/
 END:VEVENT
 BEGIN:VEVENT
-UID:REN-2026-12-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:REN — Board meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
-URL:https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
-END:VEVENT
-BEGIN:VEVENT
-UID:RXL-2026-12-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:RXL — Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
-URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:RET-2026-12-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:RET — Trust Board
@@ -714,17 +714,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.thewaltoncentre
 URL:https://www.thewaltoncentre.nhs.uk/trust-board/
 END:VEVENT
 BEGIN:VEVENT
-UID:RXN-2026-12-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:RXN — Board of Directors
-DESCRIPTION:Detected by Board paper machine. Source: https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers
-URL:https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers
-END:VEVENT
-BEGIN:VEVENT
 UID:RW5-2026-12-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:RW5 — Board of Directors Public Meeting
@@ -732,8 +723,26 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.lscft.nhs.uk/ab
 URL:https://www.lscft.nhs.uk/about-us/board/board-papers
 END:VEVENT
 BEGIN:VEVENT
+UID:RXL-2026-12-03@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:RXL — Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RXN-2026-12-03@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:RXN — Board of Directors
+DESCRIPTION:Detected by Board paper machine. Source: https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers
+URL:https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers
+END:VEVENT
+BEGIN:VEVENT
 UID:RTX-2027-01-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:RTX — Board meeting
@@ -742,7 +751,7 @@ URL:https://www.uhmb.nhs.uk/our-trust/trust-board-and-council-governor-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RXR-2027-01-13@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:RXR — Trust Board meeting (Wednesday)
@@ -750,8 +759,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://elht.nhs.uk/about-u
 URL:https://elht.nhs.uk/about-us/our-trust-board/board-meetings-including-agenda-and-papers
 END:VEVENT
 BEGIN:VEVENT
+UID:QE1-2027-01-14@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Lancashire and South Cumbria ICB — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/board/meetings-and-papers
+URL:https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/board/meetings-and-papers
+END:VEVENT
+BEGIN:VEVENT
 UID:RBQ-2027-01-14@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:RBQ — NHS University Hospitals of Liverpool Group Board Meeting (in public)
@@ -760,7 +778,7 @@ URL:https://www.lhch.nhs.uk/board-of-directors-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:REM-2027-01-14@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:REM — NHS University Hospitals of Liverpool Group Board of Directors meeting (public)
@@ -768,17 +786,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.uhliverpool.nhs
 URL:https://www.uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:QE1-2027-01-14@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:Lancashire and South Cumbria ICB — Board meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/board/meetings-and-papers
-URL:https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/board/meetings-and-papers
-END:VEVENT
-BEGIN:VEVENT
 UID:RW4-2027-01-21@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:RW4 — Board of Directors meeting
@@ -787,7 +796,7 @@ URL:https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetin
 END:VEVENT
 BEGIN:VEVENT
 UID:RJR-2027-01-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:RJR — Board of Directors Meeting
@@ -796,7 +805,7 @@ URL:https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meet
 END:VEVENT
 BEGIN:VEVENT
 UID:RBN-2027-01-27@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:RBN — Trust Board Meeting
@@ -805,7 +814,7 @@ URL:https://www.merseywestlancs.nhs.uk/trust-board-meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:RXA-2027-01-27@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:RXA — Board of Directors meeting in public\, 9.30am
@@ -813,17 +822,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.cwp.nhs.uk/abou
 URL:https://www.cwp.nhs.uk/about-us/our-board-and-governors/
 END:VEVENT
 BEGIN:VEVENT
-UID:RBT-2027-01-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:RBT — Board of Directors (public)
-DESCRIPTION:Detected by Board paper machine. Source: https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
-URL:https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
-END:VEVENT
-BEGIN:VEVENT
 UID:QYG-2027-01-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:QYG — Meeting in public of NHS Cheshire and Merseyside Integrated Care Board
@@ -831,8 +831,26 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.cheshireandmers
 URL:https://www.cheshireandmerseyside.nhs.uk/get-involved/meetings-and-events/
 END:VEVENT
 BEGIN:VEVENT
+UID:RBT-2027-01-28@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:RBT — Board of Directors (public)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
+URL:https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
+END:VEVENT
+BEGIN:VEVENT
+UID:REN-2027-02-03@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:REN — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
+URL:https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RWW-2027-02-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:RWW — Trust Board Meeting
@@ -841,7 +859,7 @@ URL:https://northcheshireandmersey.nhs.uk/about-us/how-we-work/board-meetings-an
 END:VEVENT
 BEGIN:VEVENT
 UID:RY2-2027-02-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:RY2 — Trust Board Meeting
@@ -849,17 +867,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://northcheshireandmer
 URL:https://northcheshireandmersey.nhs.uk/about-us/how-we-work/board-meetings-and-papers/
 END:VEVENT
 BEGIN:VEVENT
-UID:REN-2027-02-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SUMMARY:REN — Board meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
-URL:https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:RY7-2027-02-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:RY7 — Board of Directors meeting (public)
@@ -867,17 +876,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.wchc.nhs.uk/abo
 URL:https://www.wchc.nhs.uk/about/board-governors/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
-UID:RXL-2027-02-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:RXL — Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
-URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:RET-2027-02-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:RET — Trust Board
@@ -885,8 +885,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.thewaltoncentre
 URL:https://www.thewaltoncentre.nhs.uk/trust-board/
 END:VEVENT
 BEGIN:VEVENT
+UID:RXL-2027-02-04@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:RXL — Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RXN-2027-02-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:RXN — Board of Directors
@@ -895,7 +904,7 @@ URL:https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:RTX-2027-02-16@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:RTX — Board of Directors meeting
@@ -904,7 +913,7 @@ URL:https://www.uhmb.nhs.uk/our-trust/trust-board-and-council-governor-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RBN-2027-02-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:RBN — Trust Board Meeting
@@ -913,7 +922,7 @@ URL:https://www.merseywestlancs.nhs.uk/trust-board-meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:REN-2027-03-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:REN — Board meeting
@@ -921,17 +930,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.clatterbridgecc
 URL:https://www.clatterbridgecc.nhs.uk/about-us/how-were-run/trust-board/board-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:RXL-2027-03-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270304
-DTEND;VALUE=DATE:20270305
-SUMMARY:RXL — Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
-URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:QE1-2027-03-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Lancashire and South Cumbria ICB — Board meeting
@@ -939,8 +939,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.lancashireandso
 URL:https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/board/meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
+UID:RXL-2027-03-04@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:RXL — Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+URL:https://www.blackpoolteachinghospitals.nhs.uk/about-us/meet-board/board-meetings-public/upcoming-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RXR-2027-03-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:RXR — Trust Board meeting (Wednesday)
@@ -949,7 +958,7 @@ URL:https://elht.nhs.uk/about-us/our-trust-board/board-meetings-including-agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:RBQ-2027-03-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:RBQ — NHS University Hospitals of Liverpool Group Board Meeting (in public)
@@ -958,7 +967,7 @@ URL:https://www.lhch.nhs.uk/board-of-directors-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:REM-2027-03-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:REM — NHS University Hospitals of Liverpool Group Board of Directors meeting (public)
@@ -967,7 +976,7 @@ URL:https://www.uhliverpool.nhs.uk/about-us/meet-our-board/trust-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RW4-2027-03-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:RW4 — Board of Directors meeting
@@ -976,7 +985,7 @@ URL:https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetin
 END:VEVENT
 BEGIN:VEVENT
 UID:RJR-2027-03-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:RJR — Board of Directors Meeting
@@ -985,7 +994,7 @@ URL:https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meet
 END:VEVENT
 BEGIN:VEVENT
 UID:RBT-2027-03-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:RBT — Board of Directors (public)
@@ -994,7 +1003,7 @@ URL:https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:RBN-2027-03-31@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:RBN — Trust Board Meeting
@@ -1003,7 +1012,7 @@ URL:https://www.merseywestlancs.nhs.uk/trust-board-meetings-and-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:RXA-2027-03-31@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:RXA — Board of Directors meeting in public\, 9.30am
@@ -1012,7 +1021,7 @@ URL:https://www.cwp.nhs.uk/about-us/our-board-and-governors/
 END:VEVENT
 BEGIN:VEVENT
 UID:QE1-2027-05-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Lancashire and South Cumbria ICB — Board meeting
@@ -1021,7 +1030,7 @@ URL:https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/board/meetings-and
 END:VEVENT
 BEGIN:VEVENT
 UID:RW4-2027-05-20@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:RW4 — Board of Directors meeting
@@ -1029,8 +1038,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.merseycare.nhs.
 URL:https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:RJR-2027-05-25@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Countess of Chester Hospital NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
+URL:https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:RBT-2027-05-27@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:RBT — Board of Directors (public)
@@ -1039,7 +1057,7 @@ URL:https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:QE1-2027-07-08@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:Lancashire and South Cumbria ICB — Board meeting
@@ -1048,7 +1066,7 @@ URL:https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/board/meetings-and
 END:VEVENT
 BEGIN:VEVENT
 UID:RW4-2027-07-22@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:RW4 — Trust Board Meeting
@@ -1056,8 +1074,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.merseycare.nhs.
 URL:https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:RJR-2027-07-27@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Countess of Chester Hospital NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
+URL:https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:RBT-2027-07-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
 SUMMARY:RBT — Board of Directors (public)
@@ -1066,7 +1093,7 @@ URL:https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:QE1-2027-09-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:Lancashire and South Cumbria ICB — Board meeting
@@ -1075,7 +1102,7 @@ URL:https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/board/meetings-and
 END:VEVENT
 BEGIN:VEVENT
 UID:RW4-2027-09-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:RW4 — Trust Board Meeting
@@ -1083,8 +1110,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.merseycare.nhs.
 URL:https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:RJR-2027-09-28@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Countess of Chester Hospital NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
+URL:https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:RBT-2027-09-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:RBT — Board of Directors (public)
@@ -1093,7 +1129,7 @@ URL:https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:RW4-2027-11-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:RW4 — Trust Board Meeting
@@ -1102,11 +1138,38 @@ URL:https://www.merseycare.nhs.uk/about-us/board-directors/board-director-meetin
 END:VEVENT
 BEGIN:VEVENT
 UID:RBT-2027-11-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
 SUMMARY:RBT — Board of Directors (public)
 DESCRIPTION:Detected by Board paper machine. Source: https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
 URL:https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes
+END:VEVENT
+BEGIN:VEVENT
+UID:RJR-2027-11-30@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Countess of Chester Hospital NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
+URL:https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:RJR-2028-01-25@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:Countess of Chester Hospital NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
+URL:https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:RJR-2028-03-28@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20280328
+DTEND;VALUE=DATE:20280329
+SUMMARY:Countess of Chester Hospital NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
+URL:https://www.coch.nhs.uk/corporate-information/board-of-directors/public-meetings.aspx
 END:VEVENT
 END:VCALENDAR

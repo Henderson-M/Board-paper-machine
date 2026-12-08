@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RT2-2027-09-01@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Pennine Care NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.penninecare.nhs.uk/boardmeetings
+URL:https://www.penninecare.nhs.uk/boardmeetings
+END:VEVENT
+END:VCALENDAR

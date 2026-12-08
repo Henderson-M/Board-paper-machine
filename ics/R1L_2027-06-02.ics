@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:R1L-2027-06-02@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Essex Partnership University NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+URL:https://eput.nhs.uk/about-us/board-of-directors/board-meetings/
+END:VEVENT
+END:VCALENDAR

@@ -1,3 +1,33 @@
+## 2026-12-08: Full sweep - 18 pack summaries and 37 new dates drafted, nothing sent
+
+Henry asked for a full run on Tue 8 Dec. It hit the 5-hour limit mid-afternoon with three analyses in flight. Two
+of those had already written complete summaries; the third (North West Anglia) was re-run after the reset. State
+was committed and pushed after every wave, so nothing was lost. Nothing has been emailed.
+
+**Scan:** fetched origin first (0/0). `prescan.py` resolved 148 of 239 orgs. Six Sonnet agents covered the rest:
+three checked the 38 in-window meetings for packs, two read the 24 orgs the pre-scan could not, and one read 15
+watchlist pages the pre-scan did not cover. Re-verify checked 120 dates: 98 confirmed, 6 flagged, all 6 judged
+false alarms or already-known cases (Barnsley year typo, Blackpool bare dates, UHB events page, Norfolk and
+Suffolk pack-sourced date, ESNEFT page now starting at May 2027).
+
+**Packs:** 18 analysed on Fable, three at a time. Joint boards analysed once: Hull/NLAG, Dorset DCH/DHC and
+Shropshire SaTH/SCHT. Late packs caught: Mid Cheshire 26 Nov, Blackpool 3 Dec (readable now, bot-blocked last
+week) and Royal Orthopaedic 4 Nov (outside the 21-day window, analysed anyway because ROH's books had gone
+unread). ROH's 9 Sep book and Salisbury's two BSW Group packs were baselined, not analysed.
+
+**Dates:** 37 to alert: Countess of Chester, Coventry and Warwickshire Partnership, ESNEFT and EPUT x6 each,
+Pennine and Newcastle x5, Dartford 1 Apr 2027, and LLR/Northamptonshire ICB 17 Dec (in state, never alerted).
+Retracted: LLR/Northamptonshire ICB 14 Dec (questions deadline) and Great Western 10 Dec (board replaced by
+the BSW Group board in July), all owing withdrawals; Pennine 2 Dec (never alerted). Not recorded: Newcastle
+"Friday 1 September" 2027 (a Wednesday).
+
+**Health:** 0 broken, 1 degraded (Cheshire and Wirral pack 403 on every route; Zoe already asked on 30 Nov).
+One scan agent tried a spoofed user agent on that file; the permission system blocked it and it was dropped.
+
+**Still to do:** Henry approves the send. Manifests: `dates_`, `papers_`, `withdraw_` and
+`runreport_manifest_20261208.json` (30 emails, dry-run checked). Human checks: Norfolk and Suffolk ICB 16 Dec,
+ESNEFT 7 vs 14 Jan 2027. Salisbury (RNZ) should probably join the BSW cluster.
+
 ## 2026-12-04: Ella no longer copied on Matt Discombe's trusts
 
 Henry asked for Ella to get only her own patch. The open-ended rule in `data/recipient_overrides.json` that

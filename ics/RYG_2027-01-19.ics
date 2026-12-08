@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RYG-2027-01-19@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Coventry and Warwickshire Partnership NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+URL:https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+END:VEVENT
+END:VCALENDAR

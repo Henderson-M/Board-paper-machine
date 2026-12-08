@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RDE-2027-05-06@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:East Suffolk and North Essex NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RDE-2027-07-08@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:East Suffolk and North Essex NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RDE-2027-09-02@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:East Suffolk and North Essex NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RDE-2027-11-04@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:East Suffolk and North Essex NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RDE-2028-01-13@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280114
+SUMMARY:East Suffolk and North Essex NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RDE-2028-03-02@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20280302
+DTEND;VALUE=DATE:20280303
+SUMMARY:East Suffolk and North Essex NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+END:VEVENT
+END:VCALENDAR

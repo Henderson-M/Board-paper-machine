@@ -3,35 +3,8 @@ VERSION:2.0
 PRODID:-//HSJ//Board paper machine//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:RT1-2026-06-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260603
-DTEND;VALUE=DATE:20260604
-SUMMARY:RT1 — Board of Directors Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.cpft.nhs.uk/board-of-directors/
-URL:https://www.cpft.nhs.uk/board-of-directors/
-END:VEVENT
-BEGIN:VEVENT
-UID:RM1-2026-06-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260603
-DTEND;VALUE=DATE:20260604
-SUMMARY:RM1 — Public Group Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-END:VEVENT
-BEGIN:VEVENT
-UID:RGP-2026-06-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260603
-DTEND;VALUE=DATE:20260604
-SUMMARY:RGP — Public Group Board meeting at QEHKL
-DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-END:VEVENT
-BEGIN:VEVENT
 UID:RCX-2026-06-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
 SUMMARY:RCX — Public Group Board meeting at QEHKL
@@ -39,8 +12,35 @@ DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/abo
 URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
+UID:RGP-2026-06-03@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
+SUMMARY:RGP — Public Group Board meeting at QEHKL
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RM1-2026-06-03@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
+SUMMARY:RM1 — Public Group Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RT1-2026-06-03@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
+SUMMARY:RT1 — Board of Directors Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.cpft.nhs.uk/board-of-directors/
+URL:https://www.cpft.nhs.uk/board-of-directors/
+END:VEVENT
+BEGIN:VEVENT
 UID:RGM-2026-06-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260604
 DTEND;VALUE=DATE:20260605
 SUMMARY:RGM — Board of Directors Meeting
@@ -49,7 +49,7 @@ URL:https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors
 END:VEVENT
 BEGIN:VEVENT
 UID:RMY-2026-06-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260604
 DTEND;VALUE=DATE:20260605
 SUMMARY:RMY — Board meeting (in public)
@@ -58,7 +58,7 @@ URL:https://www.nsft.nhs.uk/board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:RGR-2026-06-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260605
 DTEND;VALUE=DATE:20260606
 SUMMARY:RGR — Trust Board Meeting
@@ -67,7 +67,7 @@ URL:https://www.wsh.nhs.uk/our-organisation/how-we-are-run/trust-board
 END:VEVENT
 BEGIN:VEVENT
 UID:RGT-2026-06-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:RGT — Board of Directors Meeting
@@ -76,7 +76,7 @@ URL:https://www.cuh.nhs.uk/about-us/board-directors/board-of-directors-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RYC-2026-06-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:RYC — In Public Trust Board Meeting
@@ -85,7 +85,7 @@ URL:https://www.eastamb.nhs.uk/about-us/trust-board/public-board-meetings-and-pa
 END:VEVENT
 BEGIN:VEVENT
 UID:RDE-2026-07-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:RDE — ESNEFT Trust Board of Directors Meeting
@@ -94,7 +94,7 @@ URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RGM-2026-07-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:RGM — Board of Directors Meeting
@@ -103,7 +103,7 @@ URL:https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors
 END:VEVENT
 BEGIN:VEVENT
 UID:RCX-2026-07-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260709
 DTEND;VALUE=DATE:20260710
 SUMMARY:RCX — Norfolk and Waveney University Hospitals Group Board Meeting
@@ -112,7 +112,7 @@ URL:https://www.qehkl.nhs.uk/about-us/meetings-of-the-board-of-directors/
 END:VEVENT
 BEGIN:VEVENT
 UID:RGN-2026-07-14@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260714
 DTEND;VALUE=DATE:20260715
 SUMMARY:RGN — Board Meeting
@@ -121,7 +121,7 @@ URL:https://www.nwangliaft.nhs.uk/trust-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:T6Y0W-2026-07-15@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260715
 DTEND;VALUE=DATE:20260716
 SUMMARY:T6Y0W — ICB Board Meeting
@@ -130,7 +130,7 @@ URL:https://www.norfolkandsuffolk.icb.nhs.uk/about/governance/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RT1-2026-07-22@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:RT1 — Board of Directors Meeting
@@ -139,7 +139,7 @@ URL:https://www.cpft.nhs.uk/board-of-directors/
 END:VEVENT
 BEGIN:VEVENT
 UID:RY3-2026-07-22@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:RY3 — Trust Board meeting in public
@@ -148,7 +148,7 @@ URL:https://eastofenglandcommunityhealthandcare.nhs.uk/about-us/our-board/board-
 END:VEVENT
 BEGIN:VEVENT
 UID:RGR-2026-07-31@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:RGR — Trust Board Meeting
@@ -157,7 +157,7 @@ URL:https://www.wsh.nhs.uk/our-organisation/how-we-are-run/trust-board
 END:VEVENT
 BEGIN:VEVENT
 UID:RMY-2026-07-31@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:RMY — Board of Directors in Public
@@ -165,26 +165,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.nsft.nhs.uk/boa
 URL:https://www.nsft.nhs.uk/board-papers/
 END:VEVENT
 BEGIN:VEVENT
-UID:RM1-2026-08-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260805
-DTEND;VALUE=DATE:20260806
-SUMMARY:RM1 — Public Group Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-END:VEVENT
-BEGIN:VEVENT
-UID:RGP-2026-08-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260805
-DTEND;VALUE=DATE:20260806
-SUMMARY:RGP — Public Group Board meeting at NNUH
-DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-END:VEVENT
-BEGIN:VEVENT
 UID:RCX-2026-08-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:RCX — Public Group Board meeting at NNUH
@@ -192,8 +174,26 @@ DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/abo
 URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
+UID:RGP-2026-08-05@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:RGP — Public Group Board meeting at NNUH
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RM1-2026-08-05@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:RM1 — Public Group Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
 UID:RDE-2026-09-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:RDE — ESNEFT Trust Board of Directors Meeting
@@ -202,7 +202,7 @@ URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RGM-2026-09-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:RGM — Board of Directors Meeting
@@ -211,7 +211,7 @@ URL:https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors
 END:VEVENT
 BEGIN:VEVENT
 UID:RGT-2026-09-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:RGT — Board of Directors meeting in public
@@ -220,7 +220,7 @@ URL:https://www.cuh.nhs.uk/about-us/board-directors/board-of-directors-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RYC-2026-09-16@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:RYC — In Public Trust Board Meeting
@@ -229,7 +229,7 @@ URL:https://www.eastamb.nhs.uk/about-us/trust-board/public-board-meetings-and-pa
 END:VEVENT
 BEGIN:VEVENT
 UID:RYC-2026-09-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:RYC — Annual General Meeting\, 1.30pm - Microsoft Teams
@@ -238,7 +238,7 @@ URL:https://www.eastamb.nhs.uk/about-us/trust-board/public-board-meetings-and-pa
 END:VEVENT
 BEGIN:VEVENT
 UID:T6Y0W-2026-09-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:T6Y0W — ICB Board Meeting
@@ -247,7 +247,7 @@ URL:https://www.norfolkandsuffolk.icb.nhs.uk/about/governance/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RGT-2026-09-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
 SUMMARY:RGT — Board meeting
@@ -256,7 +256,7 @@ URL:https://www.cuh.nhs.uk/about-us/board-directors/board-of-directors-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RGR-2026-09-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:RGR — Trust Board Meeting
@@ -265,7 +265,7 @@ URL:https://www.wsh.nhs.uk/our-organisation/how-we-are-run/trust-board
 END:VEVENT
 BEGIN:VEVENT
 UID:RT1-2026-09-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:RT1 — Board of Directors Meeting
@@ -274,7 +274,7 @@ URL:https://www.cpft.nhs.uk/board-of-directors/
 END:VEVENT
 BEGIN:VEVENT
 UID:RY3-2026-09-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:RY3 — Trust Board
@@ -283,7 +283,7 @@ URL:https://eastofenglandcommunityhealthandcare.nhs.uk/about-us/our-board/board-
 END:VEVENT
 BEGIN:VEVENT
 UID:RGM-2026-10-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:RGM — Board of Directors Meeting
@@ -292,7 +292,7 @@ URL:https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors
 END:VEVENT
 BEGIN:VEVENT
 UID:RMY-2026-10-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:RMY — Board of Directors in Public
@@ -300,26 +300,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.nsft.nhs.uk/boa
 URL:https://www.nsft.nhs.uk/board-papers/
 END:VEVENT
 BEGIN:VEVENT
-UID:RM1-2026-10-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-SUMMARY:RM1 — Public Group Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-END:VEVENT
-BEGIN:VEVENT
-UID:RGP-2026-10-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-SUMMARY:RGP — Public Group Board meeting at JPUH
-DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-END:VEVENT
-BEGIN:VEVENT
 UID:RCX-2026-10-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:RCX — Public Group Board meeting at JPUH
@@ -327,8 +309,26 @@ DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/abo
 URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
+UID:RGP-2026-10-07@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:RGP — Public Group Board meeting at JPUH
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RM1-2026-10-07@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:RM1 — Public Group Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
 UID:RGN-2026-10-13@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:RGN — Board Meeting
@@ -337,7 +337,7 @@ URL:https://www.nwangliaft.nhs.uk/trust-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RCX-2026-11-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:RCX — Public Group Board meeting (MS Teams)
@@ -346,7 +346,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:RGP-2026-11-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:RGP — Public Group Board meeting (MS Teams)
@@ -355,7 +355,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:RM1-2026-11-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:RM1 — Public Group Board meeting (MS Teams)
@@ -364,7 +364,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:T6Y0W-2026-11-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:T6Y0W — Special ICB Board meeting (online\, 4.30pm)
@@ -373,7 +373,7 @@ URL:https://www.norfolkandsuffolk.icb.nhs.uk/about/governance/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RDE-2026-11-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:RDE — ESNEFT Trust Board of Directors Meeting
@@ -382,7 +382,7 @@ URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RGM-2026-11-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:RGM — Board of Directors Meeting
@@ -391,7 +391,7 @@ URL:https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors
 END:VEVENT
 BEGIN:VEVENT
 UID:RYC-2026-11-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:RYC — Public Board Meeting
@@ -400,7 +400,7 @@ URL:https://www.eastamb.nhs.uk/about-us/trust-board/public-board-meetings-and-pa
 END:VEVENT
 BEGIN:VEVENT
 UID:RY3-2026-11-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:RY3 — Trust Board Meeting in Public
@@ -409,7 +409,7 @@ URL:https://eastofenglandcommunityhealthandcare.nhs.uk/about-us/our-board/board-
 END:VEVENT
 BEGIN:VEVENT
 UID:RGR-2026-11-27@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:RGR — Trust Board Meeting
@@ -417,26 +417,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.wsh.nhs.uk/our-
 URL:https://www.wsh.nhs.uk/our-organisation/how-we-are-run/trust-board
 END:VEVENT
 BEGIN:VEVENT
-UID:RM1-2026-12-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:RM1 — Public Group Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-END:VEVENT
-BEGIN:VEVENT
-UID:RGP-2026-12-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:RGP — Public Group Board meeting at QEHKL
-DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-END:VEVENT
-BEGIN:VEVENT
 UID:RCX-2026-12-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:RCX — Public Group Board meeting at QEHKL
@@ -444,8 +426,26 @@ DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/abo
 URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
+UID:RGP-2026-12-02@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:RGP — Public Group Board meeting at QEHKL
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RM1-2026-12-02@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:RM1 — Public Group Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
 UID:RT1-2026-12-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:RT1 — Board of Directors Meeting
@@ -454,7 +454,7 @@ URL:https://www.cpft.nhs.uk/board-of-directors/
 END:VEVENT
 BEGIN:VEVENT
 UID:RGM-2026-12-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:RGM — Board of Directors Meeting
@@ -463,7 +463,7 @@ URL:https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors
 END:VEVENT
 BEGIN:VEVENT
 UID:RMY-2026-12-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:RMY — Board of Directors in Public
@@ -472,7 +472,7 @@ URL:https://www.nsft.nhs.uk/board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:RGN-2026-12-08@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:RGN — Board Meeting
@@ -481,7 +481,7 @@ URL:https://www.nwangliaft.nhs.uk/trust-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RGT-2026-12-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:RGT — Board of Directors meeting in public
@@ -490,7 +490,7 @@ URL:https://www.cuh.nhs.uk/about-us/board-directors/board-of-directors-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:T6Y0W-2026-12-16@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:T6Y0W — ICB Board Meeting (online\, 2pm)
@@ -499,7 +499,7 @@ URL:https://www.norfolkandsuffolk.icb.nhs.uk/wp-content/uploads/2026/10/0.-NSICB
 END:VEVENT
 BEGIN:VEVENT
 UID:RDE-2027-01-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:RDE — ESNEFT Trust Board of Directors Meeting
@@ -508,7 +508,7 @@ URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RT1-2027-01-13@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:RT1 — Board of Directors (public)
@@ -517,7 +517,7 @@ URL:https://www.cpft.nhs.uk/board-of-directors/
 END:VEVENT
 BEGIN:VEVENT
 UID:RDE-2027-01-14@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:East Suffolk and North Essex NHS Foundation Trust — Public Board meeting
@@ -525,17 +525,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.esneft.nhs.uk/a
 URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
 END:VEVENT
 BEGIN:VEVENT
-UID:T6Y0W-2027-01-27@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:T6Y0W — ICB Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.norfolkandsuffolk.icb.nhs.uk/about/governance/board-meetings/
-URL:https://www.norfolkandsuffolk.icb.nhs.uk/about/governance/board-meetings/
-END:VEVENT
-BEGIN:VEVENT
 UID:RY3-2027-01-27@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:RY3 — Trust Board Meeting in Public
@@ -543,8 +534,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://eastofenglandcommun
 URL:https://eastofenglandcommunityhealthandcare.nhs.uk/about-us/our-board/board-meetings-and-reports/#board-papers
 END:VEVENT
 BEGIN:VEVENT
+UID:T6Y0W-2027-01-27@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:T6Y0W — ICB Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.norfolkandsuffolk.icb.nhs.uk/about/governance/board-meetings/
+URL:https://www.norfolkandsuffolk.icb.nhs.uk/about/governance/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
 UID:RGR-2027-01-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:West Suffolk NHS Foundation Trust — Board meeting
@@ -552,26 +552,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.wsh.nhs.uk/asse
 URL:https://www.wsh.nhs.uk/asset-library/trust-board-meeting-pack-27-november-20261.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:RM1-2027-02-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SUMMARY:RM1 — Public Group Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-END:VEVENT
-BEGIN:VEVENT
-UID:RGP-2027-02-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SUMMARY:RGP — Public Group Board meeting at NNUH
-DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-END:VEVENT
-BEGIN:VEVENT
 UID:RCX-2027-02-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:RCX — Public Group Board meeting at NNUH
@@ -579,8 +561,26 @@ DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/abo
 URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
+UID:RGP-2027-02-03@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:RGP — Public Group Board meeting at NNUH
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RM1-2027-02-03@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:RM1 — Public Group Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
 UID:RYC-2027-02-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:RYC — Public Board Meeting
@@ -589,7 +589,7 @@ URL:https://www.eastamb.nhs.uk/about-us/trust-board/public-board-meetings-and-pa
 END:VEVENT
 BEGIN:VEVENT
 UID:RDE-2027-03-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:RDE — ESNEFT Trust Board of Directors Meeting
@@ -598,7 +598,7 @@ URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RY3-2027-03-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:RY3 — Trust Board Meeting in Public
@@ -607,7 +607,7 @@ URL:https://eastofenglandcommunityhealthandcare.nhs.uk/about-us/our-board/board-
 END:VEVENT
 BEGIN:VEVENT
 UID:RT1-2027-03-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:RT1 — Board of Directors Meeting
@@ -616,7 +616,7 @@ URL:https://www.cpft.nhs.uk/board-of-directors/
 END:VEVENT
 BEGIN:VEVENT
 UID:T6Y0W-2027-03-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:T6Y0W — ICB Board Meeting
@@ -624,26 +624,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.norfolkandsuffo
 URL:https://www.norfolkandsuffolk.icb.nhs.uk/about/governance/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
-UID:RM1-2027-04-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
-SUMMARY:RM1 — Public Group Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-END:VEVENT
-BEGIN:VEVENT
-UID:RGP-2027-04-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
-SUMMARY:RGP — Public Group Board meeting at JPUH
-DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
-END:VEVENT
-BEGIN:VEVENT
 UID:RCX-2027-04-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:RCX — Public Group Board meeting at JPUH
@@ -651,8 +633,26 @@ DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/abo
 URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
+UID:RGP-2027-04-07@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:RGP — Public Group Board meeting at JPUH
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:RM1-2027-04-07@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:RM1 — Public Group Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
 UID:RT1-2027-05-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Cambridgeshire and Peterborough NHS Foundation Trust — Board meeting
@@ -660,8 +660,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.cpft.nhs.uk/boa
 URL:https://www.cpft.nhs.uk/board-of-directors/
 END:VEVENT
 BEGIN:VEVENT
+UID:RDE-2027-05-06@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:East Suffolk and North Essex NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+END:VEVENT
+BEGIN:VEVENT
 UID:RCX-2027-06-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:The Queen Elizabeth Hospital King's Lynn NHS Foundation Trust — Board meeting
@@ -670,7 +679,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:RGP-2027-06-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:James Paget University Hospitals NHS Foundation Trust — Board meeting
@@ -679,7 +688,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:RM1-2027-06-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:Norfolk and Norwich University Hospitals NHS Foundation Trust — Board meeting
@@ -687,8 +696,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://nw-uhg.org.uk/p/abo
 URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
+UID:RDE-2027-07-08@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:East Suffolk and North Essex NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+END:VEVENT
+BEGIN:VEVENT
 UID:RT1-2027-07-08@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:Cambridgeshire and Peterborough NHS Foundation Trust — Board meeting
@@ -697,7 +715,7 @@ URL:https://www.cpft.nhs.uk/board-of-directors/
 END:VEVENT
 BEGIN:VEVENT
 UID:RCX-2027-08-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:The Queen Elizabeth Hospital King's Lynn NHS Foundation Trust — Board meeting
@@ -706,7 +724,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:RGP-2027-08-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:James Paget University Hospitals NHS Foundation Trust — Board meeting
@@ -715,7 +733,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:RM1-2027-08-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:Norfolk and Norwich University Hospitals NHS Foundation Trust — Board meeting
@@ -724,7 +742,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:RT1-2027-09-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Cambridgeshire and Peterborough NHS Foundation Trust — Board meeting
@@ -732,8 +750,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.cpft.nhs.uk/boa
 URL:https://www.cpft.nhs.uk/board-of-directors/
 END:VEVENT
 BEGIN:VEVENT
+UID:RDE-2027-09-02@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:East Suffolk and North Essex NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+END:VEVENT
+BEGIN:VEVENT
 UID:RCX-2027-10-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:The Queen Elizabeth Hospital King's Lynn NHS Foundation Trust — Board meeting
@@ -742,7 +769,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:RGP-2027-10-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:James Paget University Hospitals NHS Foundation Trust — Board meeting
@@ -751,7 +778,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:RM1-2027-10-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:Norfolk and Norwich University Hospitals NHS Foundation Trust — Board meeting
@@ -760,7 +787,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:RT1-2027-11-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 SUMMARY:Cambridgeshire and Peterborough NHS Foundation Trust — Board meeting
@@ -768,8 +795,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.cpft.nhs.uk/boa
 URL:https://www.cpft.nhs.uk/board-of-directors/
 END:VEVENT
 BEGIN:VEVENT
+UID:RDE-2027-11-04@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:East Suffolk and North Essex NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+END:VEVENT
+BEGIN:VEVENT
 UID:RCX-2027-12-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:The Queen Elizabeth Hospital King's Lynn NHS Foundation Trust — Board meeting
@@ -778,7 +814,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:RGP-2027-12-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:James Paget University Hospitals NHS Foundation Trust — Board meeting
@@ -787,7 +823,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:RM1-2027-12-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Norfolk and Norwich University Hospitals NHS Foundation Trust — Board meeting
@@ -796,7 +832,7 @@ URL:https://nw-uhg.org.uk/p/about-us/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:RT1-2028-01-12@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20280112
 DTEND;VALUE=DATE:20280113
 SUMMARY:Cambridgeshire and Peterborough NHS Foundation Trust — Board meeting
@@ -804,12 +840,30 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.cpft.nhs.uk/boa
 URL:https://www.cpft.nhs.uk/board-of-directors/
 END:VEVENT
 BEGIN:VEVENT
+UID:RDE-2028-01-13@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280114
+SUMMARY:East Suffolk and North Essex NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+END:VEVENT
+BEGIN:VEVENT
 UID:RT1-2028-03-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20280301
 DTEND;VALUE=DATE:20280302
 SUMMARY:Cambridgeshire and Peterborough NHS Foundation Trust — Board meeting
 DESCRIPTION:Detected by Board paper machine. Source: https://www.cpft.nhs.uk/board-of-directors/
 URL:https://www.cpft.nhs.uk/board-of-directors/
+END:VEVENT
+BEGIN:VEVENT
+UID:RDE-2028-03-02@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20280302
+DTEND;VALUE=DATE:20280303
+SUMMARY:East Suffolk and North Essex NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
+URL:https://www.esneft.nhs.uk/about-us/how-we-work/board-of-directors-meetings/
 END:VEVENT
 END:VCALENDAR

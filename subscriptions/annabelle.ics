@@ -4,7 +4,7 @@ PRODID:-//HSJ//Board paper machine//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:RT5-2026-05-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
 SUMMARY:RT5 — Trust Board
@@ -13,7 +13,7 @@ URL:https://www.leicspart.nhs.uk/about-us/trust-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RHA-2026-05-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:RHA — Board of Directors Meeting
@@ -22,7 +22,7 @@ URL:https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RP1-2026-05-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:RP1 — Trust Board of Directors Meeting
@@ -30,17 +30,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.nhft.nhs.uk/boa
 URL:https://www.nhft.nhs.uk/board/
 END:VEVENT
 BEGIN:VEVENT
-UID:RY8-2026-06-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260604
-DTEND;VALUE=DATE:20260605
-SUMMARY:RY8 — DCHS Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://dchs.nhs.uk/about-us/our-board
-URL:https://dchs.nhs.uk/about-us/our-board
-END:VEVENT
-BEGIN:VEVENT
 UID:RK5-2026-06-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260604
 DTEND;VALUE=DATE:20260605
 SUMMARY:RK5 — Board of Directors Meeting
@@ -48,8 +39,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.sfh-tr.nhs.uk/a
 URL:https://www.sfh-tr.nhs.uk/about-us/board-of-directors/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
+UID:RY8-2026-06-04@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:RY8 — DCHS Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://dchs.nhs.uk/about-us/our-board
+URL:https://dchs.nhs.uk/about-us/our-board
+END:VEVENT
+BEGIN:VEVENT
 UID:RNS-2026-06-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260609
 DTEND;VALUE=DATE:20260610
 SUMMARY:RNS — University Hospitals of Northamptonshire Public Meeting
@@ -58,7 +58,7 @@ URL:https://www.northamptongeneral.nhs.uk/About/Our-Trust-Board/Meeting-and-pape
 END:VEVENT
 BEGIN:VEVENT
 UID:RX9-2026-06-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260609
 DTEND;VALUE=DATE:20260610
 SUMMARY:RX9 — Public Trust Board Meeting
@@ -67,7 +67,7 @@ URL:https://www.emas.nhs.uk/about-us/trust-board/next-board-meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:RNQ-2026-06-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260611
 DTEND;VALUE=DATE:20260612
 SUMMARY:RNQ — University Hospitals of Northamptonshire Public Meeting
@@ -76,7 +76,7 @@ URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RP7-2026-06-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260611
 DTEND;VALUE=DATE:20260612
 SUMMARY:RP7 — Board of Directors Meeting
@@ -85,7 +85,7 @@ URL:https://www.lpft.nhs.uk/get-involved/meeting-dates-and-minutes/board-directo
 END:VEVENT
 BEGIN:VEVENT
 UID:RWE-2026-06-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260611
 DTEND;VALUE=DATE:20260612
 SUMMARY:RWE — Boards in Common (UHL+UHN)
@@ -93,17 +93,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.uhleicester.nhs
 URL:https://www.uhleicester.nhs.uk/about/board/board-papers-and-meetings/
 END:VEVENT
 BEGIN:VEVENT
-UID:RHA-2026-06-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
-SUMMARY:RHA — Board of Directors Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
-URL:https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:QK1-2026-06-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:QK1 — ICB Board meeting (in common with Northamptonshire ICB)
@@ -112,7 +103,7 @@ URL:https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:QPM-2026-06-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:QPM — Integrated Care Board meeting (in common with LLR ICB)
@@ -120,8 +111,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.icnorthamptonsh
 URL:https://www.icnorthamptonshire.org.uk/icbboardmeetings/
 END:VEVENT
 BEGIN:VEVENT
+UID:RHA-2026-06-18@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:RHA — Board of Directors Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
+URL:https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RWD-2026-07-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260707
 DTEND;VALUE=DATE:20260708
 SUMMARY:RWD — Board Meeting
@@ -129,17 +129,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.ulh.nhs.uk/abou
 URL:https://www.ulh.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
-UID:RY5-2026-07-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260707
-DTEND;VALUE=DATE:20260708
-SUMMARY:RY5 — Trust Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://lincolnshirecommunityhealthservices.nhs.uk/about-us/our-trust-board
-URL:https://lincolnshirecommunityhealthservices.nhs.uk/about-us/our-trust-board
-END:VEVENT
-BEGIN:VEVENT
 UID:RX9-2026-07-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260707
 DTEND;VALUE=DATE:20260708
 SUMMARY:RX9 — Public Trust Board
@@ -147,8 +138,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.emas.nhs.uk/abo
 URL:https://www.emas.nhs.uk/about-us/trust-board/next-board-meeting
 END:VEVENT
 BEGIN:VEVENT
+UID:RY5-2026-07-07@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:RY5 — Trust Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://lincolnshirecommunityhealthservices.nhs.uk/about-us/our-trust-board
+URL:https://lincolnshirecommunityhealthservices.nhs.uk/about-us/our-trust-board
+END:VEVENT
+BEGIN:VEVENT
 UID:RX1-2026-07-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260709
 DTEND;VALUE=DATE:20260710
 SUMMARY:RX1 — Trust Board Meeting
@@ -157,7 +157,7 @@ URL:https://www.nuh.nhs.uk/board-and-board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:RFS-2026-07-14@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260714
 DTEND;VALUE=DATE:20260715
 SUMMARY:RFS — Board of Directors Meeting in Public
@@ -166,7 +166,7 @@ URL:https://www.chesterfieldroyal.nhs.uk/about-us/our-board-directors/board-dire
 END:VEVENT
 BEGIN:VEVENT
 UID:RTG-2026-07-14@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260714
 DTEND;VALUE=DATE:20260715
 SUMMARY:RTG — Trust Board Meeting
@@ -174,17 +174,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.uhdb.nhs.uk/tru
 URL:https://www.uhdb.nhs.uk/trust-board-members/
 END:VEVENT
 BEGIN:VEVENT
-UID:RHA-2026-07-16@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260716
-DTEND;VALUE=DATE:20260717
-SUMMARY:RHA — Board of Directors Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
-URL:https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:QJ2-2026-07-16@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260717
 SUMMARY:QJ2 — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -193,7 +184,7 @@ URL:https://joinedupcarederbyshire.co.uk/derbyshire-integrated-care-board/integr
 END:VEVENT
 BEGIN:VEVENT
 UID:QJM-2026-07-16@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260717
 SUMMARY:QJM — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -202,7 +193,7 @@ URL:https://lincolnshire.icb.nhs.uk/about-us/our-board-and-committees/icb-board-
 END:VEVENT
 BEGIN:VEVENT
 UID:QT1-2026-07-16@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260717
 SUMMARY:QT1 — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -210,8 +201,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://notts.icb.nhs.uk/ab
 URL:https://notts.icb.nhs.uk/about-us/our-icb-board/
 END:VEVENT
 BEGIN:VEVENT
+UID:RHA-2026-07-16@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:RHA — Board of Directors Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
+URL:https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RXM-2026-07-21@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
 SUMMARY:RXM — Public Board of Directors Meeting
@@ -220,7 +220,7 @@ URL:https://www.derbyshirehealthcareft.nhs.uk/get-involved/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RT5-2026-07-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260728
 DTEND;VALUE=DATE:20260729
 SUMMARY:RT5 — Trust Board
@@ -229,7 +229,7 @@ URL:https://www.leicspart.nhs.uk/about-us/trust-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RP1-2026-07-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260730
 DTEND;VALUE=DATE:20260731
 SUMMARY:RP1 — Trust Board of Directors Meeting
@@ -237,17 +237,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.nhft.nhs.uk/boa
 URL:https://www.nhft.nhs.uk/board/
 END:VEVENT
 BEGIN:VEVENT
-UID:RY8-2026-08-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260806
-DTEND;VALUE=DATE:20260807
-SUMMARY:RY8 — DCHS Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://dchs.nhs.uk/about-us/our-board
-URL:https://dchs.nhs.uk/about-us/our-board
-END:VEVENT
-BEGIN:VEVENT
 UID:RK5-2026-08-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260806
 DTEND;VALUE=DATE:20260807
 SUMMARY:RK5 — Board of Directors Meeting
@@ -255,8 +246,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.sfh-tr.nhs.uk/a
 URL:https://www.sfh-tr.nhs.uk/about-us/board-of-directors/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
+UID:RY8-2026-08-06@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:RY8 — DCHS Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://dchs.nhs.uk/about-us/our-board
+URL:https://dchs.nhs.uk/about-us/our-board
+END:VEVENT
+BEGIN:VEVENT
 UID:RP7-2026-08-13@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260813
 DTEND;VALUE=DATE:20260814
 SUMMARY:RP7 — Board of Directors Meeting
@@ -265,7 +265,7 @@ URL:https://www.lpft.nhs.uk/get-involved/meeting-dates-and-minutes/board-directo
 END:VEVENT
 BEGIN:VEVENT
 UID:QK1-2026-08-20@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260820
 DTEND;VALUE=DATE:20260821
 SUMMARY:QK1 — ICB Board meeting
@@ -274,7 +274,7 @@ URL:https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:QPM-2026-08-20@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260820
 DTEND;VALUE=DATE:20260821
 SUMMARY:QPM — Integrated Care Board meeting
@@ -283,7 +283,7 @@ URL:https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX9-2026-08-27@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:RX9 — Trust Board Meeting
@@ -292,7 +292,7 @@ URL:
 END:VEVENT
 BEGIN:VEVENT
 UID:RWD-2026-09-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:RWD — Board Meeting
@@ -301,7 +301,7 @@ URL:https://www.ulh.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RY5-2026-09-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:RY5 — Trust Board Meeting
@@ -310,7 +310,7 @@ URL:https://lincolnshirecommunityhealthservices.nhs.uk/about-us/our-trust-board
 END:VEVENT
 BEGIN:VEVENT
 UID:RWE-2026-09-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:RWE — Annual Public Meeting 2026
@@ -319,7 +319,7 @@ URL:https://www.uhleicester.nhs.uk/about/board/board-papers-and-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RFS-2026-09-08@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:RFS — Board of Directors Meeting in Public
@@ -328,7 +328,7 @@ URL:https://www.chesterfieldroyal.nhs.uk/about-us/our-board-directors/board-dire
 END:VEVENT
 BEGIN:VEVENT
 UID:RTG-2026-09-08@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:RTG — Trust Board Meeting
@@ -336,17 +336,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.uhdb.nhs.uk/tru
 URL:https://www.uhdb.nhs.uk/trust-board-members/
 END:VEVENT
 BEGIN:VEVENT
-UID:RX1-2026-09-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260910
-DTEND;VALUE=DATE:20260911
-SUMMARY:RX1 — Trust Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.nuh.nhs.uk/board-and-board-papers/
-URL:https://www.nuh.nhs.uk/board-and-board-papers/
-END:VEVENT
-BEGIN:VEVENT
 UID:RNQ-2026-09-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:RNQ — UHN Group Boards of Directors (public\, in common with NGH)
@@ -355,7 +346,7 @@ URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RNS-2026-09-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:RNS — UHN Group Boards of Directors (public\, in common with KGH)
@@ -363,8 +354,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.northamptongene
 URL:https://www.northamptongeneral.nhs.uk/About/Our-Trust-Board/Meeting-and-papers/Meeting-papers.aspx
 END:VEVENT
 BEGIN:VEVENT
+UID:RX1-2026-09-10@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:RX1 — Trust Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nuh.nhs.uk/board-and-board-papers/
+URL:https://www.nuh.nhs.uk/board-and-board-papers/
+END:VEVENT
+BEGIN:VEVENT
 UID:RWE-2026-09-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:RWE — Trust Board Meeting
@@ -372,17 +372,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.uhleicester.nhs
 URL:https://www.uhleicester.nhs.uk/about/board/board-papers-and-meetings/
 END:VEVENT
 BEGIN:VEVENT
-UID:RHA-2026-09-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260917
-DTEND;VALUE=DATE:20260918
-SUMMARY:RHA — Board of Directors Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
-URL:https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:QJ2-2026-09-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:QJ2 — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -391,7 +382,7 @@ URL:https://joinedupcarederbyshire.co.uk/derbyshire-integrated-care-board/integr
 END:VEVENT
 BEGIN:VEVENT
 UID:QJM-2026-09-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:QJM — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -400,7 +391,7 @@ URL:https://lincolnshire.icb.nhs.uk/about-us/our-board-and-committees/icb-board-
 END:VEVENT
 BEGIN:VEVENT
 UID:QT1-2026-09-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:QT1 — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -408,8 +399,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://notts.icb.nhs.uk/ab
 URL:https://notts.icb.nhs.uk/about-us/our-icb-board/
 END:VEVENT
 BEGIN:VEVENT
+UID:RHA-2026-09-17@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:RHA — Board of Directors Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
+URL:https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RP1-2026-09-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
 SUMMARY:RP1 — Trust Board of Directors Meeting
@@ -418,7 +418,7 @@ URL:https://www.nhft.nhs.uk/board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX9-2026-09-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
 SUMMARY:RX9 — Trust Board Meeting
@@ -426,17 +426,8 @@ DESCRIPTION:Detected by Board paper machine. Source:
 URL:
 END:VEVENT
 BEGIN:VEVENT
-UID:RT5-2026-09-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
-SUMMARY:RT5 — Trust Board
-DESCRIPTION:Detected by Board paper machine. Source: https://www.leicspart.nhs.uk/about-us/trust-board/
-URL:https://www.leicspart.nhs.uk/about-us/trust-board/
-END:VEVENT
-BEGIN:VEVENT
 UID:RP1-2026-09-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
 SUMMARY:RP1 — NHFT/LPT Group Board (public\, 3-5pm)
@@ -444,8 +435,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.nhft.nhs.uk/boa
 URL:https://www.nhft.nhs.uk/board/
 END:VEVENT
 BEGIN:VEVENT
+UID:RT5-2026-09-29@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:RT5 — Trust Board
+DESCRIPTION:Detected by Board paper machine. Source: https://www.leicspart.nhs.uk/about-us/trust-board/
+URL:https://www.leicspart.nhs.uk/about-us/trust-board/
+END:VEVENT
+BEGIN:VEVENT
 UID:RXM-2026-09-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:RXM — Board of Directors Meeting
@@ -453,17 +453,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.derbyshirehealt
 URL:https://www.derbyshirehealthcareft.nhs.uk/get-involved/board-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:RY8-2026-10-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:RY8 — DCHS Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://dchs.nhs.uk/about-us/our-board
-URL:https://dchs.nhs.uk/about-us/our-board
-END:VEVENT
-BEGIN:VEVENT
 UID:RK5-2026-10-01@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:RK5 — Board of Directors Meeting
@@ -471,8 +462,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.sfh-tr.nhs.uk/a
 URL:https://www.sfh-tr.nhs.uk/about-us/board-of-directors/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
+UID:RY8-2026-10-01@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:RY8 — DCHS Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://dchs.nhs.uk/about-us/our-board
+URL:https://dchs.nhs.uk/about-us/our-board
+END:VEVENT
+BEGIN:VEVENT
 UID:RP7-2026-10-08@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:RP7 — Board of Directors Meeting
@@ -481,7 +481,7 @@ URL:https://www.lpft.nhs.uk/get-involved/meeting-dates-and-minutes/board-directo
 END:VEVENT
 BEGIN:VEVENT
 UID:RNQ-2026-10-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:RNQ — UHN Group Boards of Directors (public\, in common with NGH)
@@ -490,7 +490,7 @@ URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RNS-2026-10-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:RNS — UHN Group Boards of Directors (public\, in common with KGH)
@@ -499,7 +499,7 @@ URL:https://www.northamptongeneral.nhs.uk/About/Our-Trust-Board/Meeting-and-pape
 END:VEVENT
 BEGIN:VEVENT
 UID:QK1-2026-10-15@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:QK1 — ICB Board meeting
@@ -508,7 +508,7 @@ URL:https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:QPM-2026-10-15@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:QPM — Integrated Care Board meeting
@@ -517,7 +517,7 @@ URL:https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX9-2026-10-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:RX9 — Trust Board Meeting
@@ -526,7 +526,7 @@ URL:
 END:VEVENT
 BEGIN:VEVENT
 UID:RWD-2026-11-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:RWD — Board Meeting
@@ -535,7 +535,7 @@ URL:https://www.ulh.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RY5-2026-11-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:RY5 — Trust Board Meeting
@@ -544,7 +544,7 @@ URL:https://lincolnshirecommunityhealthservices.nhs.uk/about-us/our-trust-board
 END:VEVENT
 BEGIN:VEVENT
 UID:RNQ-2026-11-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:RNQ — University Hospitals of Northamptonshire Public Meeting
@@ -553,7 +553,7 @@ URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RNS-2026-11-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:RNS — University Hospitals of Northamptonshire Public Meeting
@@ -562,7 +562,7 @@ URL:https://www.northamptongeneral.nhs.uk/About/Our-Trust-Board/Meeting-and-pape
 END:VEVENT
 BEGIN:VEVENT
 UID:RFS-2026-11-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:RFS — Board of Directors Meeting in Public
@@ -571,7 +571,7 @@ URL:https://www.chesterfieldroyal.nhs.uk/about-us/our-board-directors/board-dire
 END:VEVENT
 BEGIN:VEVENT
 UID:RTG-2026-11-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:RTG — Trust Board Meeting
@@ -579,17 +579,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.uhdb.nhs.uk/tru
 URL:https://www.uhdb.nhs.uk/trust-board-members/
 END:VEVENT
 BEGIN:VEVENT
-UID:RX1-2026-11-12@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:RX1 — Trust Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.nuh.nhs.uk/board-and-board-papers/
-URL:https://www.nuh.nhs.uk/board-and-board-papers/
-END:VEVENT
-BEGIN:VEVENT
 UID:RWE-2026-11-12@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:RWE — Trust Board Meeting
@@ -597,17 +588,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.uhleicester.nhs
 URL:https://www.uhleicester.nhs.uk/about/board/board-papers-and-meetings/
 END:VEVENT
 BEGIN:VEVENT
-UID:RHA-2026-11-19@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:RHA — Board of Directors Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
-URL:https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
+UID:RX1-2026-11-12@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:RX1 — Trust Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nuh.nhs.uk/board-and-board-papers/
+URL:https://www.nuh.nhs.uk/board-and-board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:QJ2-2026-11-19@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:QJ2 — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -616,7 +607,7 @@ URL:https://joinedupcarederbyshire.co.uk/derbyshire-integrated-care-board/integr
 END:VEVENT
 BEGIN:VEVENT
 UID:QJM-2026-11-19@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:QJM — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -625,7 +616,7 @@ URL:https://lincolnshire.icb.nhs.uk/about-us/our-board-and-committees/icb-board-
 END:VEVENT
 BEGIN:VEVENT
 UID:QT1-2026-11-19@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:QT1 — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -633,8 +624,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://notts.icb.nhs.uk/ab
 URL:https://notts.icb.nhs.uk/about-us/our-icb-board/
 END:VEVENT
 BEGIN:VEVENT
+UID:RHA-2026-11-19@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:RHA — Board of Directors Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
+URL:https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RT5-2026-11-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:RT5 — Trust Board
@@ -643,7 +643,7 @@ URL:https://www.leicspart.nhs.uk/about-us/trust-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RXM-2026-11-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:RXM — Public Board of Directors Meeting
@@ -652,7 +652,7 @@ URL:https://www.derbyshirehealthcareft.nhs.uk/get-involved/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RP1-2026-11-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:RP1 — Trust Board of Directors Meeting
@@ -661,7 +661,7 @@ URL:https://www.nhft.nhs.uk/board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX9-2026-11-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:RX9 — Trust Board Meeting
@@ -669,17 +669,8 @@ DESCRIPTION:Detected by Board paper machine. Source:
 URL:
 END:VEVENT
 BEGIN:VEVENT
-UID:RY8-2026-12-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:RY8 — DCHS Board Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://dchs.nhs.uk/about-us/our-board
-URL:https://dchs.nhs.uk/about-us/our-board
-END:VEVENT
-BEGIN:VEVENT
 UID:RK5-2026-12-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:RK5 — Board of Directors Meeting
@@ -687,8 +678,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.sfh-tr.nhs.uk/a
 URL:https://www.sfh-tr.nhs.uk/about-us/board-of-directors/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
+UID:RY8-2026-12-03@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:RY8 — DCHS Board Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://dchs.nhs.uk/about-us/our-board
+URL:https://dchs.nhs.uk/about-us/our-board
+END:VEVENT
+BEGIN:VEVENT
 UID:RNQ-2026-12-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:RNQ — UHN Group Boards of Directors (public\, in common with NGH)
@@ -697,7 +697,7 @@ URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RNS-2026-12-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:RNS — UHN Group Boards of Directors (public\, in common with KGH)
@@ -706,7 +706,7 @@ URL:https://www.northamptongeneral.nhs.uk/About/Our-Trust-Board/Meeting-and-pape
 END:VEVENT
 BEGIN:VEVENT
 UID:RP7-2026-12-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:RP7 — Board of Directors Meeting
@@ -715,7 +715,7 @@ URL:https://www.lpft.nhs.uk/get-involved/meeting-dates-and-minutes/board-directo
 END:VEVENT
 BEGIN:VEVENT
 UID:RWE-2026-12-10@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:RWE — Boards in Common (UHL+UHN)
@@ -723,26 +723,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.uhleicester.nhs
 URL:https://www.uhleicester.nhs.uk/about/board/board-papers-and-meetings/
 END:VEVENT
 BEGIN:VEVENT
-UID:QK1-2026-12-14@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:QK1 — Board meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/
-URL:https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/
-END:VEVENT
-BEGIN:VEVENT
-UID:QPM-2026-12-14@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:QPM — Board meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/
-URL:https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/
-END:VEVENT
-BEGIN:VEVENT
 UID:QK1-2026-12-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:QK1 — ICB Board meeting
@@ -751,7 +733,7 @@ URL:https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:QPM-2026-12-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:QPM — Integrated Care Board meeting
@@ -760,7 +742,7 @@ URL:https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX9-2026-12-22@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:RX9 — Trust Board Meeting
@@ -769,7 +751,7 @@ URL:
 END:VEVENT
 BEGIN:VEVENT
 UID:RWD-2027-01-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:RWD — Board Meeting
@@ -778,7 +760,7 @@ URL:https://www.ulh.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RY5-2027-01-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:RY5 — Trust Board Meeting
@@ -787,7 +769,7 @@ URL:https://lincolnshirecommunityhealthservices.nhs.uk/about-us/our-trust-board
 END:VEVENT
 BEGIN:VEVENT
 UID:RTG-2027-01-12@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:RTG — Trust Board Meeting
@@ -796,7 +778,7 @@ URL:https://www.uhdb.nhs.uk/trust-board-members/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX1-2027-01-14@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:RX1 — Trust Board Meeting
@@ -805,7 +787,7 @@ URL:https://www.nuh.nhs.uk/board-and-board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:QJ2-2027-01-21@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:QJ2 — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -814,7 +796,7 @@ URL:https://joinedupcarederbyshire.co.uk/derbyshire-integrated-care-board/integr
 END:VEVENT
 BEGIN:VEVENT
 UID:QJM-2027-01-21@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:QJM — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -823,7 +805,7 @@ URL:https://lincolnshire.icb.nhs.uk/about-us/our-board-and-committees/icb-board-
 END:VEVENT
 BEGIN:VEVENT
 UID:QT1-2027-01-21@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:QT1 — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -832,7 +814,7 @@ URL:https://notts.icb.nhs.uk/about-us/our-icb-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RT5-2027-01-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:RT5 — Trust Board
@@ -841,7 +823,7 @@ URL:https://www.leicspart.nhs.uk/about-us/trust-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RP1-2027-01-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:RP1 — Trust Board of Directors Meeting
@@ -850,7 +832,7 @@ URL:https://www.nhft.nhs.uk/board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX9-2027-01-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:RX9 — Trust Board Meeting
@@ -859,7 +841,7 @@ URL:
 END:VEVENT
 BEGIN:VEVENT
 UID:RP7-2027-02-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:RP7 — Board of Directors Meeting
@@ -868,7 +850,7 @@ URL:https://www.lpft.nhs.uk/get-involved/meeting-dates-and-minutes/board-directo
 END:VEVENT
 BEGIN:VEVENT
 UID:RWE-2027-02-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:RWE — Trust Board Meeting
@@ -877,7 +859,7 @@ URL:https://www.uhleicester.nhs.uk/about/board/board-papers-and-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:QK1-2027-02-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:QK1 — LLR ICB Board meeting
@@ -886,7 +868,7 @@ URL:https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:QPM-2027-02-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:QPM — LLR ICB Board meeting
@@ -895,7 +877,7 @@ URL:https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX9-2027-02-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:RX9 — Trust Board Meeting
@@ -904,7 +886,7 @@ URL:
 END:VEVENT
 BEGIN:VEVENT
 UID:RWD-2027-03-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:RWD — Board Meeting
@@ -913,7 +895,7 @@ URL:https://www.ulh.nhs.uk/about/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RY5-2027-03-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:RY5 — Trust Board Meeting
@@ -922,7 +904,7 @@ URL:https://lincolnshirecommunityhealthservices.nhs.uk/about-us/our-trust-board
 END:VEVENT
 BEGIN:VEVENT
 UID:RTG-2027-03-09@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:RTG — Trust Board Meeting
@@ -931,7 +913,7 @@ URL:https://www.uhdb.nhs.uk/trust-board-members/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX1-2027-03-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:RX1 — Trust Board Meeting
@@ -940,7 +922,7 @@ URL:https://www.nuh.nhs.uk/board-and-board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:QJ2-2027-03-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:QJ2 — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -949,7 +931,7 @@ URL:https://joinedupcarederbyshire.co.uk/derbyshire-integrated-care-board/integr
 END:VEVENT
 BEGIN:VEVENT
 UID:QJM-2027-03-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:QJM — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -958,7 +940,7 @@ URL:https://lincolnshire.icb.nhs.uk/about-us/our-board-and-committees/icb-board-
 END:VEVENT
 BEGIN:VEVENT
 UID:QT1-2027-03-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:QT1 — NHS Derby and Derbyshire\, Lincolnshire and Nottingham and Nottinghamshire ICB Cluster Board
@@ -967,7 +949,7 @@ URL:https://notts.icb.nhs.uk/about-us/our-icb-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RP1-2027-03-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:RP1 — Trust Board of Directors Meeting
@@ -976,7 +958,7 @@ URL:https://www.nhft.nhs.uk/board/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX9-2027-03-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:RX9 — Trust Board Meeting
@@ -985,7 +967,7 @@ URL:
 END:VEVENT
 BEGIN:VEVENT
 UID:RT5-2027-03-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:RT5 — Trust Board

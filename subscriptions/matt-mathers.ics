@@ -4,7 +4,7 @@ PRODID:-//HSJ//Board paper machine//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:RR7-2026-05-27@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 SUMMARY:RR7 — Board of Directors meeting
@@ -13,7 +13,7 @@ URL:https://www.gatesheadhealth.nhs.uk/news/resources_type/board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:RXP-2026-06-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
 SUMMARY:RXP — Trust Board Meeting
@@ -22,7 +22,7 @@ URL:https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-me
 END:VEVENT
 BEGIN:VEVENT
 UID:RX3-2026-06-11@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260611
 DTEND;VALUE=DATE:20260612
 SUMMARY:RX3 — Board of Directors Meeting
@@ -31,7 +31,7 @@ URL:https://www.tewv.nhs.uk/about/board/papers-previous-board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:QHM-2026-06-16@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260616
 DTEND;VALUE=DATE:20260617
 SUMMARY:QHM — Integrated Care Board meeting
@@ -40,7 +40,7 @@ URL:https://northeastnorthcumbria.nhs.uk/about-us/corporate-information/governan
 END:VEVENT
 BEGIN:VEVENT
 UID:RTR-2026-07-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:RTR — Group Board Meeting (University Hospitals Tees Group)
@@ -49,7 +49,7 @@ URL:https://www.southtees.nhs.uk/about/university-hospitals-tees/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RVW-2026-07-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:RVW — Group Board Meeting (University Hospitals Tees Group)
@@ -58,7 +58,7 @@ URL:https://www.southtees.nhs.uk/about/university-hospitals-tees/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX6-2026-07-16@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260717
 SUMMARY:RX6 — Trust Board Meeting
@@ -67,7 +67,7 @@ URL:https://www.neas.nhs.uk/about-us/trust-board/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RNN-2026-07-22@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:RNN — Public Board of Directors Meeting
@@ -76,7 +76,7 @@ URL:https://www.ncic.nhs.uk/trust/how-we-are-run/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RTF-2026-07-22@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:RTF — Public Board Meeting
@@ -85,7 +85,7 @@ URL:https://www.northumbria.nhs.uk/about-us/corporate-information/strategies-and
 END:VEVENT
 BEGIN:VEVENT
 UID:QHM-2026-07-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260728
 DTEND;VALUE=DATE:20260729
 SUMMARY:QHM — Integrated Care Board meeting
@@ -93,17 +93,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://northeastnorthcumbr
 URL:https://northeastnorthcumbria.nhs.uk/about-us/corporate-information/governance/meetings-and-agendas/integrated-care-board/
 END:VEVENT
 BEGIN:VEVENT
-UID:RX4-2026-07-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20260729
-DTEND;VALUE=DATE:20260730
-SUMMARY:RX4 — Board Meeting 2026
-DESCRIPTION:Detected by Board paper machine. Source: https://www.cntw.nhs.uk/about-us/trust/our-board-and-governors
-URL:https://www.cntw.nhs.uk/about-us/trust/our-board-and-governors
-END:VEVENT
-BEGIN:VEVENT
 UID:QHM-2026-07-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260729
 DTEND;VALUE=DATE:20260730
 SUMMARY:QHM — Integrated Care Board Meeting and Annual General Meeting
@@ -112,7 +103,7 @@ URL:https://northeastnorthcumbria.nhs.uk/about-us/corporate-information/governan
 END:VEVENT
 BEGIN:VEVENT
 UID:RR7-2026-07-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260729
 DTEND;VALUE=DATE:20260730
 SUMMARY:RR7 — Board of Directors (Part 1\, public)
@@ -120,8 +111,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.gatesheadhealth
 URL:https://www.gatesheadhealth.nhs.uk/wp-content/uploads/2026/07/Board-of-Directors-Part-1-29-July-2026.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:RX4-2026-07-29@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:RX4 — Board Meeting 2026
+DESCRIPTION:Detected by Board paper machine. Source: https://www.cntw.nhs.uk/about-us/trust/our-board-and-governors
+URL:https://www.cntw.nhs.uk/about-us/trust/our-board-and-governors
+END:VEVENT
+BEGIN:VEVENT
 UID:RTD-2026-07-31@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:RTD — Public Board Meeting
@@ -130,7 +130,7 @@ URL:https://www.newcastle-hospitals.nhs.uk/about/board-of-directors-2/board-of-d
 END:VEVENT
 BEGIN:VEVENT
 UID:RXP-2026-08-05@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:RXP — Trust Board Meeting
@@ -139,7 +139,7 @@ URL:https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-me
 END:VEVENT
 BEGIN:VEVENT
 UID:R0B-2026-08-06@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260806
 DTEND;VALUE=DATE:20260807
 SUMMARY:R0B — Board Meeting
@@ -148,7 +148,7 @@ URL:https://www.stsft.nhs.uk/about-us/our-people/our-board/board-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:RX3-2026-08-13@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260813
 DTEND;VALUE=DATE:20260814
 SUMMARY:RX3 — Board of Directors Meeting
@@ -157,7 +157,7 @@ URL:https://www.tewv.nhs.uk/about/board/papers-previous-board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RTR-2026-09-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:RTR — UHT Group Board of Directors (public)
@@ -166,7 +166,7 @@ URL:https://www.southtees.nhs.uk/about/university-hospitals-tees/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RVW-2026-09-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:RVW — UHT Group Board of Directors (public)
@@ -175,7 +175,7 @@ URL:https://www.southtees.nhs.uk/about/university-hospitals-tees/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX6-2026-09-17@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:RX6 — Formal Board
@@ -184,7 +184,7 @@ URL:https://www.neas.nhs.uk/about-us/trust-board/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RNN-2026-09-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:RNN — Public Board of Directors Meeting
@@ -193,7 +193,7 @@ URL:https://www.ncic.nhs.uk/trust/how-we-are-run/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RX3-2026-09-23@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:Tees\, Esk and Wear Valleys NHS Foundation Trust — Trust Board (public)
@@ -202,7 +202,7 @@ URL:https://www.tewv.nhs.uk/about-us/our-board-of-directors/board-meetings-and-p
 END:VEVENT
 BEGIN:VEVENT
 UID:RTF-2026-09-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
 SUMMARY:RTF — Public Board Meeting
@@ -211,7 +211,7 @@ URL:https://www.northumbria.nhs.uk/about-us/corporate-information/strategies-and
 END:VEVENT
 BEGIN:VEVENT
 UID:RXP-2026-09-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
 SUMMARY:RXP — Extra-Ordinary Meeting
@@ -220,7 +220,7 @@ URL:https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-me
 END:VEVENT
 BEGIN:VEVENT
 UID:RTD-2026-09-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:RTD — Public Board Meeting
@@ -229,7 +229,7 @@ URL:https://www.newcastle-hospitals.nhs.uk/about/board-of-directors-2/board-of-d
 END:VEVENT
 BEGIN:VEVENT
 UID:RR7-2026-09-29@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
 SUMMARY:RR7 — Board meeting
@@ -238,7 +238,7 @@ URL:https://www.gatesheadhealth.nhs.uk/news/resources_type/board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:QHM-2026-09-30@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:QHM — Integrated Care Board Meeting (Public)
@@ -247,7 +247,7 @@ URL:https://northeastnorthcumbria.nhs.uk/about-us/corporate-information/governan
 END:VEVENT
 BEGIN:VEVENT
 UID:RXP-2026-10-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:RXP — Trust Board Meeting
@@ -256,7 +256,7 @@ URL:https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-me
 END:VEVENT
 BEGIN:VEVENT
 UID:R0B-2026-10-08@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:R0B — Board of Directors in public
@@ -265,7 +265,7 @@ URL:https://www.stsft.nhs.uk/about-us/our-people/our-board/board-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:RX3-2026-10-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:RX3 — Trust Board (public)
@@ -274,7 +274,7 @@ URL:https://www.tewv.nhs.uk/about/board/papers-previous-board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX4-2026-11-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:RX4 — Board Meeting 2026
@@ -283,7 +283,7 @@ URL:https://www.cntw.nhs.uk/about-us/trust/our-board-and-governors
 END:VEVENT
 BEGIN:VEVENT
 UID:RX6-2026-11-19@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:RX6 — Formal Board
@@ -291,17 +291,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.neas.nhs.uk/abo
 URL:https://www.neas.nhs.uk/about-us/trust-board/board-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:RNN-2026-11-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:RNN — Public Board of Directors Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.ncic.nhs.uk/trust/how-we-are-run/board-meetings
-URL:https://www.ncic.nhs.uk/trust/how-we-are-run/board-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:QHM-2026-11-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:QHM — Integrated Care Board meeting held in public
@@ -309,8 +300,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://northeastnorthcumbr
 URL:https://northeastnorthcumbria.nhs.uk/about-us/corporate-information/governance/meetings-and-agendas/integrated-care-board/
 END:VEVENT
 BEGIN:VEVENT
+UID:RNN-2026-11-25@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:RNN — Public Board of Directors Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.ncic.nhs.uk/trust/how-we-are-run/board-meetings
+URL:https://www.ncic.nhs.uk/trust/how-we-are-run/board-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RR7-2026-11-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Gateshead Health NHS Foundation Trust — Board of Directors (public)
@@ -319,7 +319,7 @@ URL:https://www.gatesheadhealth.nhs.uk/news/resources_type/board-papers/
 END:VEVENT
 BEGIN:VEVENT
 UID:RTF-2026-11-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:RTF — Public Board Meeting
@@ -328,7 +328,7 @@ URL:https://www.northumbria.nhs.uk/about-us/corporate-information/strategies-and
 END:VEVENT
 BEGIN:VEVENT
 UID:RX3-2026-11-26@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:RX3 — Board of Directors
@@ -337,7 +337,7 @@ URL:https://www.tewv.nhs.uk/about-us/our-board/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RTD-2026-11-27@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:RTD — Public Board Meeting
@@ -346,7 +346,7 @@ URL:https://www.newcastle-hospitals.nhs.uk/about/board-of-directors-2/board-of-d
 END:VEVENT
 BEGIN:VEVENT
 UID:RXP-2026-12-02@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:RXP — Trust Board Meeting
@@ -355,7 +355,7 @@ URL:https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-me
 END:VEVENT
 BEGIN:VEVENT
 UID:R0B-2026-12-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:R0B — Public Board Meeting
@@ -364,7 +364,7 @@ URL:https://www.stsft.nhs.uk/about-us/our-people/our-board/board-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:RTR-2026-12-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:RTR — University Hospitals Tees group board meeting (South Tees and North Tees and Hartlepool)
@@ -373,7 +373,7 @@ URL:https://www.southtees.nhs.uk/about/university-hospitals-tees/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RVW-2026-12-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:RVW — University Hospitals Tees group board meeting (South Tees and North Tees and Hartlepool)
@@ -382,7 +382,7 @@ URL:https://www.southtees.nhs.uk/about/university-hospitals-tees/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RTR-2027-01-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:RTR — University Hospitals Tees group board meeting (South Tees and North Tees and Hartlepool)
@@ -391,7 +391,7 @@ URL:https://www.southtees.nhs.uk/about/university-hospitals-tees/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RVW-2027-01-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:RVW — University Hospitals Tees group board meeting (South Tees and North Tees and Hartlepool)
@@ -400,7 +400,7 @@ URL:https://www.southtees.nhs.uk/about/university-hospitals-tees/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX6-2027-01-21@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:RX6 — Formal Board
@@ -408,17 +408,8 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.neas.nhs.uk/abo
 URL:https://www.neas.nhs.uk/about-us/trust-board/board-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:RNN-2027-01-27@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:RNN — Public Board of Directors Meeting
-DESCRIPTION:Detected by Board paper machine. Source: https://www.ncic.nhs.uk/trust/how-we-are-run/board-meetings
-URL:https://www.ncic.nhs.uk/trust/how-we-are-run/board-meetings
-END:VEVENT
-BEGIN:VEVENT
 UID:QHM-2027-01-27@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:QHM — Integrated Care Board Meeting
@@ -426,8 +417,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://northeastnorthcumbr
 URL:https://northeastnorthcumbria.nhs.uk/about-us/corporate-information/governance/meetings-and-agendas/integrated-care-board/
 END:VEVENT
 BEGIN:VEVENT
+UID:RNN-2027-01-27@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:RNN — Public Board of Directors Meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.ncic.nhs.uk/trust/how-we-are-run/board-meetings
+URL:https://www.ncic.nhs.uk/trust/how-we-are-run/board-meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:RR7-2027-01-27@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Gateshead Health NHS Foundation Trust — Board meeting
@@ -436,7 +436,7 @@ URL:https://www.gatesheadhealth.nhs.uk/wp-content/uploads/2026/11/Board-of-Direc
 END:VEVENT
 BEGIN:VEVENT
 UID:RTF-2027-01-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:RTF — Public Board Meeting
@@ -445,7 +445,7 @@ URL:https://www.northumbria.nhs.uk/about-us/corporate-information/strategies-and
 END:VEVENT
 BEGIN:VEVENT
 UID:RX3-2027-01-28@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Tees\, Esk and Wear Valleys NHS Foundation Trust — Board meeting
@@ -453,8 +453,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.tewv.nhs.uk/abo
 URL:https://www.tewv.nhs.uk/about/board/papers-previous-board-meetings/
 END:VEVENT
 BEGIN:VEVENT
+UID:RTD-2027-01-29@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:The Newcastle upon Tyne Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.newcastle-hospitals.nhs.uk/about/board-of-directors-2/board-of-directors-papers/
+URL:https://www.newcastle-hospitals.nhs.uk/about/board-of-directors-2/board-of-directors-papers/
+END:VEVENT
+BEGIN:VEVENT
 UID:RXP-2027-02-03@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:RXP — Trust Board Meeting
@@ -463,7 +472,7 @@ URL:https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-me
 END:VEVENT
 BEGIN:VEVENT
 UID:R0B-2027-02-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:R0B — Public Board Meeting
@@ -472,7 +481,7 @@ URL:https://www.stsft.nhs.uk/about-us/our-people/our-board/board-papers
 END:VEVENT
 BEGIN:VEVENT
 UID:RTR-2027-03-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:RTR — University Hospitals Tees group board meeting (South Tees and North Tees and Hartlepool)
@@ -481,7 +490,7 @@ URL:https://www.southtees.nhs.uk/about/university-hospitals-tees/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RVW-2027-03-04@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:RVW — University Hospitals Tees group board meeting (South Tees and North Tees and Hartlepool)
@@ -490,7 +499,7 @@ URL:https://www.southtees.nhs.uk/about/university-hospitals-tees/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:RX6-2027-03-18@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:RX6 — Formal Board
@@ -499,7 +508,7 @@ URL:https://www.neas.nhs.uk/about-us/trust-board/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RNN-2027-03-24@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:RNN — Public Board of Directors Meeting
@@ -508,7 +517,7 @@ URL:https://www.ncic.nhs.uk/trust/how-we-are-run/board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:RTF-2027-03-25@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:RTF — Public Board Meeting
@@ -516,8 +525,17 @@ DESCRIPTION:Detected by Board paper machine. Source: https://www.northumbria.nhs
 URL:https://www.northumbria.nhs.uk/about-us/corporate-information/strategies-and-reports/board-papers
 END:VEVENT
 BEGIN:VEVENT
+UID:RTD-2027-03-30@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:The Newcastle upon Tyne Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.newcastle-hospitals.nhs.uk/about/board-of-directors-2/board-of-directors-papers/
+URL:https://www.newcastle-hospitals.nhs.uk/about/board-of-directors-2/board-of-directors-papers/
+END:VEVENT
+BEGIN:VEVENT
 UID:QHM-2027-03-31@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:QHM — Integrated Care Board Meeting
@@ -526,11 +544,38 @@ URL:https://northeastnorthcumbria.nhs.uk/about-us/corporate-information/governan
 END:VEVENT
 BEGIN:VEVENT
 UID:RXP-2027-04-07@board-paper-machine.hsj
-DTSTAMP:20261204T100146Z
+DTSTAMP:20261208T202521Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:RXP — Trust Board Meeting
 DESCRIPTION:Detected by Board paper machine. Source: https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-meetings-and-papers
 URL:https://www.cddft.nhs.uk/about-us/corporate-information/trust-board/board-meetings-and-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:RTD-2027-05-26@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:The Newcastle upon Tyne Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.newcastle-hospitals.nhs.uk/about/board-of-directors-2/board-of-directors-papers/
+URL:https://www.newcastle-hospitals.nhs.uk/about/board-of-directors-2/board-of-directors-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RTD-2027-07-22@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:The Newcastle upon Tyne Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.newcastle-hospitals.nhs.uk/about/board-of-directors-2/board-of-directors-papers/
+URL:https://www.newcastle-hospitals.nhs.uk/about/board-of-directors-2/board-of-directors-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RTD-2027-11-24@board-paper-machine.hsj
+DTSTAMP:20261208T202521Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:The Newcastle upon Tyne Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.newcastle-hospitals.nhs.uk/about/board-of-directors-2/board-of-directors-papers/
+URL:https://www.newcastle-hospitals.nhs.uk/about/board-of-directors-2/board-of-directors-papers/
 END:VEVENT
 END:VCALENDAR

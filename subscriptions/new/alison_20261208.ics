@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RN7-2027-04-01@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Dartford and Gravesham NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: watchlist pack: Trust Board Papers December 2026
+URL:watchlist pack: Trust Board Papers December 2026
+END:VEVENT
+END:VCALENDAR

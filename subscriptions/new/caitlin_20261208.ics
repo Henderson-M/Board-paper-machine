@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RYG-2027-01-19@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Coventry and Warwickshire Partnership NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+URL:https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:RYG-2027-03-16@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Coventry and Warwickshire Partnership NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+URL:https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:RYG-2027-05-18@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Coventry and Warwickshire Partnership NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+URL:https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:RYG-2027-07-20@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Coventry and Warwickshire Partnership NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+URL:https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:RYG-2027-09-21@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Coventry and Warwickshire Partnership NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+URL:https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+END:VEVENT
+BEGIN:VEVENT
+UID:RYG-2027-11-16@board-paper-machine.hsj
+DTSTAMP:20261208T202448Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Coventry and Warwickshire Partnership NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+URL:https://www.covwarkpt.nhs.uk/trust-board-dates-and-papers
+END:VEVENT
+END:VCALENDAR

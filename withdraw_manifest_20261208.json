@@ -1,0 +1,27 @@
+[
+ {
+  "id": "withdrawn:annabelle",
+  "to": "annabelle.collins@hsj.co.uk",
+  "subject": "[Board paper machine] 2 meeting(s) withdrawn — please delete from your calendar",
+  "body_file": "./outbox/20261208_annabelle_withdrawn.md",
+  "attach": [
+   "./subscriptions/withdrawn/annabelle_20261208.ics"
+  ],
+  "_meeting_ids": [
+   "QPM:2026-12-14",
+   "QK1:2026-12-14"
+  ]
+ },
+ {
+  "id": "withdrawn:joe",
+  "to": "joe.talora@hsj.co.uk",
+  "subject": "[Board paper machine] 1 meeting(s) withdrawn — please delete from your calendar",
+  "body_file": "./outbox/20261208_joe_withdrawn.md",
+  "attach": [
+   "./subscriptions/withdrawn/joe_20261208.ics"
+  ],
+  "_meeting_ids": [
+   "RN3:2026-12-10"
+  ]
+ }
+]
