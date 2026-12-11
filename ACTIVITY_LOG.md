@@ -1,3 +1,9 @@
+## 2026-12-11: 11 Dec sweep sent - 20/20 emails
+
+Henry approved the send. The pre-send check found no meeting already alerted on GitHub (0/0 with origin).
+`send_batch.py` sent all 20 emails with no failures: 8 dates, 7 papers, 4 withdrawals and the run report. Stamped
+from the send results only: 43 date, 9 papers (7 packs, two of them joint boards), 3 withdrawn.
+
 ## 2026-12-11: Full sweep - 7 pack summaries, 43 new dates, 3 withdrawals drafted, nothing sent
 
 Henry asked for a full run on Fri 11 Dec. Fetched origin first (0/0). `prescan.py` resolved 146 of 239 orgs. Five Sonnet

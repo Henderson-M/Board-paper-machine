@@ -2421,8 +2421,8 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": "2026-05-27T13:07:43Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-11T16:25:27Z",
+    "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "[2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/RXC_2026-12-15.md. Papers alert pending send.",
    "last_verified": "2026-12-11T15:13:40Z",
@@ -10577,8 +10577,8 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-11T16:25:27Z",
+    "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "[2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/R1C_2026-12-15.md. Papers alert pending send.",
    "last_verified": "2026-12-11T15:13:40Z",
@@ -10673,8 +10673,8 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-11T16:25:27Z",
+    "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "[2026-11-12] Row for 6 Nov 2026 meeting found on page but carries no pack link yet. | [2026-11-27] Papers page unreadable again: requests, headless and headed Playwright and WebFetch all returned empty (Incapsula). | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/RDU_2026-11-06.md. Papers alert pending send.",
    "last_verified": "2026-11-05T10:17:36Z",
@@ -11657,8 +11657,8 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-11T16:25:27Z",
+    "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "[2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/R1C_2026-12-15.md. Papers alert pending send.",
    "last_verified": "2026-12-11T15:13:40Z",
@@ -22739,8 +22739,8 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": "2026-12-08T21:14:31Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-11T16:25:27Z",
+    "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked). | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/QK1_2026-12-17.md. Papers alert pending send.",
    "last_verified": "2026-12-11T15:13:40Z",
@@ -22850,8 +22850,8 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": "2026-12-08T21:14:31Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-11T16:25:27Z",
+    "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked). | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/QK1_2026-12-17.md. Papers alert pending send.",
    "_previous_source_url": "https://www.icnorthamptonshire.org.uk/icbboardmeetings/",
@@ -26392,7 +26392,8 @@
    "alerts_sent": {
     "date": "2026-06-05T08:56:10Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-12-11T16:25:27Z"
    },
    "notes": "[2026-12-11] (run-20261211-151311) Retracted: Wrong date. WMAS's own page for the 25 November meeting says the next board is Wednesday 9 December 2026, and the 9 December agenda page says the one after is 27 January 2027. There is no 16 December board.",
    "last_verified": "2026-12-08T10:35:31Z",
@@ -34492,8 +34493,8 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": "2026-07-13T12:20:45Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-11T16:25:27Z",
+    "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "detected in full sweep 2026-07-13 | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/R0B_2026-12-03.md. Papers alert pending send.",
    "last_verified": "2026-12-03T10:46:43Z",
@@ -37307,7 +37308,8 @@
    "alerts_sent": {
     "date": "2026-07-31T12:07:06Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-12-11T16:25:27Z"
    },
    "notes": "[2026-12-11] (run-20261211-151311) Retracted: Not on the ICB's own schedule. Its meetings page lists the ICB in public on 24 November 2026 and then 23 February 2027 (already in your calendar), with no January meeting.",
    "last_verified": "2026-10-12T13:13:18Z",
@@ -45778,8 +45780,8 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": "2026-10-29T14:04:45Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-11T16:25:27Z",
+    "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "date_source: pack — literal in 4 Nov special meeting agenda: 'Wednesday 16 December 2026 – 2pm Online'. Detected 2026-10-29 (run-20261029-124159). | [2026-11-27] reverify flagged MISSING: the board page's \"Upcoming dates\" list (23 September 2026, 27 January 2027, 24 March 2027) does not include 16 December. Date is pack-sourced (4 Nov agenda) and the page list is visibly stale (still shows 23 September), so NOT retracted; flagged for a human check. | [2026-12-08] papers check: date_mismatch: Board page literal: 'Upcoming dates: 23 September 2026 27 January 2027 24 March 2027' - no 16 December 2026 anywhere on the page (the word 'December' does not appear). Other board item listed: 'Specia | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/T6Y0W_2026-12-16.md. Papers alert pending send.",
    "last_verified": "2026-12-11T15:13:40Z",
@@ -46556,7 +46558,8 @@
    "alerts_sent": {
     "date": "2026-11-05T16:44:28Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-12-11T16:25:27Z"
    },
    "notes": "[2026-12-11] (run-20261211-151311) Retracted: Wrong date. Barts' board page lists the September 2027 meeting as Wednesday 8 September 2027 (in this run's new-dates email). 18 September 2027 is a Saturday.",
    "last_verified": "2026-12-03T10:46:43Z",
@@ -51215,7 +51218,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51237,7 +51240,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51259,7 +51262,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51281,7 +51284,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51303,7 +51306,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51325,7 +51328,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51347,7 +51350,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51369,7 +51372,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51391,7 +51394,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51413,7 +51416,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51435,7 +51438,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51457,7 +51460,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51479,7 +51482,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51501,7 +51504,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51523,7 +51526,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51545,7 +51548,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51567,7 +51570,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51589,7 +51592,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51611,7 +51614,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51633,7 +51636,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51655,7 +51658,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51677,7 +51680,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51699,7 +51702,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51721,7 +51724,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51743,7 +51746,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51765,7 +51768,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51787,7 +51790,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51809,7 +51812,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51831,7 +51834,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51853,7 +51856,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51875,7 +51878,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51897,7 +51900,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51919,7 +51922,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51941,7 +51944,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51963,7 +51966,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -51985,7 +51988,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -52007,7 +52010,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -52029,7 +52032,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -52051,7 +52054,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -52073,7 +52076,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -52095,7 +52098,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -52117,7 +52120,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -52139,7 +52142,7 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "last_verified": "2026-12-11T15:36:04Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-11T16:25:27Z",
     "papers": null,
     "summary": null
    },
@@ -52168,8 +52171,8 @@
    "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": null,
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-11T16:25:27Z",
+    "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "[2026-12-11] (run-20261211-151311) Meeting created from pack found via papers watchlist (pack cover dated 2026-12-10). Past meeting - no date alert. | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/RJN_2026-12-10.md. Papers alert pending send.",
    "detected_method": "watchlist_pack",
