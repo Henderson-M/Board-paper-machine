@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RBK-2027-01-19@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Walsall Healthcare NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/
+URL:https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RBK-2027-03-16@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Walsall Healthcare NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/
+URL:https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RBK-2027-05-18@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Walsall Healthcare NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/
+URL:https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RBK-2027-07-20@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Walsall Healthcare NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/
+URL:https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RBK-2027-09-21@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Walsall Healthcare NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/
+URL:https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RBK-2027-11-16@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Walsall Healthcare NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/
+URL:https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/
+END:VEVENT
+BEGIN:VEVENT
+UID:RL4-2027-01-19@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:The Royal Wolverhampton NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.royalwolverhampton.nhs.uk/about-us/our-board/
+URL:https://www.royalwolverhampton.nhs.uk/about-us/our-board/
+END:VEVENT
+BEGIN:VEVENT
+UID:RL4-2027-03-16@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:The Royal Wolverhampton NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.royalwolverhampton.nhs.uk/about-us/our-board/
+URL:https://www.royalwolverhampton.nhs.uk/about-us/our-board/
+END:VEVENT
+BEGIN:VEVENT
+UID:RL4-2027-05-18@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:The Royal Wolverhampton NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.royalwolverhampton.nhs.uk/about-us/our-board/
+URL:https://www.royalwolverhampton.nhs.uk/about-us/our-board/
+END:VEVENT
+BEGIN:VEVENT
+UID:RL4-2027-07-20@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:The Royal Wolverhampton NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.royalwolverhampton.nhs.uk/about-us/our-board/
+URL:https://www.royalwolverhampton.nhs.uk/about-us/our-board/
+END:VEVENT
+BEGIN:VEVENT
+UID:RL4-2027-09-21@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:The Royal Wolverhampton NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.royalwolverhampton.nhs.uk/about-us/our-board/
+URL:https://www.royalwolverhampton.nhs.uk/about-us/our-board/
+END:VEVENT
+BEGIN:VEVENT
+UID:RL4-2027-11-16@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:The Royal Wolverhampton NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.royalwolverhampton.nhs.uk/about-us/our-board/
+URL:https://www.royalwolverhampton.nhs.uk/about-us/our-board/
+END:VEVENT
+END:VCALENDAR

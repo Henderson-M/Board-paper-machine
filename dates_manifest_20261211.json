@@ -1,0 +1,133 @@
+[
+ {
+  "id": "dates:alison",
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[Board paper machine] 1 new meeting date(s) detected",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_alison_dates.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/new/alison_20261211.ics"
+  ],
+  "_meeting_ids": [
+   "RYR:2027-02-11"
+  ]
+ },
+ {
+  "id": "dates:annabelle",
+  "to": "annabelle.collins@hsj.co.uk",
+  "subject": "[Board paper machine] 16 new meeting date(s) detected",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_annabelle_dates.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/new/annabelle_20261211.ics"
+  ],
+  "_meeting_ids": [
+   "RNQ:2027-02-11",
+   "RNQ:2027-04-08",
+   "RNQ:2027-05-13",
+   "RNQ:2027-06-10",
+   "RNQ:2027-08-12",
+   "RNQ:2027-10-14",
+   "RNQ:2027-11-11",
+   "RNQ:2027-12-09",
+   "RNS:2027-02-11",
+   "RNS:2027-04-08",
+   "RNS:2027-05-13",
+   "RNS:2027-06-10",
+   "RNS:2027-08-12",
+   "RNS:2027-10-14",
+   "RNS:2027-11-11",
+   "RNS:2027-12-09"
+  ]
+ },
+ {
+  "id": "dates:caitlin",
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[Board paper machine] 12 new meeting date(s) detected",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_caitlin_dates.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/new/caitlin_20261211.ics"
+  ],
+  "_meeting_ids": [
+   "RBK:2027-01-19",
+   "RBK:2027-03-16",
+   "RBK:2027-05-18",
+   "RBK:2027-07-20",
+   "RBK:2027-09-21",
+   "RBK:2027-11-16",
+   "RL4:2027-01-19",
+   "RL4:2027-03-16",
+   "RL4:2027-05-18",
+   "RL4:2027-07-20",
+   "RL4:2027-09-21",
+   "RL4:2027-11-16"
+  ]
+ },
+ {
+  "id": "dates:ella",
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[Board paper machine] 4 new meeting date(s) detected",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_ella_dates.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/new/ella_20261211.ics"
+  ],
+  "_meeting_ids": [
+   "QWE:2027-02-17",
+   "QWE:2027-04-13",
+   "QWE:2027-07-21",
+   "QWE:2027-10-13"
+  ]
+ },
+ {
+  "id": "dates:henry",
+  "to": "henry.anderson@hsj.co.uk",
+  "subject": "[Board paper machine] 6 new meeting date(s) detected",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_henry_dates.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/new/henry_20261211.ics"
+  ],
+  "_meeting_ids": [
+   "RHQ:2027-01-12",
+   "RHQ:2027-03-02",
+   "RHQ:2027-05-11",
+   "RHQ:2027-07-06",
+   "RHQ:2027-09-07",
+   "RHQ:2027-11-02"
+  ]
+ },
+ {
+  "id": "dates:matt-discombe",
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[Board paper machine] 2 new meeting date(s) detected",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_matt-discombe_dates.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/new/matt-discombe_20261211.ics"
+  ],
+  "_meeting_ids": [
+   "R1H:2027-09-08",
+   "RF4:2027-01-14"
+  ]
+ },
+ {
+  "id": "dates:nick",
+  "to": "nick.kituno@hsj.co.uk",
+  "subject": "[Board paper machine] 1 new meeting date(s) detected",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_nick_dates.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/new/nick_20261211.ics"
+  ],
+  "_meeting_ids": [
+   "R0A:2027-02-03"
+  ]
+ },
+ {
+  "id": "dates:zoe",
+  "to": "zoe.tidman@hsj.co.uk",
+  "subject": "[Board paper machine] 1 new meeting date(s) detected",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_zoe_dates.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/new/zoe_20261211.ics"
+  ],
+  "_meeting_ids": [
+   "RJN:2027-01-12"
+  ]
+ }
+]

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:R1H-2027-09-08@board-paper-machine.hsj
+DTSTAMP:20261211T153604Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Barts Health NHS Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.bartshealth.nhs.uk/board-meetings
+URL:https://www.bartshealth.nhs.uk/board-meetings
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RHQ-2027-01-12@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Sheffield Teaching Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sth.nhs.uk/about-us/board-meetings/
+URL:https://www.sth.nhs.uk/about-us/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RHQ-2027-03-02@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Sheffield Teaching Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sth.nhs.uk/about-us/board-meetings/
+URL:https://www.sth.nhs.uk/about-us/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RHQ-2027-05-11@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Sheffield Teaching Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sth.nhs.uk/about-us/board-meetings/
+URL:https://www.sth.nhs.uk/about-us/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RHQ-2027-07-06@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Sheffield Teaching Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sth.nhs.uk/about-us/board-meetings/
+URL:https://www.sth.nhs.uk/about-us/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RHQ-2027-09-07@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Sheffield Teaching Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sth.nhs.uk/about-us/board-meetings/
+URL:https://www.sth.nhs.uk/about-us/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:RHQ-2027-11-02@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Sheffield Teaching Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sth.nhs.uk/about-us/board-meetings/
+URL:https://www.sth.nhs.uk/about-us/board-meetings/
+END:VEVENT
+END:VCALENDAR

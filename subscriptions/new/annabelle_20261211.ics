@@ -1,0 +1,149 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RNQ-2027-02-11@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Kettering General Hospital NHS Foundation Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNQ-2027-04-08@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Kettering General Hospital NHS Foundation Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNQ-2027-05-13@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Kettering General Hospital NHS Foundation Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNQ-2027-06-10@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Kettering General Hospital NHS Foundation Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNQ-2027-08-12@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Kettering General Hospital NHS Foundation Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNQ-2027-10-14@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Kettering General Hospital NHS Foundation Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNQ-2027-11-11@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Kettering General Hospital NHS Foundation Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNQ-2027-12-09@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Kettering General Hospital NHS Foundation Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNS-2027-02-11@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Northampton General Hospital NHS Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNS-2027-04-08@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Northampton General Hospital NHS Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNS-2027-05-13@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Northampton General Hospital NHS Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNS-2027-06-10@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Northampton General Hospital NHS Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNS-2027-08-12@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Northampton General Hospital NHS Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNS-2027-10-14@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Northampton General Hospital NHS Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNS-2027-11-11@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Northampton General Hospital NHS Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RNS-2027-12-09@board-paper-machine.hsj
+DTSTAMP:20261211T153605Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Northampton General Hospital NHS Trust — Board of Directors (joint KGH/NGH group board)
+DESCRIPTION:Detected by Board paper machine. Source: https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+URL:https://www.kgh.nhs.uk/board-of-directors-and-board-meetings
+END:VEVENT
+END:VCALENDAR

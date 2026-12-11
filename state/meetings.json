@@ -130,7 +130,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RAE:2027-03-24",
@@ -1043,7 +1043,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RTK:2026-06-03",
@@ -2289,7 +2289,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RXC:2026-06-16",
@@ -2407,18 +2407,26 @@
    "date": "2026-12-15",
    "title": "Trust Board meeting in public",
    "source_url": "https://www.esht.nhs.uk/about-us/trust-board/meetings-in-public/",
-   "papers_url": null,
-   "pack_files": [],
-   "status": "date_found",
+   "papers_url": "https://www.esht.nhs.uk/about-us/trust-board/meetings-in-public/",
+   "pack_files": [
+    {
+     "url": "https://www.esht.nhs.uk/wp-content/uploads/2026/12/15-December-2026-Trust-Board-meeting-in-public.pdf",
+     "title": "15 December 2026 Trust Board meeting in public",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
+    }
+   ],
+   "status": "analysed",
    "first_seen": "2026-05-27T13:07:43Z",
-   "last_checked": "2026-12-08T20:24:46Z",
+   "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": "2026-05-27T13:07:43Z",
     "papers": null,
     "summary": null
    },
-   "notes": null,
-   "last_verified": "2026-12-08T10:35:31Z"
+   "notes": "[2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/RXC_2026-12-15.md. Papers alert pending send.",
+   "last_verified": "2026-12-11T15:13:40Z",
+   "summary_path": "summaries/RXC_2026-12-15.md"
   },
   {
    "id": "RXX:2026-07-08",
@@ -3444,7 +3452,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RP1:2027-03-25",
@@ -3853,7 +3861,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RT5:2026-05-26",
@@ -4141,7 +4149,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RWD:2026-07-07",
@@ -4256,7 +4264,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RWE:2026-06-11",
@@ -4614,7 +4622,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RXM:2026-07-21",
@@ -5665,7 +5673,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RRE:2026-06-11",
@@ -5875,7 +5883,7 @@
     "summary": null
    },
    "notes": "[2026-10-12] Board table lists '4 Nov 2026 (Wed) 6 Jan 2027 (Wed) 3 Mar 2027 (Wed)'. In state since the 27 May seed but never date-alerted; sent with the 22 Oct / 26 Jan withdrawal.",
-   "last_verified": "2026-10-12T13:43:20Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "TAJ:2027-03-03",
@@ -5895,7 +5903,7 @@
     "summary": null
    },
    "notes": "[2026-10-12] Board table lists '4 Nov 2026 (Wed) 6 Jan 2027 (Wed) 3 Mar 2027 (Wed)'. In state since the 27 May seed but never date-alerted; sent with the 22 Oct / 26 Jan withdrawal.",
-   "last_verified": "2026-10-12T13:43:20Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RJ6:2026-07-15",
@@ -6034,7 +6042,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RCB:2026-06-24",
@@ -6250,7 +6258,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RCB:2027-03-31",
@@ -8606,7 +8614,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RJ8:2026-07-09",
@@ -8717,7 +8725,7 @@
    "source_url": "https://www.cornwallft.nhs.uk/board-papers/",
    "papers_url": null,
    "pack_files": [],
-   "status": "date_found",
+   "status": "retracted",
    "first_seen": "2026-05-27T14:16:11Z",
    "last_checked": "2026-11-16T10:55:00Z",
    "alerts_sent": {
@@ -8725,8 +8733,14 @@
     "papers": null,
     "summary": null
    },
-   "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "notes": "[2026-12-11] (run-20261211-151311) Retracted: Duplicate of 10 March 2027, which is the date the page prints.",
+   "last_verified": "2026-10-18T10:39:40Z",
+   "date_review": {
+    "action": "retracted",
+    "reviewed": "2026-12-11T15:36:04Z",
+    "run": "run-20261211-151311",
+    "evidence": "Duplicate of 10 March 2027, which is the date the page prints."
+   }
   },
   {
    "id": "RK9:2026-05-27",
@@ -9386,7 +9400,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RKE:2027-03-25",
@@ -9803,7 +9817,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RKL:2026-06-01",
@@ -10184,7 +10198,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RNN:2027-03-24",
@@ -10272,6 +10286,12 @@
      "url": "https://www.newcastle-hospitals.nhs.uk/wp-content/uploads/2026/11/Combined-Public-BoD-Papers-27-Nov-2026.pdf",
      "title": "Trust Public Board Papers 27 November 2026 (41.17MB PDF)",
      "kind": "pdf"
+    },
+    {
+     "url": "https://www.newcastle-hospitals.nhs.uk/wp-content/uploads/2026/11/A1e-Triple-A-Reports-Combined-V2.pdf",
+     "title": "Agenda item A1(e) - Triple A Reports UPDATED PAPER",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
     }
    ],
    "status": "analysed",
@@ -10282,7 +10302,7 @@
     "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
-   "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
+   "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is. | [2026-12-11] (run-20261211-151311) 1 supplementary file(s) added after analysis (not re-analysed): Agenda item A1(e) - Triple A Reports UPDATED PAPER",
    "last_verified": "2026-11-27T10:05:29Z",
    "summary_path": "summaries/RTD_2026-11-27.md",
    "_analysed_run": "run-20261123-130926"
@@ -10436,7 +10456,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RXP:2027-04-07",
@@ -10543,18 +10563,26 @@
    "date": "2026-12-15",
    "title": "Board of Directors Meeting",
    "source_url": "https://hiowhealthcare.nhs.uk/about-us/our-board/meetings-and-papers",
-   "papers_url": null,
-   "pack_files": [],
-   "status": "date_found",
+   "papers_url": "https://hiowhealthcare.nhs.uk/about-us/our-board/meetings-and-papers",
+   "pack_files": [
+    {
+     "url": "https://hiowhealthcare.nhs.uk/download_file/view/b0c3a74f-7a54-4206-9c35-827028622f24/232",
+     "title": "Board of Directors (in public) Tuesday 15 December 2026",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
+    }
+   ],
+   "status": "analysed",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-12-08T20:24:46Z",
+   "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
-   "notes": null,
-   "last_verified": "2026-12-08T10:35:31Z"
+   "notes": "[2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/R1C_2026-12-15.md. Papers alert pending send.",
+   "last_verified": "2026-12-11T15:13:40Z",
+   "summary_path": "summaries/R1C_2026-12-15.md"
   },
   {
    "id": "R1C:2027-02-09",
@@ -10574,7 +10602,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RDU:2026-07-03",
@@ -10632,18 +10660,26 @@
    "title": "Board of directors - public meeting",
    "source_url": "https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board",
    "papers_url": "https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board/navigate/3991/23080",
-   "pack_files": [],
-   "status": "date_found",
+   "pack_files": [
+    {
+     "url": "https://www.fhft.nhs.uk/download_file/fd236d0f-27cf-45df-bdce-c6ba83c935d6/2265",
+     "title": "Public Board meeting 6 November 2026 - Agenda Pack v2",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
+    }
+   ],
+   "status": "analysed",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-11-30T10:06:38Z",
+   "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
-   "notes": "[2026-11-12] Row for 6 Nov 2026 meeting found on page but carries no pack link yet. | [2026-11-27] Papers page unreadable again: requests, headless and headed Playwright and WebFetch all returned empty (Incapsula).",
+   "notes": "[2026-11-12] Row for 6 Nov 2026 meeting found on page but carries no pack link yet. | [2026-11-27] Papers page unreadable again: requests, headless and headed Playwright and WebFetch all returned empty (Incapsula). | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/RDU_2026-11-06.md. Papers alert pending send.",
    "last_verified": "2026-11-05T10:17:36Z",
-   "papers_missing_reported": "2026-12-04"
+   "papers_missing_reported": "2026-12-04",
+   "summary_path": "summaries/RDU_2026-11-06.md"
   },
   {
    "id": "RHM:2026-07-09",
@@ -10763,7 +10799,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RHU:2026-06-03",
@@ -11449,6 +11485,18 @@
      "url": "https://www.ouh.nhs.uk/media/aoyf4alb/22b-tb2026112-consultant-appointments-signing-and-sealing-report.pdf",
      "title": "Consultant Appointments and Signing of Documents",
      "kind": "pdf"
+    },
+    {
+     "url": "https://www.ouh.nhs.uk/media/pnblxcsr/tb2026108-fire-safety-annual-report-2025-26.pdf",
+     "title": "Annual Fire Safety Statement and Report",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
+    },
+    {
+     "url": "https://www.ouh.nhs.uk/media/nvxgkucw/tb2026109-green-plan-update.pdf",
+     "title": "Annual Green Plan Update",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
     }
    ],
    "status": "analysed",
@@ -11459,7 +11507,7 @@
     "papers": "2026-11-30T11:36:17Z",
     "summary": null
    },
-   "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is.",
+   "notes": "[2026-11-23] Pack detected (run-20261123-130926), analysis pending. | [2026-11-23] Pack detected + analysed (run-20261123-130926). DRY-RUN: papers alert composed in outbox/ but NOT sent; alerts_sent.papers left null until it is. | [2026-12-11] (run-20261211-151311) 2 supplementary file(s) added after analysis (not re-analysed): Annual Fire Safety Statement and Report; Annual Green Plan Update",
    "last_verified": "2026-11-23T13:12:00Z",
    "summary_path": "summaries/RTH_2026-11-25.md",
    "_analysed_run": "run-20261123-130926"
@@ -11595,18 +11643,26 @@
    "date": "2026-12-15",
    "title": "Board of Directors Meeting",
    "source_url": "https://hiowhealthcare.nhs.uk/about-us/our-board/meetings-and-papers",
-   "papers_url": null,
-   "pack_files": [],
-   "status": "date_found",
+   "papers_url": "https://hiowhealthcare.nhs.uk/about-us/our-board/meetings-and-papers",
+   "pack_files": [
+    {
+     "url": "https://hiowhealthcare.nhs.uk/download_file/view/b0c3a74f-7a54-4206-9c35-827028622f24/232",
+     "title": "Board of Directors (in public) Tuesday 15 December 2026",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
+    }
+   ],
+   "status": "analysed",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-12-08T20:24:46Z",
+   "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
-   "notes": null,
-   "last_verified": "2026-12-08T10:35:31Z"
+   "notes": "[2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/R1C_2026-12-15.md. Papers alert pending send.",
+   "last_verified": "2026-12-11T15:13:40Z",
+   "summary_path": "summaries/R1C_2026-12-15.md"
   },
   {
    "id": "RW1:2027-02-09",
@@ -11626,7 +11682,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RWX:2026-07-14",
@@ -11830,7 +11886,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RMP:2026-06-04",
@@ -11961,7 +12017,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RRF:2026-06-17",
@@ -12343,7 +12399,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RXV:2026-07-09",
@@ -12463,7 +12519,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RBL:2026-06-03",
@@ -12711,7 +12767,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RBN:2027-02-24",
@@ -12731,7 +12787,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RBN:2027-03-31",
@@ -14416,7 +14472,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "QOC:2027-03-25",
@@ -14656,7 +14712,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "T6Y0W:2027-03-24",
@@ -15299,7 +15355,7 @@
    "source_url": "https://www.kentandmedway.icb.nhs.uk/events-calender",
    "papers_url": null,
    "pack_files": [],
-   "status": "date_found",
+   "status": "retracted",
    "first_seen": "2026-05-27T14:16:11Z",
    "last_checked": "2026-11-16T10:55:00Z",
    "alerts_sent": {
@@ -15307,8 +15363,14 @@
     "papers": null,
     "summary": null
    },
-   "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "notes": "[2026-12-11] (run-20261211-151311) Retracted: Not on the ICB events calendar, which lists boards on 19 Jan and 23 Mar 2027 only.",
+   "last_verified": "2026-10-12T13:13:18Z",
+   "date_review": {
+    "action": "retracted",
+    "reviewed": "2026-12-11T15:36:04Z",
+    "run": "run-20261211-151311",
+    "evidence": "Not on the ICB events calendar, which lists boards on 19 Jan and 23 Mar 2027 only."
+   }
   },
   {
    "id": "QKS:2027-03-23",
@@ -16326,7 +16388,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "D7T5G:2026-07-16",
@@ -16784,7 +16846,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "QR1:2027-03-31",
@@ -17575,7 +17637,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RAS:2026-07-28",
@@ -18586,7 +18648,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RM1:2027-04-07",
@@ -18844,7 +18906,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RPG:2026-07-02",
@@ -19107,7 +19169,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RR8:2027-03-25",
@@ -19315,7 +19377,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RVR:2026-07-09",
@@ -19433,7 +19495,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RWA:2026-06-11",
@@ -20563,7 +20625,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RXL:2026-07-02",
@@ -20726,7 +20788,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RXQ:2026-05-28",
@@ -21209,7 +21271,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RXQ:2027-03-25",
@@ -21523,7 +21585,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RY5:2026-07-07",
@@ -21645,7 +21707,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RYA:2026-05-27",
@@ -21890,7 +21952,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RYR:2026-06-11",
@@ -22055,7 +22117,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RYX:2026-07-30",
@@ -22201,7 +22263,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RYX:2027-03-25",
@@ -22377,7 +22439,7 @@
     "summary": null
    },
    "notes": "NWUHG Group Board — joint with the other 2 trusts in the group.",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RGP:2027-04-07",
@@ -22553,7 +22615,7 @@
     "summary": null
    },
    "notes": "NWUHG Group Board — joint with the other 2 trusts in the group.",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RCX:2027-04-07",
@@ -22663,18 +22725,26 @@
    "date": "2026-12-17",
    "title": "ICB Board meeting",
    "source_url": "https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/",
-   "papers_url": null,
-   "pack_files": [],
-   "status": "date_found",
+   "papers_url": "https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/",
+   "pack_files": [
+    {
+     "url": "https://leicesterleicestershireandrutland.icb.nhs.uk/wp-content/uploads/2026/12/NHS-LLR-and-NICB-Boards-in-Common-17-December-2026.pdf",
+     "title": "NHS LLR and NICB Boards in Common 17 December 2026",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
+    }
+   ],
+   "status": "analysed",
    "first_seen": "2026-05-27T15:20:55Z",
-   "last_checked": "2026-12-08T20:24:46Z",
+   "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
-   "notes": "Detected via Playwright fallback (WebFetch was blocked).",
-   "last_verified": "2026-12-08T10:35:31Z"
+   "notes": "Detected via Playwright fallback (WebFetch was blocked). | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/QK1_2026-12-17.md. Papers alert pending send.",
+   "last_verified": "2026-12-11T15:13:40Z",
+   "summary_path": "summaries/QK1_2026-12-17.md"
   },
   {
    "id": "QPM:2026-06-18",
@@ -22766,19 +22836,27 @@
    "date": "2026-12-17",
    "title": "Integrated Care Board meeting",
    "source_url": "https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/",
-   "papers_url": null,
-   "pack_files": [],
-   "status": "date_found",
+   "papers_url": "https://leicesterleicestershireandrutland.icb.nhs.uk/about/board-meetings/",
+   "pack_files": [
+    {
+     "url": "https://leicesterleicestershireandrutland.icb.nhs.uk/wp-content/uploads/2026/12/NHS-LLR-and-NICB-Boards-in-Common-17-December-2026.pdf",
+     "title": "NHS LLR and NICB Boards in Common 17 December 2026",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
+    }
+   ],
+   "status": "analysed",
    "first_seen": "2026-05-27T15:20:55Z",
-   "last_checked": "2026-12-08T20:24:46Z",
+   "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": "2026-12-08T21:14:31Z",
     "papers": null,
     "summary": null
    },
-   "notes": "Detected via Playwright fallback (WebFetch was blocked).",
+   "notes": "Detected via Playwright fallback (WebFetch was blocked). | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/QK1_2026-12-17.md. Papers alert pending send.",
    "_previous_source_url": "https://www.icnorthamptonshire.org.uk/icbboardmeetings/",
-   "last_verified": "2026-12-08T10:35:31Z"
+   "last_verified": "2026-12-11T15:13:40Z",
+   "summary_path": "summaries/QK1_2026-12-17.md"
   },
   {
    "id": "QUY:2026-05-27",
@@ -23235,7 +23313,7 @@
     "summary": null
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked).",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RH8:2026-05-27",
@@ -24688,7 +24766,7 @@
     "summary": null
    },
    "notes": "Detected via PDF fallback (agenda PDF).",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RY3:2026-07-22",
@@ -25005,7 +25083,7 @@
     "summary": null
    },
    "notes": "Detected via Group C re-extraction (visible_text).",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "REN:2027-03-03",
@@ -25025,7 +25103,7 @@
     "summary": null
    },
    "notes": "Detected via Group C re-extraction (visible_text).",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "R1K:2026-07-28",
@@ -25751,7 +25829,7 @@
     "summary": null
    },
    "notes": "Detected via Group C re-extraction (pdf_filename).",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RWF:2026-06-19",
@@ -26007,7 +26085,7 @@
     "summary": null
    },
    "notes": "Detected via Group C re-extraction (visible_text).",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RRK:2026-09-24",
@@ -26075,7 +26153,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RWF:2026-06-25",
@@ -26175,7 +26253,7 @@
     "summary": null
    },
    "notes": "Barnsley publishes board packs as posts in the /news section, not on the board page.",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "QF7:2027-05-05",
@@ -26308,7 +26386,7 @@
    "source_url": "https://www.wmas.nhs.uk/about-us/events/",
    "papers_url": null,
    "pack_files": [],
-   "status": "date_found",
+   "status": "retracted",
    "first_seen": "2026-06-05T08:52:37Z",
    "last_checked": "2026-12-08T20:24:46Z",
    "alerts_sent": {
@@ -26316,8 +26394,14 @@
     "papers": null,
     "summary": null
    },
-   "notes": "",
-   "last_verified": "2026-12-08T10:35:31Z"
+   "notes": "[2026-12-11] (run-20261211-151311) Retracted: Wrong date. WMAS's own page for the 25 November meeting says the next board is Wednesday 9 December 2026, and the 9 December agenda page says the one after is 27 January 2027. There is no 16 December board.",
+   "last_verified": "2026-12-08T10:35:31Z",
+   "date_review": {
+    "action": "retracted",
+    "reviewed": "2026-12-11T15:36:04Z",
+    "run": "run-20261211-151311",
+    "evidence": "Wrong date. WMAS's own page for the 25 November meeting says the next board is Wednesday 9 December 2026, and the 9 December agenda page says the one after is 27 January 2027. There is no 16 December board."
+   }
   },
   {
    "id": "RV5:2026-07-28",
@@ -26748,7 +26832,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RAL:2026-09-02",
@@ -27574,7 +27658,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "TAJ:2026-07-23",
@@ -27783,7 +27867,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "Z9B2Z:2026-06-17",
@@ -28039,7 +28123,7 @@
    },
    "notes": "",
    "_previous_source_url": "https://www.swast.nhs.uk/our-board/board-meeting-schedule-and-public-papers",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RGT:2026-09-09",
@@ -28343,7 +28427,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RY4:2027-03-25",
@@ -28632,7 +28716,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RBS:2026-06-17",
@@ -29538,7 +29622,7 @@
     "papers": null,
     "summary": null
    },
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "QOX:2026-06-15",
@@ -29979,7 +30063,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RTF:2027-03-25",
@@ -30052,7 +30136,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "QOP:2026-08-25",
@@ -30099,7 +30183,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "QWO:2026-09-22",
@@ -31160,6 +31244,12 @@
      "url": "https://www.surreyandsussex.nhs.uk/download_file/view/8945/2198",
      "title": "Freedom to Speak Up Report",
      "first_seen": "2026-12-08T20:24:46Z"
+    },
+    {
+     "url": "https://www.surreyandsussex.nhs.uk/download_file/view/8951/2198",
+     "title": "Safety and Quality Committee Key Issues Report",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
     }
    ],
    "status": "analysed",
@@ -31170,7 +31260,7 @@
     "papers": "2026-12-08T21:14:31Z",
     "summary": "2026-12-08T21:14:31Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RTP_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RTP_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z. | [2026-12-11] (run-20261211-151311) 1 supplementary file(s) added after analysis (not re-analysed): Safety and Quality Committee Key Issues Report",
    "last_verified": "2026-12-08T10:35:31Z",
    "summary_path": "summaries/RTP_2026-12-10.md"
   },
@@ -31731,7 +31821,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RXG:2026-06-30",
@@ -32291,8 +32381,8 @@
    "title": "WMAS Board Meeting",
    "org_name": "West Midlands Ambulance Service University NHS Foundation Trust",
    "source_url": "https://www.wmas.nhs.uk/about/publications/?category=board-papers",
-   "papers_url": null,
-   "status": "retracted",
+   "papers_url": "https://www.wmas.nhs.uk/publications/board-meeting-agenda-9-december-2026/",
+   "status": "date_found",
    "pack_files": [],
    "first_seen": "2026-07-01T11:48:28Z",
    "last_checked": "2026-09-21T14:27:13Z",
@@ -32309,7 +32399,7 @@
     "run": "2026-09-17",
     "evidence": "2026-09-17: the WMAS events page lists its forward schedule as Wed 28 Oct 2026, Thu 29 Oct 2026 (Council of Governors), Wed 16 Dec 2026, Wed 27 Jan 2027 and Wed 31 Mar 2027 Public Board Meetings, and nothing else. This date is not among them: not on the trust's published forward schedule."
    },
-   "notes": "2026-09-17: the WMAS events page lists its forward schedule as Wed 28 Oct 2026, Thu 29 Oct 2026 (Council of Governors), Wed 16 Dec 2026, Wed 27 Jan 2027 and Wed 31 Mar 2027 Public Board Meetings, and nothing else."
+   "notes": "2026-09-17: the WMAS events page lists its forward schedule as Wed 28 Oct 2026, Thu 29 Oct 2026 (Council of Governors), Wed 16 Dec 2026, Wed 27 Jan 2027 and Wed 31 Mar 2027 Public Board Meetings, and nothing else. | [2026-12-11] (run-20261211-151311) Reinstated: WMAS 25 Nov meeting page says next board Wed 9 Dec 2026; agenda page https://www.wmas.nhs.uk/publications/board-meeting-agenda-9-december-2026/ exists with no papers linked. Past - no date alert owed."
   },
   {
    "ods_code": "QUY",
@@ -32670,7 +32760,7 @@
     "summary": null
    },
    "id": "RD1:2027-03-04",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "ods_code": "RDY",
@@ -34388,18 +34478,26 @@
    "date": "2026-12-03",
    "title": "Public Board Meeting",
    "source_url": "https://www.stsft.nhs.uk/about-us/our-people/our-board/board-papers",
-   "papers_url": null,
-   "pack_files": [],
-   "status": "date_found",
+   "papers_url": "https://www.stsft.nhs.uk/about-us/our-people/our-board/board-meeting-dates",
+   "pack_files": [
+    {
+     "url": "https://www.stsft.nhs.uk/download_file/view/4a049157-1631-4735-a680-4922cb37aeaa/668",
+     "title": "Agenda and papers - 3 December 2026",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
+    }
+   ],
+   "status": "analysed",
    "first_seen": "2026-07-13T12:00:00Z",
-   "last_checked": "2026-12-08T20:24:46Z",
+   "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": "2026-07-13T12:20:45Z",
     "papers": null,
     "summary": null
    },
-   "notes": "detected in full sweep 2026-07-13",
-   "last_verified": "2026-12-03T10:46:43Z"
+   "notes": "detected in full sweep 2026-07-13 | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/R0B_2026-12-03.md. Papers alert pending send.",
+   "last_verified": "2026-12-03T10:46:43Z",
+   "summary_path": "summaries/R0B_2026-12-03.md"
   },
   {
    "id": "RMY:2026-12-03",
@@ -34614,7 +34712,7 @@
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "QUY:2027-01-27",
@@ -34634,7 +34732,7 @@
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "R0B:2027-02-04",
@@ -34654,7 +34752,7 @@
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "QOX:2027-03-15",
@@ -34674,7 +34772,7 @@
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "QSL:2027-03-15",
@@ -34694,7 +34792,7 @@
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "QVV:2027-03-15",
@@ -34714,7 +34812,7 @@
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "QGH:2027-03-17",
@@ -34734,7 +34832,7 @@
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "QWU:2027-03-17",
@@ -34754,7 +34852,7 @@
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "QHM:2027-03-31",
@@ -35054,7 +35152,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "REF:2026-07-23",
@@ -35183,7 +35281,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RAT:2027-03-23",
@@ -36422,7 +36520,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-12-08T10:35:31Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RYF:2027-01-04",
@@ -36462,7 +36560,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RX9:2027-01-28",
@@ -36482,7 +36580,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RNS:2027-02-05",
@@ -36529,7 +36627,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RY3:2027-03-17",
@@ -36656,7 +36754,7 @@
     "summary": null
    },
    "notes": "[2026-07-21] Three-hop folder walk: /board-papers -> ?smbfolder= year -> month -> pack + library. Folder IDs change monthly - read folder-name labels, do not guess. Library papers need a browser UA (bare curl returns a 239-byte stub). | [2026-05-27] URL updated: Dedicated /board-meeting-dates page lists 2026 board meetings (26 Mar, 4 Jun, 23 Jul, 24 Sep, 26 Nov 2026, 9:15-12:30). The /board-papers/ URL is for documents only. Papers published the Friday before each meeting.",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RA2:2027-03-25",
@@ -37203,7 +37301,7 @@
    "source_url": "https://www.selondonics.org/icb/meetings-board-papers-reports/icb-meetings/",
    "papers_url": null,
    "pack_files": [],
-   "status": "date_found",
+   "status": "retracted",
    "first_seen": "2026-07-31T12:07:06Z",
    "last_checked": "2026-11-16T10:55:00Z",
    "alerts_sent": {
@@ -37211,8 +37309,14 @@
     "papers": null,
     "summary": null
    },
-   "notes": null,
-   "last_verified": "2026-10-12T13:13:18Z"
+   "notes": "[2026-12-11] (run-20261211-151311) Retracted: Not on the ICB's own schedule. Its meetings page lists the ICB in public on 24 November 2026 and then 23 February 2027 (already in your calendar), with no January meeting.",
+   "last_verified": "2026-10-12T13:13:18Z",
+   "date_review": {
+    "action": "retracted",
+    "reviewed": "2026-12-11T15:36:04Z",
+    "run": "run-20261211-151311",
+    "evidence": "Not on the ICB's own schedule. Its meetings page lists the ICB in public on 24 November 2026 and then 23 February 2027 (already in your calendar), with no January meeting."
+   }
   },
   {
    "id": "RTP:2026-08-27",
@@ -37947,7 +38051,7 @@
     "summary": null
    },
    "notes": "[2026-08-03] detected via deterministic; literal evidence: Mar 11 Group Board Meeting Event date and time: 11 March 2027, 9.30am-1.00pm",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RAJ:2027-03-25",
@@ -38132,7 +38236,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RH5:2027-09-14",
@@ -38232,7 +38336,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-12T13:13:18Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "REF:2027-03-04",
@@ -43401,7 +43505,7 @@
     "summary": null
    },
    "notes": "detected 2026-12-15 via prescan; literal source: 15 December 2026",
-   "last_verified": "2026-12-08T10:35:31Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RAL:2026-09-24",
@@ -44436,7 +44540,7 @@
    "status": "date_found",
    "first_seen": "2026-10-12T13:43:20Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-12T13:43:20Z",
+   "last_verified": "2026-12-11T15:13:40Z",
    "alerts_sent": {
     "date": "2026-10-12T13:57:41Z",
     "papers": null,
@@ -45660,18 +45764,26 @@
    "date": "2026-12-16",
    "title": "ICB Board Meeting (online, 2pm)",
    "source_url": "https://www.norfolkandsuffolk.icb.nhs.uk/wp-content/uploads/2026/10/0.-NSICB-Agenda-November-2026.docx",
-   "papers_url": null,
-   "pack_files": [],
-   "status": "date_found",
+   "papers_url": "https://www.norfolkandsuffolk.icb.nhs.uk/documents/16-december-2026-board-meeting/",
+   "pack_files": [
+    {
+     "url": "https://www.norfolkandsuffolk.icb.nhs.uk/wp-content/uploads/2026/12/20261216-NSICB-Agenda-and-Reports.pdf",
+     "title": "16 December 2026 Board Meeting - Agenda and Reports",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
+    }
+   ],
+   "status": "analysed",
    "first_seen": "2026-10-29T13:01:39Z",
-   "last_checked": "2026-12-08T20:24:46Z",
+   "last_checked": "2026-12-11T15:36:04Z",
    "alerts_sent": {
     "date": "2026-10-29T14:04:45Z",
     "papers": null,
     "summary": null
    },
-   "notes": "date_source: pack — literal in 4 Nov special meeting agenda: 'Wednesday 16 December 2026 – 2pm Online'. Detected 2026-10-29 (run-20261029-124159). | [2026-11-27] reverify flagged MISSING: the board page's \"Upcoming dates\" list (23 September 2026, 27 January 2027, 24 March 2027) does not include 16 December. Date is pack-sourced (4 Nov agenda) and the page list is visibly stale (still shows 23 September), so NOT retracted; flagged for a human check. | [2026-12-08] papers check: date_mismatch: Board page literal: 'Upcoming dates: 23 September 2026 27 January 2027 24 March 2027' - no 16 December 2026 anywhere on the page (the word 'December' does not appear). Other board item listed: 'Specia",
-   "last_verified": "2026-10-29T13:01:39Z"
+   "notes": "date_source: pack — literal in 4 Nov special meeting agenda: 'Wednesday 16 December 2026 – 2pm Online'. Detected 2026-10-29 (run-20261029-124159). | [2026-11-27] reverify flagged MISSING: the board page's \"Upcoming dates\" list (23 September 2026, 27 January 2027, 24 March 2027) does not include 16 December. Date is pack-sourced (4 Nov agenda) and the page list is visibly stale (still shows 23 September), so NOT retracted; flagged for a human check. | [2026-12-08] papers check: date_mismatch: Board page literal: 'Upcoming dates: 23 September 2026 27 January 2027 24 March 2027' - no 16 December 2026 anywhere on the page (the word 'December' does not appear). Other board item listed: 'Specia | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/T6Y0W_2026-12-16.md. Papers alert pending send.",
+   "last_verified": "2026-12-11T15:13:40Z",
+   "summary_path": "summaries/T6Y0W_2026-12-16.md"
   },
   {
    "id": "RKE:2026-12-17",
@@ -45691,7 +45803,7 @@
     "summary": null
    },
    "notes": "Literal on page: '17 December 2026 (new date)'. Replaces 26 Nov 2026, which the page no longer lists (26 Nov retracted this run, never alerted). Detected 2026-10-29 (run-20261029-124159).",
-   "last_verified": "2026-12-08T10:35:31Z"
+   "last_verified": "2026-12-11T15:13:40Z"
   },
   {
    "id": "RKB:2026-12-03",
@@ -46438,7 +46550,7 @@
    "source_url": "https://www.bartshealth.nhs.uk/board-meetings",
    "papers_url": null,
    "pack_files": [],
-   "status": "date_found",
+   "status": "retracted",
    "first_seen": "2026-11-05T10:14:03Z",
    "last_checked": "2026-11-05T10:14:03Z",
    "alerts_sent": {
@@ -46446,8 +46558,14 @@
     "papers": null,
     "summary": null
    },
-   "notes": "",
-   "last_verified": "2026-12-03T10:46:43Z"
+   "notes": "[2026-12-11] (run-20261211-151311) Retracted: Wrong date. Barts' board page lists the September 2027 meeting as Wednesday 8 September 2027 (in this run's new-dates email). 18 September 2027 is a Saturday.",
+   "last_verified": "2026-12-03T10:46:43Z",
+   "date_review": {
+    "action": "retracted",
+    "reviewed": "2026-12-11T15:36:04Z",
+    "run": "run-20261211-151311",
+    "evidence": "Wrong date. Barts' board page lists the September 2027 meeting as Wednesday 8 September 2027 (in this run's new-dates email). 18 September 2027 is a Saturday."
+   }
   },
   {
    "id": "RAE:2027-05-27",
@@ -46910,6 +47028,12 @@
      "title": "Meeting Book - Board of the Central East ICB in Public 20261104 [sic] (22MB pdf)",
      "kind": "pdf",
      "first_seen": "2026-12-04T10:01:46Z"
+    },
+    {
+     "url": "https://www.centraleast.icb.nhs.uk/wp-content/uploads/2026/11/4-Dec-2026-Board-Meeting.pdf",
+     "title": "4 Dec 2026 Board Meeting (re-upload alongside FINAL Boardbook; not re-analysed)",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
     }
    ],
    "status": "analysed",
@@ -47172,7 +47296,7 @@
    "org_type": "trust",
    "date": "2027-09-22",
    "title": "Board meeting",
-   "status": "date_found",
+   "status": "retracted",
    "source_url": "https://www.cornwallft.nhs.uk/board-papers/",
    "papers_url": null,
    "pack_files": [],
@@ -47184,8 +47308,14 @@
    "first_seen": "2026-11-10T11:40:00Z",
    "last_checked": "2026-11-16T10:55:00Z",
    "last_verified": "2026-11-10T11:40:00Z",
-   "notes": "",
-   "detected_method": "prescan_literal"
+   "notes": "[2026-12-11] (run-20261211-151311) Retracted: Annual members' meeting, not a board.",
+   "detected_method": "prescan_literal",
+   "date_review": {
+    "action": "retracted",
+    "reviewed": "2026-12-11T15:36:04Z",
+    "run": "run-20261211-151311",
+    "evidence": "Annual members' meeting, not a board."
+   }
   },
   {
    "id": "RJ8:2027-11-11",
@@ -47314,7 +47444,7 @@
    "org_type": "trust",
    "date": "2026-12-31",
    "title": "Board meeting",
-   "status": "date_found",
+   "status": "retracted",
    "source_url": "https://www.dbth.nhs.uk/board/",
    "papers_url": null,
    "pack_files": [],
@@ -47325,9 +47455,15 @@
    },
    "first_seen": "2026-11-10T11:40:00Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-11-10T11:40:00Z",
-   "notes": "",
-   "detected_method": "prescan_literal"
+   "last_verified": "2026-12-11T15:13:40Z",
+   "notes": "[2026-12-11] (run-20261211-151311) Retracted: Question-submission deadline, not a meeting (agent read 2026-12-11).",
+   "detected_method": "prescan_literal",
+   "date_review": {
+    "action": "retracted",
+    "reviewed": "2026-12-11T15:36:04Z",
+    "run": "run-20261211-151311",
+    "evidence": "Question-submission deadline, not a meeting (agent read 2026-12-11)."
+   }
   },
   {
    "id": "RP5:2027-01-04",
@@ -47336,7 +47472,7 @@
    "org_type": "trust",
    "date": "2027-01-04",
    "title": "Board meeting",
-   "status": "date_found",
+   "status": "retracted",
    "source_url": "https://www.dbth.nhs.uk/board/",
    "papers_url": null,
    "pack_files": [],
@@ -47348,8 +47484,14 @@
    "first_seen": "2026-11-10T11:40:00Z",
    "last_checked": "2026-11-16T10:55:00Z",
    "last_verified": "2026-11-10T11:40:00Z",
-   "notes": "",
-   "detected_method": "prescan_literal"
+   "notes": "[2026-12-11] (run-20261211-151311) Retracted: Question-submission deadline, not a meeting (agent read 2026-12-11).",
+   "detected_method": "prescan_literal",
+   "date_review": {
+    "action": "retracted",
+    "reviewed": "2026-12-11T15:36:04Z",
+    "run": "run-20261211-151311",
+    "evidence": "Question-submission deadline, not a meeting (agent read 2026-12-11)."
+   }
   },
   {
    "id": "RQY:2027-03-11",
@@ -49310,7 +49452,7 @@
    "status": "date_found",
    "first_seen": "2026-11-27T10:29:24Z",
    "last_checked": "2026-12-08T20:24:46Z",
-   "last_verified": "2026-12-08T10:35:31Z",
+   "last_verified": "2026-12-11T15:13:40Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
@@ -51057,6 +51199,981 @@
    "detected_method": "watchlist_pack",
    "_new_run": "run-20261208-103334",
    "summary_path": "summaries/RRJ_2026-11-04.md"
+  },
+  {
+   "id": "QWE:2027-02-17",
+   "ods_code": "QWE",
+   "org_type": "icb",
+   "org_name": "South West London ICB",
+   "date": "2027-02-17",
+   "title": "Board meeting",
+   "source_url": "https://www.southwestlondon.icb.nhs.uk/events/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: on or after Reset filters Filter Showing 4 upcoming events 17 February 2027 Integrated Care Board meeting – February 2027 NHS South Wes",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "QWE:2027-04-13",
+   "ods_code": "QWE",
+   "org_type": "icb",
+   "org_name": "South West London ICB",
+   "date": "2027-04-13",
+   "title": "Board meeting",
+   "source_url": "https://www.southwestlondon.icb.nhs.uk/events/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: loser to the date. Board meetings , Upcoming board meetings 13 April 2027 Integrated Care Board meeting – April 2027 NHS South West L",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "QWE:2027-07-21",
+   "ods_code": "QWE",
+   "org_type": "icb",
+   "org_name": "South West London ICB",
+   "date": "2027-07-21",
+   "title": "Board meeting",
+   "source_url": "https://www.southwestlondon.icb.nhs.uk/events/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: loser to the date. Board meetings , Upcoming board meetings 21 July 2027 Integrated Care Board meeting – July 2027 NHS South West Lo",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "QWE:2027-10-13",
+   "ods_code": "QWE",
+   "org_type": "icb",
+   "org_name": "South West London ICB",
+   "date": "2027-10-13",
+   "title": "Board meeting",
+   "source_url": "https://www.southwestlondon.icb.nhs.uk/events/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: loser to the date. Board meetings , Upcoming board meetings 13 October 2027 Integrated Care Board meeting – October 2027 NHS South West",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "R1H:2027-09-08",
+   "ods_code": "R1H",
+   "org_type": "trust",
+   "org_name": "Barts Health NHS Trust",
+   "date": "2027-09-08",
+   "title": "Board meeting",
+   "source_url": "https://www.bartshealth.nhs.uk/board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: the meeting. Please send questions to the board secretary. 8 September 2027 11am The Royal London and Mile End hospitals (room TBC) If",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RBK:2027-01-19",
+   "ods_code": "RBK",
+   "org_type": "trust",
+   "org_name": "Walsall Healthcare NHS Trust",
+   "date": "2027-01-19",
+   "title": "Board meeting",
+   "source_url": "https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: wnload here The next board meeting will be held on Tuesday, 19 January 2027 at Walsall Manor Hospital. Board papers are published on th",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RBK:2027-03-16",
+   "ods_code": "RBK",
+   "org_type": "trust",
+   "org_name": "Walsall Healthcare NHS Trust",
+   "date": "2027-03-16",
+   "title": "Board meeting",
+   "source_url": "https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: ed on this page in advance of each meeting. 19 January 2027 16 March 2027 18 May 2027 20 July 2027 21 September 2027 16 November 2027",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RBK:2027-05-18",
+   "ods_code": "RBK",
+   "org_type": "trust",
+   "org_name": "Walsall Healthcare NHS Trust",
+   "date": "2027-05-18",
+   "title": "Board meeting",
+   "source_url": "https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: e in advance of each meeting. 19 January 2027 16 March 2027 18 May 2027 20 July 2027 21 September 2027 16 November 2027 2026 Trust",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RBK:2027-07-20",
+   "ods_code": "RBK",
+   "org_type": "trust",
+   "org_name": "Walsall Healthcare NHS Trust",
+   "date": "2027-07-20",
+   "title": "Board meeting",
+   "source_url": "https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: of each meeting. 19 January 2027 16 March 2027 18 May 2027 20 July 2027 21 September 2027 16 November 2027 2026 Trust Board papers",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RBK:2027-09-21",
+   "ods_code": "RBK",
+   "org_type": "trust",
+   "org_name": "Walsall Healthcare NHS Trust",
+   "date": "2027-09-21",
+   "title": "Board meeting",
+   "source_url": "https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: ing. 19 January 2027 16 March 2027 18 May 2027 20 July 2027 21 September 2027 16 November 2027 2026 Trust Board papers – November 2026 Tr",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RBK:2027-11-16",
+   "ods_code": "RBK",
+   "org_type": "trust",
+   "org_name": "Walsall Healthcare NHS Trust",
+   "date": "2027-11-16",
+   "title": "Board meeting",
+   "source_url": "https://www.walsallhealthcare.nhs.uk/about-us/how-we-are-run/board-papers/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: 27 16 March 2027 18 May 2027 20 July 2027 21 September 2027 16 November 2027 2026 Trust Board papers – November 2026 Trust Board Papers",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RL4:2027-01-19",
+   "ods_code": "RL4",
+   "org_type": "trust",
+   "org_name": "The Royal Wolverhampton NHS Trust",
+   "date": "2027-01-19",
+   "title": "Board meeting",
+   "source_url": "https://www.royalwolverhampton.nhs.uk/about-us/our-board/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: he meeting. The next board meeting will be held on Tuesday, 19 January 2027 at Walsall Manor Hospital. Declarations of interest The Reg",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RL4:2027-03-16",
+   "ods_code": "RL4",
+   "org_type": "trust",
+   "org_name": "The Royal Wolverhampton NHS Trust",
+   "date": "2027-03-16",
+   "title": "Board meeting",
+   "source_url": "https://www.royalwolverhampton.nhs.uk/about-us/our-board/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: on NHS Trust Schedule of meeting dates 2027 19 January 2027 16 March 2027 18 May 2027 20 July 2027 21 September 2027 16 November 2027",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RL4:2027-05-18",
+   "ods_code": "RL4",
+   "org_type": "trust",
+   "org_name": "The Royal Wolverhampton NHS Trust",
+   "date": "2027-05-18",
+   "title": "Board meeting",
+   "source_url": "https://www.royalwolverhampton.nhs.uk/about-us/our-board/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: chedule of meeting dates 2027 19 January 2027 16 March 2027 18 May 2027 20 July 2027 21 September 2027 16 November 2027 Trust Board",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RL4:2027-07-20",
+   "ods_code": "RL4",
+   "org_type": "trust",
+   "org_name": "The Royal Wolverhampton NHS Trust",
+   "date": "2027-07-20",
+   "title": "Board meeting",
+   "source_url": "https://www.royalwolverhampton.nhs.uk/about-us/our-board/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: eeting dates 2027 19 January 2027 16 March 2027 18 May 2027 20 July 2027 21 September 2027 16 November 2027 Trust Board papers Downl",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RL4:2027-09-21",
+   "ods_code": "RL4",
+   "org_type": "trust",
+   "org_name": "The Royal Wolverhampton NHS Trust",
+   "date": "2027-09-21",
+   "title": "Board meeting",
+   "source_url": "https://www.royalwolverhampton.nhs.uk/about-us/our-board/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: 2027 19 January 2027 16 March 2027 18 May 2027 20 July 2027 21 September 2027 16 November 2027 Trust Board papers Download Trust Board me",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RL4:2027-11-16",
+   "ods_code": "RL4",
+   "org_type": "trust",
+   "org_name": "The Royal Wolverhampton NHS Trust",
+   "date": "2027-11-16",
+   "title": "Board meeting",
+   "source_url": "https://www.royalwolverhampton.nhs.uk/about-us/our-board/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: 27 16 March 2027 18 May 2027 20 July 2027 21 September 2027 16 November 2027 Trust Board papers Download Trust Board meeting papers belo",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RF4:2027-01-14",
+   "ods_code": "RF4",
+   "org_type": "trust",
+   "org_name": "Barking, Havering and Redbridge University Hospitals NHS Trust",
+   "date": "2027-01-14",
+   "title": "Board meeting",
+   "source_url": "https://www.bhrhospitals.nhs.uk/papers-minutes/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: About our Trust Board meetings 2027 Board meetings Thursday 14 January 2027 commencing at 09.00-12.15 in Lecture Theatre 1, Queen's Hos",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RHQ:2027-01-12",
+   "ods_code": "RHQ",
+   "org_type": "trust",
+   "org_name": "Sheffield Teaching Hospitals NHS Foundation Trust",
+   "date": "2027-01-12",
+   "title": "Board meeting",
+   "source_url": "https://www.sth.nhs.uk/about-us/board-meetings/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: to obtain all relevant meeting details. Meeting dates 2027 12 January 2027 02 March 2027 11 May 2027 06 July 2027 07 September 2027 02",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RHQ:2027-03-02",
+   "ods_code": "RHQ",
+   "org_type": "trust",
+   "org_name": "Sheffield Teaching Hospitals NHS Foundation Trust",
+   "date": "2027-03-02",
+   "title": "Board meeting",
+   "source_url": "https://www.sth.nhs.uk/about-us/board-meetings/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: elevant meeting details. Meeting dates 2027 12 January 2027 02 March 2027 11 May 2027 06 July 2027 07 September 2027 02 November 2027",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RHQ:2027-05-11",
+   "ods_code": "RHQ",
+   "org_type": "trust",
+   "org_name": "Sheffield Teaching Hospitals NHS Foundation Trust",
+   "date": "2027-05-11",
+   "title": "Board meeting",
+   "source_url": "https://www.sth.nhs.uk/about-us/board-meetings/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: g details. Meeting dates 2027 12 January 2027 02 March 2027 11 May 2027 06 July 2027 07 September 2027 02 November 2027 Previous me",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RHQ:2027-07-06",
+   "ods_code": "RHQ",
+   "org_type": "trust",
+   "org_name": "Sheffield Teaching Hospitals NHS Foundation Trust",
+   "date": "2027-07-06",
+   "title": "Board meeting",
+   "source_url": "https://www.sth.nhs.uk/about-us/board-meetings/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: eeting dates 2027 12 January 2027 02 March 2027 11 May 2027 06 July 2027 07 September 2027 02 November 2027 Previous meetings For ag",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RHQ:2027-09-07",
+   "ods_code": "RHQ",
+   "org_type": "trust",
+   "org_name": "Sheffield Teaching Hospitals NHS Foundation Trust",
+   "date": "2027-09-07",
+   "title": "Board meeting",
+   "source_url": "https://www.sth.nhs.uk/about-us/board-meetings/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: 2027 12 January 2027 02 March 2027 11 May 2027 06 July 2027 07 September 2027 02 November 2027 Previous meetings For agendas and supporti",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RHQ:2027-11-02",
+   "ods_code": "RHQ",
+   "org_type": "trust",
+   "org_name": "Sheffield Teaching Hospitals NHS Foundation Trust",
+   "date": "2027-11-02",
+   "title": "Board meeting",
+   "source_url": "https://www.sth.nhs.uk/about-us/board-meetings/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: 27 02 March 2027 11 May 2027 06 July 2027 07 September 2027 02 November 2027 Previous meetings For agendas and supporting papers relatin",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RYR:2027-02-11",
+   "ods_code": "RYR",
+   "org_type": "trust",
+   "org_name": "University Hospitals Sussex NHS Foundation Trust",
+   "date": "2027-02-11",
+   "title": "Board meeting",
+   "source_url": "https://www.uhsussex.nhs.uk/about/board/board-meetings/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (prescan_literal); literal evidence: ing. Important: Next Trust Board meeting in public Thursday 11 February 2027 : 10:00 to 13:00 Location: Boardroom, 2nd Floor, Washington",
+   "detected_method": "prescan_literal"
+  },
+  {
+   "id": "RJN:2027-01-12",
+   "ods_code": "RJN",
+   "org_type": "trust",
+   "org_name": "East Cheshire NHS Trust",
+   "date": "2027-01-12",
+   "title": "Public Trust Board",
+   "source_url": "https://trust.eastcheshire.nhs.uk/board/reports-and-meetings/meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Tuesday 12th January 2027 9.00am - 1.00pm Teaching Rooms B&C, LE&D Hub, New Alderley House",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNQ:2027-02-11",
+   "ods_code": "RNQ",
+   "org_type": "trust",
+   "org_name": "Kettering General Hospital NHS Foundation Trust",
+   "date": "2027-02-11",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 11 February at Northampton General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNS:2027-02-11",
+   "ods_code": "RNS",
+   "org_type": "trust",
+   "org_name": "Northampton General Hospital NHS Trust",
+   "date": "2027-02-11",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 11 February at Northampton General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNQ:2027-04-08",
+   "ods_code": "RNQ",
+   "org_type": "trust",
+   "org_name": "Kettering General Hospital NHS Foundation Trust",
+   "date": "2027-04-08",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 8 April at Northampton General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNS:2027-04-08",
+   "ods_code": "RNS",
+   "org_type": "trust",
+   "org_name": "Northampton General Hospital NHS Trust",
+   "date": "2027-04-08",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 8 April at Northampton General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNQ:2027-05-13",
+   "ods_code": "RNQ",
+   "org_type": "trust",
+   "org_name": "Kettering General Hospital NHS Foundation Trust",
+   "date": "2027-05-13",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 13 May at Northampton General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNS:2027-05-13",
+   "ods_code": "RNS",
+   "org_type": "trust",
+   "org_name": "Northampton General Hospital NHS Trust",
+   "date": "2027-05-13",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 13 May at Northampton General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNQ:2027-06-10",
+   "ods_code": "RNQ",
+   "org_type": "trust",
+   "org_name": "Kettering General Hospital NHS Foundation Trust",
+   "date": "2027-06-10",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 10 June at Kettering General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNS:2027-06-10",
+   "ods_code": "RNS",
+   "org_type": "trust",
+   "org_name": "Northampton General Hospital NHS Trust",
+   "date": "2027-06-10",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 10 June at Kettering General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNQ:2027-08-12",
+   "ods_code": "RNQ",
+   "org_type": "trust",
+   "org_name": "Kettering General Hospital NHS Foundation Trust",
+   "date": "2027-08-12",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 12 August at Kettering General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNS:2027-08-12",
+   "ods_code": "RNS",
+   "org_type": "trust",
+   "org_name": "Northampton General Hospital NHS Trust",
+   "date": "2027-08-12",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 12 August at Kettering General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNQ:2027-10-14",
+   "ods_code": "RNQ",
+   "org_type": "trust",
+   "org_name": "Kettering General Hospital NHS Foundation Trust",
+   "date": "2027-10-14",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 14 October at Kettering General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNS:2027-10-14",
+   "ods_code": "RNS",
+   "org_type": "trust",
+   "org_name": "Northampton General Hospital NHS Trust",
+   "date": "2027-10-14",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 14 October at Kettering General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNQ:2027-11-11",
+   "ods_code": "RNQ",
+   "org_type": "trust",
+   "org_name": "Kettering General Hospital NHS Foundation Trust",
+   "date": "2027-11-11",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 11 November at Northampton General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNS:2027-11-11",
+   "ods_code": "RNS",
+   "org_type": "trust",
+   "org_name": "Northampton General Hospital NHS Trust",
+   "date": "2027-11-11",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 11 November at Northampton General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNQ:2027-12-09",
+   "ods_code": "RNQ",
+   "org_type": "trust",
+   "org_name": "Kettering General Hospital NHS Foundation Trust",
+   "date": "2027-12-09",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 9 December at Kettering General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "RNS:2027-12-09",
+   "ods_code": "RNS",
+   "org_type": "trust",
+   "org_name": "Northampton General Hospital NHS Trust",
+   "date": "2027-12-09",
+   "title": "Board of Directors (joint KGH/NGH group board)",
+   "source_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal); literal evidence: Meeting 2027 Meetings are held on a Thursday at 9.30am ... 9 December at Kettering General Hospital (year from '2027' heading; weekday checked)",
+   "detected_method": "agent_literal"
+  },
+  {
+   "id": "R0A:2027-02-03",
+   "ods_code": "R0A",
+   "org_type": "trust",
+   "org_name": "Manchester University NHS Foundation Trust",
+   "date": "2027-02-03",
+   "title": "Board of Directors meeting",
+   "source_url": "https://mft.nhs.uk/the-trust/the-board/board-meetings/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "last_verified": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Detected (agent_literal (watchlist)); literal evidence: Wednesday 3 February, 2027 - 2:00pm",
+   "detected_method": "agent_literal (watchlist)"
+  },
+  {
+   "id": "RJN:2026-12-10",
+   "ods_code": "RJN",
+   "org_type": "trust",
+   "org_name": "East Cheshire NHS Trust",
+   "date": "2026-12-10",
+   "title": "Public board meeting",
+   "source_url": "https://trust.eastcheshire.nhs.uk/board/reports-and-meetings/meetings",
+   "papers_url": "https://trust.eastcheshire.nhs.uk/board/reports-and-meetings/meetings",
+   "pack_files": [
+    {
+     "url": "https://www.eastcheshire.nhs.uk/application/files/7017/9673/9043/EO_Public_Trust_Board_10_December_Meeting_Bundle_Numbered.pdf",
+     "title": "Public Trust Board 10 December meeting bundle (extraordinary)",
+     "kind": "pdf",
+     "first_seen": "2026-12-11T15:36:04Z"
+    }
+   ],
+   "status": "analysed",
+   "first_seen": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-11T15:36:04Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-11] (run-20261211-151311) Meeting created from pack found via papers watchlist (pack cover dated 2026-12-10). Past meeting - no date alert. | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/RJN_2026-12-10.md. Papers alert pending send.",
+   "detected_method": "watchlist_pack",
+   "summary_path": "summaries/RJN_2026-12-10.md"
   }
  ],
  "_scan_errors": [
@@ -52170,7 +53287,7 @@
    "error": "Four future dates (17 Jun / 5 Aug / 7 Oct / 2 Dec 2026) retracted as unverifiable - sourced from the dead 2018 board page and inconsistent with the trust's real Thursday, monthly, no-August pattern. Correction sent to Zoe."
   }
  ],
- "_last_full_scan": "2026-11-30T10:06:38Z",
+ "_last_full_scan": "2026-12-11T15:36:04Z",
  "_test_scan_note": "Initial test scan covered 3 orgs only: RAE, RFF, QOQ. Full scan covers all 296.",
  "_last_partial_scan": {
   "ts": "2026-08-06T09:58:24Z",

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RHQ-2027-07-06@board-paper-machine.hsj
+DTSTAMP:20261211T153604Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Sheffield Teaching Hospitals NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sth.nhs.uk/about-us/board-meetings/
+URL:https://www.sth.nhs.uk/about-us/board-meetings/
+END:VEVENT
+END:VCALENDAR

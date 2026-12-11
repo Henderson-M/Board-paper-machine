@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:QWE-2027-07-21@board-paper-machine.hsj
+DTSTAMP:20261211T153604Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:South West London ICB — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.southwestlondon.icb.nhs.uk/events/
+URL:https://www.southwestlondon.icb.nhs.uk/events/
+END:VEVENT
+END:VCALENDAR

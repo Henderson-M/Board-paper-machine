@@ -1,0 +1,10 @@
+[
+ {
+  "id": "runreport:henry",
+  "to": "henry.anderson@hsj.co.uk",
+  "subject": "[Board paper machine] Run report — 11 Dec 2026 — 43 dates, 7 packs, 1 org needs attention",
+  "body_file": "./outbox/20261211_henry_runreport.md",
+  "attach": [],
+  "_meeting_ids": []
+ }
+]

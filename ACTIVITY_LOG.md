@@ -1,3 +1,33 @@
+## 2026-12-11: Full sweep - 7 pack summaries, 43 new dates, 3 withdrawals drafted, nothing sent
+
+Henry asked for a full run on Fri 11 Dec. Fetched origin first (0/0). `prescan.py` resolved 146 of 239 orgs. Five Sonnet
+agents covered the rest: three read the 34 orgs the pre-scan could not, one checked nine in-window meetings with no pack,
+and one read 15 watchlist pages. Re-verify checked 120 dates: 96 confirmed, 10 flagged. Of those, two were real errors
+that had been alerted (South East London ICB 27 Jan, not on its schedule) and three never-alerted ones were retracted
+quietly; the rest were known false alarms (Barnsley, Blackpool, UHB, ESNEFT pending James).
+
+**Packs:** 7 analysed on Fable, three at a time: East Sussex 15 Dec, HIOW Healthcare 15 Dec (one pack for R1C/RW1),
+LLR/Northamptonshire ICBs 17 Dec, Norfolk and Suffolk ICB 16 Dec, East Cheshire 10 Dec (a short extraordinary board on
+the Amos maternity return; added from the watchlist), and two late ones: South Tyneside and Sunderland 3 Dec, and
+Frimley 6 Nov (never read before because the site bot-blocked the scanner; readable today). Supplementary papers added
+to already-analysed meetings without re-analysis: OUH 25 Nov, Surrey and Sussex 10 Dec, Newcastle 27 Nov, Central East
+ICB 4 Dec. Salisbury's BSW Group 5 Nov pack was baselined (already analysed under RUH Bath/Great Western).
+
+**Dates:** 43 new: Sheffield Teaching x6, Walsall x6 and Royal Wolverhampton x6 (shared schedule), Kettering x8 and
+Northampton x8 (joint board), South West London ICB x4, Barts 8 Sep 2027, BHRUT 14 Jan, UH Sussex 11 Feb, East Cheshire
+12 Jan, Manchester 3 Feb. Withdrawals drafted: SEL ICB 27 Jan, Barts 18 Sep 2027 (a Saturday; really 8 Sep), WMAS
+16 Dec (WMAS's own pages say the board met on 9 Dec; the machine had wrongly withdrawn 9 Dec in September, now
+reinstated). Quietly retracted (never alerted): Kent and Medway ICB 2 Feb, Cornwall Partnership 11 Mar and 22 Sep
+(members' meeting), Doncaster and Bassetlaw 31 Dec and 4 Jan (question deadlines). Not recorded: page date stamps,
+question and registration deadlines, a UHB cancer event, Humber 25 Jul 2027 (Sunday), Newcastle "Friday 1 September".
+
+**Health:** 0 broken, 1 degraded (Cheshire and Wirral 25 Nov pack still 403). Nottinghamshire Healthcare's board page
+moved; `url` corrected via `org_urls.py set`. Two scan agents tried a browser user-agent on a fetch; the permission
+system blocked both and they used other routes.
+
+**Still to do:** Henry approves the send. Manifests: `dates_`, `papers_`, `withdraw_` and
+`runreport_manifest_20261211.json` (20 emails, dry-run checked).
+
 ## 2026-12-08: 8 Dec sweep sent - 32/32 emails
 
 Henry approved the send and asked for the correspondents to be alerted about items needing a human check. The

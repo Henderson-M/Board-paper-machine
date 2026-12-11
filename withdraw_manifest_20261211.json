@@ -1,0 +1,50 @@
+[
+ {
+  "id": "withdrawn:ella",
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[Board paper machine] 1 meeting(s) withdrawn — please delete from your calendar",
+  "body_file": "./outbox/20261211_ella_withdrawn.md",
+  "attach": [
+   "./subscriptions/withdrawn/ella_20261211.ics"
+  ],
+  "_meeting_ids": [
+   "QKK:2027-01-27"
+  ]
+ },
+ {
+  "id": "withdrawn:matt-discombe",
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[Board paper machine] 1 meeting(s) withdrawn — please delete from your calendar",
+  "body_file": "./outbox/20261211_matt-discombe_withdrawn.md",
+  "attach": [
+   "./subscriptions/withdrawn/matt-discombe_20261211.ics"
+  ],
+  "_meeting_ids": [
+   "R1H:2027-09-18"
+  ]
+ },
+ {
+  "id": "withdrawn:caitlin",
+  "to": "caitlin.tilley@hsj.co.uk",
+  "subject": "[Board paper machine] 1 meeting(s) withdrawn — please delete from your calendar",
+  "body_file": "./outbox/20261211_caitlin_withdrawn.md",
+  "attach": [
+   "./subscriptions/withdrawn/caitlin_20261211.ics"
+  ],
+  "_meeting_ids": [
+   "RYA:2026-12-16"
+  ]
+ },
+ {
+  "id": "withdrawn:alison",
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[Board paper machine] 1 meeting(s) withdrawn — please delete from your calendar",
+  "body_file": "./outbox/20261211_alison_withdrawn.md",
+  "attach": [
+   "./subscriptions/withdrawn/alison_20261211.ics"
+  ],
+  "_meeting_ids": [
+   "RYA:2026-12-16"
+  ]
+ }
+]

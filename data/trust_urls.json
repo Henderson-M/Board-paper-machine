@@ -249,8 +249,8 @@
   "region": "Midlands",
   "ics": "Nottingham and Nottinghamshire",
   "correspondent": "Annabelle",
-  "url": "https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings",
-  "notes": "[2026-09-10] Real board papers for Nottinghamshire Healthcare live at https://www.nottinghamshirehealthcare.nhs.uk/board-papers (a separate page from board-of-directors-and-meetings, though linked from it). Structure: ?smbfolder=1973 is the 2026 year folder; each meeting gets its own dated subfolder created only once papers are posted (no empty placeholder folder in advance). Suggest updating org_papers_url to https://www.nottinghamshirehealthcare.nhs.uk/board-papers so future scans go straight there. | [2026-07-21] Dates in collapsed accordions - --text returns nothing at all. Needs --html. | ",
+  "url": "https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership",
+  "notes": "[2026-12-11] url set to https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership (probe: ok_no_schedule). Previous: https://www.nottinghamshirehealthcare.nhs.uk/board-of-directors-and-meetings | [2026-09-10] Real board papers for Nottinghamshire Healthcare live at https://www.nottinghamshirehealthcare.nhs.uk/board-papers (a separate page from board-of-directors-and-meetings, though linked from it). Structure: ?smbfolder=1973 is the 2026 year folder; each meeting gets its own dated subfolder created only once papers are posted (no empty placeholder folder in advance). Suggest updating org_papers_url to https://www.nottinghamshirehealthcare.nhs.uk/board-papers so future scans go straight there. | [2026-07-21] Dates in collapsed accordions - --text returns nothing at all. Needs --html.",
   "schedule_url": null
  },
  {

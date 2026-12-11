@@ -1,0 +1,88 @@
+[
+ {
+  "id": "papers:QK1_2026-12-17:annabelle",
+  "to": "annabelle.collins@hsj.co.uk",
+  "subject": "[PAPERS] Leicester, Leicestershire and Rutland ICB and Northamptonshire ICB (boards in common) board — Thursday 17 December 2026 — 6 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_annabelle_papers_QK1_2026-12-17.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/QK1_2026-12-17.md"
+  ],
+  "_meeting_ids": [
+   "QK1:2026-12-17",
+   "QPM:2026-12-17"
+  ]
+ },
+ {
+  "id": "papers:R0B_2026-12-03:matt-mathers",
+  "to": "matt.mathers@hsj.co.uk",
+  "subject": "[PAPERS] South Tyneside and Sunderland NHS Foundation Trust board — Thursday 3 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_matt-mathers_papers_R0B_2026-12-03.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/R0B_2026-12-03.md"
+  ],
+  "_meeting_ids": [
+   "R0B:2026-12-03"
+  ]
+ },
+ {
+  "id": "papers:R1C_2026-12-15:mimi",
+  "to": "mimi.launder@hsj.co.uk",
+  "subject": "[PAPERS] Hampshire and Isle of Wight Healthcare NHS Foundation Trust board — Tuesday 15 December 2026 — 6 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_mimi_papers_R1C_2026-12-15.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/R1C_2026-12-15.md"
+  ],
+  "_meeting_ids": [
+   "R1C:2026-12-15",
+   "RW1:2026-12-15"
+  ]
+ },
+ {
+  "id": "papers:RDU_2026-11-06:mimi",
+  "to": "mimi.launder@hsj.co.uk",
+  "subject": "[PAPERS] Frimley Health NHS Foundation Trust board — Friday 6 November 2026 — 6 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_mimi_papers_RDU_2026-11-06.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RDU_2026-11-06.md"
+  ],
+  "_meeting_ids": [
+   "RDU:2026-11-06"
+  ]
+ },
+ {
+  "id": "papers:RJN_2026-12-10:zoe",
+  "to": "zoe.tidman@hsj.co.uk",
+  "subject": "[PAPERS] East Cheshire NHS Trust board — Thursday 10 December 2026 — 0 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_zoe_papers_RJN_2026-12-10.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RJN_2026-12-10.md"
+  ],
+  "_meeting_ids": [
+   "RJN:2026-12-10"
+  ]
+ },
+ {
+  "id": "papers:RXC_2026-12-15:alison",
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[PAPERS] East Sussex Healthcare NHS Trust board — Tuesday 15 December 2026 — 6 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_alison_papers_RXC_2026-12-15.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RXC_2026-12-15.md"
+  ],
+  "_meeting_ids": [
+   "RXC:2026-12-15"
+  ]
+ },
+ {
+  "id": "papers:T6Y0W_2026-12-16:james",
+  "to": "james.illman@hsj.co.uk",
+  "subject": "[PAPERS] Norfolk and Suffolk ICB board — Wednesday 16 December 2026 — 5 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261211_james_papers_T6Y0W_2026-12-16.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/T6Y0W_2026-12-16.md"
+  ],
+  "_meeting_ids": [
+   "T6Y0W:2026-12-16"
+  ]
+ }
+]
