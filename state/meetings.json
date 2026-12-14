@@ -150,7 +150,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RFF:2026-06-04",
@@ -235,13 +235,13 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T12:45:48Z",
-   "last_checked": "2026-12-08T20:24:46Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "alerts_sent": {
     "date": "2026-05-27T12:45:48Z",
     "papers": null,
     "summary": null
    },
-   "notes": null,
+   "notes": "[2026-12-14] (run-20261214-121659) Papers check: nothing_yet. Newest board post on the news listing is 2 Nov 2026 'Board of Directors - Thursday 5 November 2026'; no post mentioning December 2026. Board page lists 'Thursday 3 December 2026 - Education Centre, BHNFT'.",
    "last_verified": "2026-12-03T10:46:43Z"
   },
   {
@@ -2425,7 +2425,7 @@
     "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "[2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/RXC_2026-12-15.md. Papers alert pending send.",
-   "last_verified": "2026-12-11T15:13:40Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "summary_path": "summaries/RXC_2026-12-15.md"
   },
   {
@@ -3472,7 +3472,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RP7:2026-06-11",
@@ -4021,7 +4021,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RTG:2026-07-14",
@@ -6278,7 +6278,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RCD:2026-05-27",
@@ -7048,7 +7048,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "TAH:2026-07-29",
@@ -7529,7 +7529,7 @@
    },
    "notes": null,
    "_previous_source_url": "https://www.shsc.nhs.uk/about-us/board-directors",
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RCX:2026-07-09",
@@ -8080,13 +8080,13 @@
    ],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-12-08T20:24:46Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
-   "notes": "[2026-12-03] Only a 1-page agenda published (short meeting, mostly verbal items); not analysed (run-20261203-104047). | [2026-12-08] papers check: agenda_only: No combined meeting/reference pack for 3 Dec on page; previous months have 'Combined meeting and reference packs - 5 November 2026 (.PDF)' (254pp). Page text: 'We are holding our next Board meeting on",
+   "notes": "[2026-12-03] Only a 1-page agenda published (short meeting, mostly verbal items); not analysed (run-20261203-104047). | [2026-12-08] papers check: agenda_only: No combined meeting/reference pack for 3 Dec on page; previous months have 'Combined meeting and reference packs - 5 November 2026 (.PDF)' (254pp). Page text: 'We are holding our next Board meeting on | [2026-12-14] (run-20261214-121659) Papers check: agenda_only. Only 'Agenda - Meeting of the Board of Directors - 3 December 2026' (already in known_pack_files); no 'Combined meeting and reference packs - 3 December 2026' file, latest is 5 November 2026.",
    "last_verified": "2026-12-03T10:46:43Z"
   },
   {
@@ -8373,7 +8373,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RA9:2026-07-02",
@@ -9420,7 +9420,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RQX:2026-07-01",
@@ -10218,7 +10218,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RTD:2026-07-31",
@@ -10476,7 +10476,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "R1C:2026-06-09",
@@ -10581,7 +10581,7 @@
     "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "[2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/R1C_2026-12-15.md. Papers alert pending send.",
-   "last_verified": "2026-12-11T15:13:40Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "summary_path": "summaries/R1C_2026-12-15.md"
   },
   {
@@ -11661,7 +11661,7 @@
     "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "[2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/R1C_2026-12-15.md. Papers alert pending send.",
-   "last_verified": "2026-12-11T15:13:40Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "summary_path": "summaries/R1C_2026-12-15.md"
   },
   {
@@ -12807,7 +12807,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RTX:2026-07-01",
@@ -14252,7 +14252,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "QT1:2026-07-16",
@@ -14370,7 +14370,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "QOC:2026-06-25",
@@ -14492,7 +14492,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "QNC:2026-06-25",
@@ -14588,7 +14588,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-22T09:07:15Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "QNC:2027-03-25",
@@ -14608,7 +14608,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-22T09:07:15Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "T6Y0W:2026-07-15",
@@ -14732,7 +14732,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "QKK:2026-07-01",
@@ -15390,7 +15390,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "S9B9J:2026-06-24",
@@ -16866,7 +16866,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "R0A:2026-07-30",
@@ -18127,7 +18127,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:39:47Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RJL:2026-06-11",
@@ -18668,7 +18668,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RN5:2026-06-04",
@@ -19189,7 +19189,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RV9:2026-07-29",
@@ -20414,7 +20414,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RX7:2026-05-27",
@@ -21291,7 +21291,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RXT:2026-06-03",
@@ -22283,7 +22283,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RGP:2026-06-03",
@@ -22459,7 +22459,7 @@
     "summary": null
    },
    "notes": "NWUHG Group Board — joint with the other 2 trusts in the group.",
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RCX:2026-06-03",
@@ -22635,7 +22635,7 @@
     "summary": null
    },
    "notes": "NWUHG Group Board — joint with the other 2 trusts in the group.",
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "QK1:2026-06-18",
@@ -22743,7 +22743,7 @@
     "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked). | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/QK1_2026-12-17.md. Papers alert pending send.",
-   "last_verified": "2026-12-11T15:13:40Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "summary_path": "summaries/QK1_2026-12-17.md"
   },
   {
@@ -22855,7 +22855,7 @@
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked). | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/QK1_2026-12-17.md. Papers alert pending send.",
    "_previous_source_url": "https://www.icnorthamptonshire.org.uk/icbboardmeetings/",
-   "last_verified": "2026-12-11T15:13:40Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "summary_path": "summaries/QK1_2026-12-17.md"
   },
   {
@@ -23118,7 +23118,7 @@
     "summary": null
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked).",
-   "last_verified": "2026-10-20T14:39:47Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RDR:2027-03-25",
@@ -23138,7 +23138,7 @@
     "summary": null
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked).",
-   "last_verified": "2026-10-20T14:39:47Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "REM:2026-07-16",
@@ -24258,7 +24258,7 @@
     "summary": null
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked).",
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RW4:2027-05-20",
@@ -24278,7 +24278,7 @@
     "summary": null
    },
    "notes": "Detected via Playwright fallback (WebFetch was blocked).",
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "S0E4D:2026-05-27",
@@ -26273,7 +26273,7 @@
     "summary": null
    },
    "notes": "Page requires Playwright (WebFetch returns empty).",
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RYA:2026-07-29",
@@ -26361,14 +26361,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-06-05T08:52:37Z",
-   "last_checked": "2026-12-08T20:24:46Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "alerts_sent": {
     "date": "2026-11-03T14:05:00Z",
     "papers": null,
     "summary": null,
     "withdrawn": "2026-09-17T17:53:09Z"
    },
-   "notes": "2026-09-17: the WMAS events page lists its forward schedule as Wed 28 Oct 2026, Thu 29 Oct 2026 (Council of Governors), Wed 16 Dec 2026, Wed 27 Jan 2027 and Wed 31 Mar 2027 Public Board Meetings, and nothing else. | [2026-11-02] REINSTATED by run-20261102-105043: 28 Oct 2026 board agenda item 14 'Date and time of the next meeting: Wednesday 25 November 2026'. Was retracted 17 Sep (events page omitted it; withdrawal sent). Events page STILL omits it (lists 16 Dec, 27 Jan, 31 Mar) - trust's own agenda is the fresher, more specific source. | [2026-11-05] run-20261105-094541 reverify_dates.py flagged this MISSING again (events page still omits it, same as always) - NOT re-retracted, since the fresher 28 Oct board-agenda evidence for REINSTATED still stands and the events page has never corrected itself since September. Needs an operator check on whether 25 Nov still stands closer to the date. | [2026-11-10] run-20261110-113740 reverify_dates.py flagged MISSING again (events page still lists only 16 Dec, 27 Jan, 31 Mar - unchanged since Sep). NOT retracted a third time on the same stale-source conflict; flagged in this run's operator report for a closer-to-the-date human check (meeting is in 15 days). | [2026-11-16] reverify_dates.py flagged MISSING again (events page still only lists 16 Dec, 27 Jan, 31 Mar - unchanged since September). This is the fourth run to hit the identical stale-source conflict already documented on 2026-11-02/05/10 - NOT re-retracted, per that established reasoning (the 28 Oct board agenda's \"date of next meeting: Wednesday 25 November 2026\" is the fresher, more specific source and the events page has never been corrected). Meeting is now 9 days away - still needs a human check nearer the date. | [2026-11-19] reverify flagged MISSING a fifth time (events page lists 16 Dec, 27 Jan, 31 Mar). Pack scan: trust board-papers listing has no 25 Nov agenda yet; 28 Oct agenda item 14 still says next meeting Wed 25 Nov 2026. NOT retracted. Needs a human check this week (meeting is 6 days away). | [2026-11-23] Confirmed real: wmas.nhs.uk/publications/board-meeting-25-november-2026/ says the board 'will meet on Wednesday 25 November 2026 at 11:00am'. Agenda is an HTML page, papers referenced but not linked (same as October). reverify's CONTRADICTED flag is a false positive (it reads the events page). The agenda's last item says 'next meeting Wednesday 09 December 2026' while the events page lists 16 Dec - unresolved. | [2026-11-27] Trust page says the board \"will meet on Wednesday 25 November 2026 at 11:00am\" and publishes the agenda as a web page only - no papers or download links. Listing also shows \"Date of next meeting Wednesday 09 December 2026\" (not recorded: not in a schedule). | [2026-12-08] papers check: agenda_only: Page is an HTML agenda listing 'Paper 01'..'Paper 12' but no linked paper files/PDFs found on it (page last reviewed 19/11/2026). Latest minutes are 28 Oct 2026. Page's item 13: 'Date and time of the",
+   "notes": "2026-09-17: the WMAS events page lists its forward schedule as Wed 28 Oct 2026, Thu 29 Oct 2026 (Council of Governors), Wed 16 Dec 2026, Wed 27 Jan 2027 and Wed 31 Mar 2027 Public Board Meetings, and nothing else. | [2026-11-02] REINSTATED by run-20261102-105043: 28 Oct 2026 board agenda item 14 'Date and time of the next meeting: Wednesday 25 November 2026'. Was retracted 17 Sep (events page omitted it; withdrawal sent). Events page STILL omits it (lists 16 Dec, 27 Jan, 31 Mar) - trust's own agenda is the fresher, more specific source. | [2026-11-05] run-20261105-094541 reverify_dates.py flagged this MISSING again (events page still omits it, same as always) - NOT re-retracted, since the fresher 28 Oct board-agenda evidence for REINSTATED still stands and the events page has never corrected itself since September. Needs an operator check on whether 25 Nov still stands closer to the date. | [2026-11-10] run-20261110-113740 reverify_dates.py flagged MISSING again (events page still lists only 16 Dec, 27 Jan, 31 Mar - unchanged since Sep). NOT retracted a third time on the same stale-source conflict; flagged in this run's operator report for a closer-to-the-date human check (meeting is in 15 days). | [2026-11-16] reverify_dates.py flagged MISSING again (events page still only lists 16 Dec, 27 Jan, 31 Mar - unchanged since September). This is the fourth run to hit the identical stale-source conflict already documented on 2026-11-02/05/10 - NOT re-retracted, per that established reasoning (the 28 Oct board agenda's \"date of next meeting: Wednesday 25 November 2026\" is the fresher, more specific source and the events page has never been corrected). Meeting is now 9 days away - still needs a human check nearer the date. | [2026-11-19] reverify flagged MISSING a fifth time (events page lists 16 Dec, 27 Jan, 31 Mar). Pack scan: trust board-papers listing has no 25 Nov agenda yet; 28 Oct agenda item 14 still says next meeting Wed 25 Nov 2026. NOT retracted. Needs a human check this week (meeting is 6 days away). | [2026-11-23] Confirmed real: wmas.nhs.uk/publications/board-meeting-25-november-2026/ says the board 'will meet on Wednesday 25 November 2026 at 11:00am'. Agenda is an HTML page, papers referenced but not linked (same as October). reverify's CONTRADICTED flag is a false positive (it reads the events page). The agenda's last item says 'next meeting Wednesday 09 December 2026' while the events page lists 16 Dec - unresolved. | [2026-11-27] Trust page says the board \"will meet on Wednesday 25 November 2026 at 11:00am\" and publishes the agenda as a web page only - no papers or download links. Listing also shows \"Date of next meeting Wednesday 09 December 2026\" (not recorded: not in a schedule). | [2026-12-08] papers check: agenda_only: Page is an HTML agenda listing 'Paper 01'..'Paper 12' but no linked paper files/PDFs found on it (page last reviewed 19/11/2026). Latest minutes are 28 Oct 2026. Page's item 13: 'Date and time of the | [2026-12-14] (run-20261214-121659) Papers check: agenda_only. HTML agenda page for 25 Nov (page last reviewed 19/11/2026); no PDF or document links in HTML.",
    "date_review": {
     "action": "reinstated",
     "reviewed": "2026-11-02T12:05:00Z",
@@ -27053,7 +27053,7 @@
    "source_url": "https://gmintegratedcare.org.uk/meetings-and-events/",
    "papers_url": null,
    "pack_files": [],
-   "status": "date_found",
+   "status": "retracted",
    "first_seen": "2026-06-05T08:52:37Z",
    "last_checked": "2026-11-05T10:14:03Z",
    "alerts_sent": {
@@ -27061,8 +27061,13 @@
     "papers": null,
     "summary": null
    },
-   "notes": "",
-   "last_verified": "2026-10-22T09:07:15Z"
+   "notes": "[2026-12-14] (run-20261214-121659) Retracted by Step 5b re-verify: Wrong date. NHS Greater Manchester's meetings page lists the Integrated Care Board meeting on Wednesday 20 January 2027 (already in your calendar). Nothing on the page is a board meeting on 18 January. Withdrawal alert owed.",
+   "last_verified": "2026-10-22T09:07:15Z",
+   "date_review": {
+    "reviewed": "2026-12-14T12:30:58Z",
+    "verdict": "retracted",
+    "evidence": "Wrong date. NHS Greater Manchester's meetings page lists the Integrated Care Board meeting on Wednesday 20 January 2027 (already in your calendar). Nothing on the page is a board meeting on 18 January."
+   }
   },
   {
    "id": "QOP:2027-02-17",
@@ -27082,7 +27087,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-22T09:07:15Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "QOP:2027-03-17",
@@ -27102,7 +27107,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-22T09:07:15Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RW4:2027-07-22",
@@ -27122,7 +27127,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-22T09:07:15Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RW4:2027-09-23",
@@ -27142,7 +27147,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-22T09:07:15Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RW4:2027-11-18",
@@ -27162,7 +27167,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-22T09:07:15Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RXL:2026-06-04",
@@ -27919,7 +27924,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RWG:2026-07-09",
@@ -28448,7 +28453,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RXL:2026-06-09",
@@ -29852,7 +29857,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:39:47Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RJ7:2027-03-04",
@@ -29872,7 +29877,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:39:47Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RYX:2026-09-25",
@@ -30084,7 +30089,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RNU:2026-07-22",
@@ -32386,7 +32391,7 @@
    "status": "date_found",
    "pack_files": [],
    "first_seen": "2026-07-01T11:48:28Z",
-   "last_checked": "2026-09-21T14:27:13Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "alerts_sent": {
     "date": "2026-07-01T12:00:00Z",
     "papers": null,
@@ -32400,7 +32405,7 @@
     "run": "2026-09-17",
     "evidence": "2026-09-17: the WMAS events page lists its forward schedule as Wed 28 Oct 2026, Thu 29 Oct 2026 (Council of Governors), Wed 16 Dec 2026, Wed 27 Jan 2027 and Wed 31 Mar 2027 Public Board Meetings, and nothing else. This date is not among them: not on the trust's published forward schedule."
    },
-   "notes": "2026-09-17: the WMAS events page lists its forward schedule as Wed 28 Oct 2026, Thu 29 Oct 2026 (Council of Governors), Wed 16 Dec 2026, Wed 27 Jan 2027 and Wed 31 Mar 2027 Public Board Meetings, and nothing else. | [2026-12-11] (run-20261211-151311) Reinstated: WMAS 25 Nov meeting page says next board Wed 9 Dec 2026; agenda page https://www.wmas.nhs.uk/publications/board-meeting-agenda-9-december-2026/ exists with no papers linked. Past - no date alert owed."
+   "notes": "2026-09-17: the WMAS events page lists its forward schedule as Wed 28 Oct 2026, Thu 29 Oct 2026 (Council of Governors), Wed 16 Dec 2026, Wed 27 Jan 2027 and Wed 31 Mar 2027 Public Board Meetings, and nothing else. | [2026-12-11] (run-20261211-151311) Reinstated: WMAS 25 Nov meeting page says next board Wed 9 Dec 2026; agenda page https://www.wmas.nhs.uk/publications/board-meeting-agenda-9-december-2026/ exists with no papers linked. Past - no date alert owed. | [2026-12-14] (run-20261214-121659) Papers check: agenda_only. HTML agenda page only, last reviewed 08/12/2026; no document links."
   },
   {
    "ods_code": "QUY",
@@ -34873,7 +34878,7 @@
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "QUY:2027-03-31",
@@ -34893,7 +34898,7 @@
     "summary": null
    },
    "notes": "detected in full sweep 2026-07-13",
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "S1Y5D:2026-06-26",
@@ -35302,7 +35307,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RWK:2027-03-18",
@@ -35322,7 +35327,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RTD:2026-08-29",
@@ -36514,14 +36519,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-07-23T17:15:00Z",
-   "last_checked": "2026-11-16T10:55:00Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "alerts_sent": {
     "date": "2026-07-23T17:40:00Z",
     "papers": null,
     "summary": null
    },
-   "notes": null,
-   "last_verified": "2026-12-11T15:13:40Z"
+   "notes": "[2026-12-14] (run-20261214-121659) Papers check: nothing_yet. Page text: 'The next Trust Board meeting takes place on: Date: 22 December 2026, 09:30 hours'; downloads listed are all for 26 November 2026 (agenda + PB-26-202..210), none for 22 Dec.",
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RYF:2027-01-04",
@@ -36648,7 +36653,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-18T10:39:40Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RX9:2027-03-25",
@@ -36668,7 +36673,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RNS:2027-04-09",
@@ -36775,7 +36780,7 @@
     "summary": null
    },
    "notes": "[2026-07-21] Three-hop folder walk: /board-papers -> ?smbfolder= year -> month -> pack + library. Folder IDs change monthly - read folder-name labels, do not guess. Library papers need a browser UA (bare curl returns a 239-byte stub). | [2026-05-27] URL updated: Dedicated /board-meeting-dates page lists 2026 board meetings (26 Mar, 4 Jun, 23 Jul, 24 Sep, 26 Nov 2026, 9:15-12:30). The /board-papers/ URL is for documents only. Papers published the Friday before each meeting.",
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RW5:2026-09-08",
@@ -37271,7 +37276,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-20T14:33:34Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RH5:2027-07-13",
@@ -37291,7 +37296,7 @@
     "summary": null
    },
    "notes": null,
-   "last_verified": "2026-10-22T09:07:15Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "QKK:2027-01-27",
@@ -38258,7 +38263,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-22T09:07:15Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RH5:2027-11-09",
@@ -38278,7 +38283,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-22T09:07:15Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RH5:2028-01-11",
@@ -38298,7 +38303,7 @@
     "summary": null
    },
    "notes": "",
-   "last_verified": "2026-10-22T09:07:15Z"
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RH5:2028-01-14",
@@ -38309,7 +38314,7 @@
    "source_url": "https://www.somersetft.nhs.uk/about-us/trust-board-meetings/",
    "papers_url": null,
    "pack_files": [],
-   "status": "date_found",
+   "status": "retracted",
    "first_seen": "2026-08-17T12:00:00Z",
    "last_checked": "2026-10-22T09:30:04Z",
    "alerts_sent": {
@@ -38317,8 +38322,13 @@
     "papers": null,
     "summary": null
    },
-   "notes": "",
-   "last_verified": "2026-10-22T09:07:15Z"
+   "notes": "[2026-12-14] (run-20261214-121659) Retracted by Step 5b re-verify: Wrong date. Somerset's board page lists the January 2028 meeting as Tuesday 11 January 2028 (already in your calendar). 14 January 2028 is not on the page. Withdrawal alert owed.",
+   "last_verified": "2026-10-22T09:07:15Z",
+   "date_review": {
+    "reviewed": "2026-12-14T12:30:58Z",
+    "verdict": "retracted",
+    "evidence": "Wrong date. Somerset's board page lists the January 2028 meeting as Tuesday 11 January 2028 (already in your calendar). 14 January 2028 is not on the page."
+   }
   },
   {
    "id": "RLT:2027-02-03",
@@ -39091,7 +39101,7 @@
    "status": "date_found",
    "first_seen": "2026-08-24T11:51:34Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-26T09:08:25Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-08-24T13:51:36Z",
     "papers": null,
@@ -39195,7 +39205,7 @@
    "status": "date_found",
    "first_seen": "2026-08-24T11:51:34Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-20T14:39:47Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-08-24T13:51:36Z",
     "papers": null,
@@ -39215,7 +39225,7 @@
    "status": "date_found",
    "first_seen": "2026-08-24T11:51:34Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-20T14:39:47Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-08-24T13:51:36Z",
     "papers": null,
@@ -39235,7 +39245,7 @@
    "status": "date_found",
    "first_seen": "2026-08-24T11:51:34Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-20T14:39:47Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-08-24T13:51:36Z",
     "papers": null,
@@ -39255,7 +39265,7 @@
    "status": "date_found",
    "first_seen": "2026-08-24T11:51:34Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-20T14:39:47Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-08-24T13:51:36Z",
     "papers": null,
@@ -39275,7 +39285,7 @@
    "status": "date_found",
    "first_seen": "2026-08-24T11:51:34Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-20T14:39:47Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-08-24T13:51:36Z",
     "papers": null,
@@ -39343,7 +39353,7 @@
    "status": "date_found",
    "first_seen": "2026-09-07T11:35:16Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-26T09:08:25Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-09-07T11:56:32Z",
     "papers": null,
@@ -39463,7 +39473,7 @@
    "status": "date_found",
    "first_seen": "2026-09-07T11:35:16Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-26T09:08:25Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-09-07T11:56:32Z",
     "papers": null,
@@ -39719,7 +39729,7 @@
    "status": "date_found",
    "first_seen": "2026-09-07T11:35:16Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-26T09:08:25Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-09-07T11:56:32Z",
     "papers": null,
@@ -40179,14 +40189,14 @@
     }
    ],
    "first_seen": "2026-09-15T12:00:00Z",
-   "last_checked": "2026-12-08T20:24:46Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "last_verified": "2026-11-23T13:12:00Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
     "papers": null,
     "summary": null
    },
-   "notes": "detected 2026-09-15 | [2026-11-16] Pack detected (agenda link \"Click to view the agenda\" at https://www.cwp.nhs.uk/download_file/view/1784/222, found via prescan row-pairing to this date) but UNREADABLE: both requests and headless Playwright got HTTP 403 on the download link. Not attached to pack_files, not marked papers_found - correspondent sent an honest \"pack found but could not be read\" alert instead of a normal papers alert. org_health recorded fail/blocked. | [2026-11-23] Correction: the 'pack' recorded on 16 Nov (download_file/view/1784/222) sits under 'Wednesday 25th November 2020' on the page - a 2020 file, not this meeting's. Removed. The 25 Nov 2026 row has no link yet. | [2026-11-27] Pack detected but NOT readable (run-20261127-100313): the board page lists a document under 'Wednesday 25 November 2026 / At 9.30am - Public' ('Click to view the agenda for this meeting') but the file returns HTTP 403 to requests, headless and headed Playwright, and WebFetch. | [2026-12-08] papers check: unreadable: Page link exists for 25 Nov but the file returned HTTP 403 via headless and headed Playwright, so I could not confirm whether it is a full pack or agenda only (link text says 'agenda'). Did not use br"
+   "notes": "detected 2026-09-15 | [2026-11-16] Pack detected (agenda link \"Click to view the agenda\" at https://www.cwp.nhs.uk/download_file/view/1784/222, found via prescan row-pairing to this date) but UNREADABLE: both requests and headless Playwright got HTTP 403 on the download link. Not attached to pack_files, not marked papers_found - correspondent sent an honest \"pack found but could not be read\" alert instead of a normal papers alert. org_health recorded fail/blocked. | [2026-11-23] Correction: the 'pack' recorded on 16 Nov (download_file/view/1784/222) sits under 'Wednesday 25th November 2020' on the page - a 2020 file, not this meeting's. Removed. The 25 Nov 2026 row has no link yet. | [2026-11-27] Pack detected but NOT readable (run-20261127-100313): the board page lists a document under 'Wednesday 25 November 2026 / At 9.30am - Public' ('Click to view the agenda for this meeting') but the file returns HTTP 403 to requests, headless and headed Playwright, and WebFetch. | [2026-12-08] papers check: unreadable: Page link exists for 25 Nov but the file returned HTTP 403 via headless and headed Playwright, so I could not confirm whether it is a full pack or agenda only (link text says 'agenda'). Did not use br | [2026-12-14] (run-20261214-121659) Papers check: agenda_only. Only link under 'Wednesday 25 November 2026 At 9.30am - Public' is the already-known 'Click to view the agenda for this meeting' file; no further documents listed. Known file was 403 to previous runs."
   },
   {
    "id": "RXA:2027-01-27",
@@ -43496,18 +43506,110 @@
    "date": "2026-12-15",
    "title": "Board meeting",
    "source_url": "https://www.westyorkshire.icb.nhs.uk/meetings/integrated-care-board",
-   "papers_url": null,
-   "pack_files": [],
-   "status": "date_found",
+   "papers_url": "https://www.westyorkshire.icb.nhs.uk/meetings/integrated-care-board/nhs-west-yorkshire-icb-15-december-2026",
+   "pack_files": [
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/1317/9664/3261/AGENDA_WY_ICB_Board_meeting_15.12.26_.pdf",
+     "title": "Agenda: NHS West Yorkshire Integrated Care Board Board meeting agenda, 15 December 2026 (pdf)",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/4717/9664/2253/16._Minutes_action_log_and_matters_arising_of_the_Board_public_on_22_September_2026.pdf",
+     "title": "Minutes, Action Log and Matters Arising of the Board (public) on 22 September 2026",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/8917/9664/2363/17._Urgent_Decision.pdf",
+     "title": "Urgent Decision",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/7517/9664/2426/18._Receipt_of_petition_-_Endometriosis_Care_in_Leeds.pdf",
+     "title": "Receipt of petition – Endometriosis Care in Leeds",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/6917/9664/2492/20._Board_Assurance_Framework.pdf",
+     "title": "Board Assurance Framework",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/8817/9664/2568/21._Chairs_Report.pdf",
+     "title": "Chair’s Report",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/8817/9664/2621/22._Chief_Executives_Report.pdf",
+     "title": "Chief Executive’s Report",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/7017/9664/2719/23._Finance_and_Performance_Update.pdf",
+     "title": "Finance and Performance Update",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/2817/9664/2768/24._Corporate_Risk_Register.pdf",
+     "title": "Corporate Risk Register",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/7017/9664/2876/25._Committee_AAA_Reports.pdf",
+     "title": "Committee ‘AAA’ Reports",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/4817/9664/2929/26._Thirlwall_Inquiry_Update.pdf",
+     "title": "Thirlwall Inquiry Update",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/5217/9664/2978/27._Maternity_Neo-natal_10-point_Plan_Update.pdf",
+     "title": "Maternity / Neo-natal 10 Point Plan Update",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/1017/9664/3034/28._Implementation_of_the_Lord_Mann_Review_.pdf",
+     "title": "Implementation of the Lord Mann Review",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/8117/9664/3081/29._EPRR_Core_Standards_Annual_Assurance.pdf",
+     "title": "EPRR Core Standards Annual Assurance",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    },
+    {
+     "url": "https://www.wypartnership.co.uk/application/files/2117/9664/3131/30._Annual_Fit_and_Proper_Persons_Report.pdf",
+     "title": "Annual Fit and Proper Persons Report",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    }
+   ],
+   "status": "analysed",
    "first_seen": "2026-09-24T17:34:29Z",
-   "last_checked": "2026-12-08T20:24:46Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "alerts_sent": {
     "date": "2026-09-24T18:01:28Z",
     "papers": null,
     "summary": null
    },
-   "notes": "detected 2026-12-15 via prescan; literal source: 15 December 2026",
-   "last_verified": "2026-12-11T15:13:40Z"
+   "notes": "detected 2026-12-15 via prescan; literal source: 15 December 2026 | [2026-12-14] (run-20261214-121659) Pack detected (15 file(s)) + analysed -> summaries/QWO_2026-12-15.md. Papers alert pending send.",
+   "last_verified": "2026-12-14T12:21:24Z",
+   "summary_path": "summaries/QWO_2026-12-15.md"
   },
   {
    "id": "RAL:2026-09-24",
@@ -44346,7 +44448,7 @@
     "papers": null,
     "summary": null
    },
-   "last_verified": "2026-10-20T14:39:47Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "notes": "[2026-10-05] detected via prescan literal HTML (run-20261005-100838); literal evidence: \"Thursday 30 March 2028, from 10:00am to 1:00pm\""
   },
   {
@@ -44646,7 +44748,7 @@
    "status": "date_found",
    "first_seen": "2026-10-18T10:58:59Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-18T10:58:59Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
     "papers": null,
@@ -44666,7 +44768,7 @@
    "status": "date_found",
    "first_seen": "2026-10-18T10:58:59Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-18T10:58:59Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
     "papers": null,
@@ -44714,7 +44816,7 @@
    "status": "date_found",
    "first_seen": "2026-10-18T10:58:59Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-18T10:58:59Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
     "papers": null,
@@ -44734,7 +44836,7 @@
    "status": "date_found",
    "first_seen": "2026-10-18T10:58:59Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-18T10:58:59Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
     "papers": null,
@@ -44782,7 +44884,7 @@
    "status": "date_found",
    "first_seen": "2026-10-18T10:58:59Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-18T10:58:59Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
     "papers": null,
@@ -44802,7 +44904,7 @@
    "status": "date_found",
    "first_seen": "2026-10-18T10:58:59Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-18T10:58:59Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
     "papers": null,
@@ -44822,7 +44924,7 @@
    "status": "date_found",
    "first_seen": "2026-10-18T10:58:59Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-18T10:58:59Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
     "papers": null,
@@ -44842,7 +44944,7 @@
    "status": "date_found",
    "first_seen": "2026-10-18T10:58:59Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-18T10:58:59Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-18T14:47:42Z",
     "papers": null,
@@ -44978,7 +45080,7 @@
    "status": "date_found",
    "first_seen": "2026-10-20T14:39:47Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-20T14:39:47Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -44998,7 +45100,7 @@
    "status": "date_found",
    "first_seen": "2026-10-20T14:39:47Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-20T14:39:47Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -45018,7 +45120,7 @@
    "status": "date_found",
    "first_seen": "2026-10-20T14:39:47Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-20T14:39:47Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -45038,7 +45140,7 @@
    "status": "date_found",
    "first_seen": "2026-10-20T14:39:47Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-20T14:39:47Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -45058,7 +45160,7 @@
    "status": "date_found",
    "first_seen": "2026-10-20T14:39:47Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-20T14:39:47Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -45078,7 +45180,7 @@
    "status": "date_found",
    "first_seen": "2026-10-20T14:39:47Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-20T14:39:47Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -45098,7 +45200,7 @@
    "status": "date_found",
    "first_seen": "2026-10-20T14:39:47Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-20T14:39:47Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -45146,7 +45248,7 @@
    "status": "date_found",
    "first_seen": "2026-10-22T09:30:04Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-22T09:30:04Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-22T09:42:32Z",
     "papers": null,
@@ -45166,7 +45268,7 @@
    "status": "date_found",
    "first_seen": "2026-10-22T09:30:04Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-22T09:30:04Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -45186,7 +45288,7 @@
    "status": "date_found",
    "first_seen": "2026-10-22T09:30:04Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-22T09:30:04Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -45206,7 +45308,7 @@
    "status": "date_found",
    "first_seen": "2026-10-22T09:30:04Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-22T09:30:04Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -45226,7 +45328,7 @@
    "status": "date_found",
    "first_seen": "2026-10-22T09:30:04Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-22T09:30:04Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -45246,7 +45348,7 @@
    "status": "date_found",
    "first_seen": "2026-10-22T09:30:04Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-22T09:30:04Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -45266,7 +45368,7 @@
    "status": "date_found",
    "first_seen": "2026-10-22T09:30:04Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-22T09:30:04Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -45286,7 +45388,7 @@
    "status": "date_found",
    "first_seen": "2026-10-22T09:30:04Z",
    "last_checked": "2026-11-16T10:55:00Z",
-   "last_verified": "2026-10-22T09:30:04Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-10-20T15:04:36Z",
     "papers": null,
@@ -45784,7 +45886,7 @@
     "summary": "2026-12-11T16:25:27Z"
    },
    "notes": "date_source: pack — literal in 4 Nov special meeting agenda: 'Wednesday 16 December 2026 – 2pm Online'. Detected 2026-10-29 (run-20261029-124159). | [2026-11-27] reverify flagged MISSING: the board page's \"Upcoming dates\" list (23 September 2026, 27 January 2027, 24 March 2027) does not include 16 December. Date is pack-sourced (4 Nov agenda) and the page list is visibly stale (still shows 23 September), so NOT retracted; flagged for a human check. | [2026-12-08] papers check: date_mismatch: Board page literal: 'Upcoming dates: 23 September 2026 27 January 2027 24 March 2027' - no 16 December 2026 anywhere on the page (the word 'December' does not appear). Other board item listed: 'Specia | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/T6Y0W_2026-12-16.md. Papers alert pending send.",
-   "last_verified": "2026-12-11T15:13:40Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "summary_path": "summaries/T6Y0W_2026-12-16.md"
   },
   {
@@ -45798,14 +45900,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-10-29T13:01:39Z",
-   "last_checked": "2026-12-08T20:24:46Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "alerts_sent": {
     "date": "2026-10-29T14:04:45Z",
     "papers": null,
     "summary": null
    },
-   "notes": "Literal on page: '17 December 2026 (new date)'. Replaces 26 Nov 2026, which the page no longer lists (26 Nov retracted this run, never alerted). Detected 2026-10-29 (run-20261029-124159).",
-   "last_verified": "2026-12-11T15:13:40Z"
+   "notes": "Literal on page: '17 December 2026 (new date)'. Replaces 26 Nov 2026, which the page no longer lists (26 Nov retracted this run, never alerted). Detected 2026-10-29 (run-20261029-124159). | [2026-12-14] (run-20261214-121659) Papers check: nothing_yet. Page lists '17 December 2026 (new date)' with no download link; meeting is in the future.",
+   "last_verified": "2026-12-14T12:21:24Z"
   },
   {
    "id": "RKB:2026-12-03",
@@ -49450,20 +49552,28 @@
    "date": "2026-12-17",
    "title": "Board meeting",
    "source_url": "https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings",
-   "papers_url": null,
-   "pack_files": [],
-   "status": "date_found",
+   "papers_url": "https://www.sussexpartnership.nhs.uk/about-us/how-our-trust-run/board-meetings",
+   "pack_files": [
+    {
+     "url": "https://www.sussexpartnership.nhs.uk/application/files/3917/9724/5947/00_-_BoD_Agenda_December_2026_PUBLIC-combined.pdf",
+     "title": "Board of Directors Papers - 17 December 2026 (combined public pack)",
+     "kind": "pdf",
+     "first_seen": "2026-12-14T12:30:58Z"
+    }
+   ],
+   "status": "analysed",
    "first_seen": "2026-11-27T10:29:24Z",
-   "last_checked": "2026-12-08T20:24:46Z",
-   "last_verified": "2026-12-11T15:13:40Z",
+   "last_checked": "2026-12-14T12:30:58Z",
+   "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
     "papers": null,
     "summary": null
    },
-   "notes": "[2026-11-27] Detected via prescan_literal (run-20261127-100313); literal evidence: ouTube channel . Our next Board meeting in public: Thursday 17 December 2026: 10.00 – 13.00, Portland House, Worthing Members of the pub",
+   "notes": "[2026-11-27] Detected via prescan_literal (run-20261127-100313); literal evidence: ouTube channel . Our next Board meeting in public: Thursday 17 December 2026: 10.00 – 13.00, Portland House, Worthing Members of the pub | [2026-12-14] (run-20261214-121659) Pack detected (1 file(s)) + analysed -> summaries/RX2_2026-12-17.md. Papers alert pending send.",
    "detected_method": "prescan_literal",
-   "_new_run": "run-20261127-100313"
+   "_new_run": "run-20261127-100313",
+   "summary_path": "summaries/RX2_2026-12-17.md"
   },
   {
    "id": "RX2:2027-04-08",
@@ -51128,14 +51238,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-12-08T10:52:31Z",
-   "last_checked": "2026-12-08T10:52:31Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
-   "notes": "[2026-12-08] Detected (pack, run-20261208-103334); literal evidence: CLOSE: Date of next meeting: Wednesday, 2 December 2026 @ 09:00",
+   "notes": "[2026-12-08] Detected (pack, run-20261208-103334); literal evidence: CLOSE: Date of next meeting: Wednesday, 2 December 2026 @ 09:00 | [2026-12-14] (run-20261214-121659) Papers check: nothing_yet. Page only shows annual board-paper compilations (2013-2022 etc.) with no 2026 documents or Dec 2026 meeting book.",
    "detected_method": "pack",
    "_new_run": "run-20261208-103334",
    "date_source": "pack"
@@ -52177,6 +52287,94 @@
    "notes": "[2026-12-11] (run-20261211-151311) Meeting created from pack found via papers watchlist (pack cover dated 2026-12-10). Past meeting - no date alert. | [2026-12-11] (run-20261211-151311) Pack detected + analysed -> summaries/RJN_2026-12-10.md. Papers alert pending send.",
    "detected_method": "watchlist_pack",
    "summary_path": "summaries/RJN_2026-12-10.md"
+  },
+  {
+   "id": "RPG:2027-01-14",
+   "ods_code": "RPG",
+   "org_type": "trust",
+   "org_name": "Oxleas NHS Foundation Trust",
+   "date": "2027-01-14",
+   "title": "Board of Directors meeting",
+   "source_url": "https://oxleas.nhs.uk/our-board/",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-14T12:30:58Z",
+   "last_verified": "2026-12-14T12:30:58Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-14] (run-20261214-121659) prescan literal: 'of the Board of Directors will be held at 11am on Thursday 14 January 2027 at the James Conference Room, Queen Mary's Hospital, Sidcup'",
+   "detected_method": "prescan"
+  },
+  {
+   "id": "RJ1:2027-04-28",
+   "ods_code": "RJ1",
+   "org_type": "trust",
+   "org_name": "Guy's and St Thomas' NHS Foundation Trust",
+   "date": "2027-04-28",
+   "title": "Board meeting",
+   "source_url": "https://www.guysandstthomas.nhs.uk/about-us/our-board/board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-14T12:30:58Z",
+   "last_verified": "2026-12-14T12:30:58Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-14] (run-20261214-121659) WebFetch literal under 'Meetings in 2027 will take place on:': Wednesday 28 April, 3:45pm to 5:45pm",
+   "detected_method": "webfetch"
+  },
+  {
+   "id": "RJ1:2027-07-21",
+   "ods_code": "RJ1",
+   "org_type": "trust",
+   "org_name": "Guy's and St Thomas' NHS Foundation Trust",
+   "date": "2027-07-21",
+   "title": "Board meeting",
+   "source_url": "https://www.guysandstthomas.nhs.uk/about-us/our-board/board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-14T12:30:58Z",
+   "last_verified": "2026-12-14T12:30:58Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-14] (run-20261214-121659) WebFetch literal under 'Meetings in 2027 will take place on:': Wednesday 21 July, 3:45pm to 5:45pm",
+   "detected_method": "webfetch"
+  },
+  {
+   "id": "RJ1:2027-10-20",
+   "ods_code": "RJ1",
+   "org_type": "trust",
+   "org_name": "Guy's and St Thomas' NHS Foundation Trust",
+   "date": "2027-10-20",
+   "title": "Board meeting",
+   "source_url": "https://www.guysandstthomas.nhs.uk/about-us/our-board/board-meetings",
+   "papers_url": null,
+   "pack_files": [],
+   "status": "date_found",
+   "first_seen": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-14T12:30:58Z",
+   "last_verified": "2026-12-14T12:30:58Z",
+   "alerts_sent": {
+    "date": null,
+    "papers": null,
+    "summary": null
+   },
+   "notes": "[2026-12-14] (run-20261214-121659) WebFetch literal under 'Meetings in 2027 will take place on:': Wednesday 20 October, 3:45pm to 5:45pm",
+   "detected_method": "webfetch"
   }
  ],
  "_scan_errors": [
@@ -53298,10 +53496,10 @@
   "note": "packs-only sweep, window 2026-08-04..2026-08-16. 23 in-window meetings checked (11 already analysed on 3 Aug excluded by status). 9 distinct new packs detected and analysed across 11 meetings (RWW/RY2 share one group pack; RMP/RWJ share one joint pack). Watchlist: 8 orgs polled, 0 new packs. No packs yet for the 11-13 Aug meetings."
  },
  "_last_scan": {
-  "run_id": "run-20261203-104047",
-  "started": "2026-12-03T10:40:46Z",
-  "finished": "2026-12-04T10:01:46Z",
-  "kind": "full"
+  "run_id": "run-20261214-121659",
+  "at": "2026-12-14T12:30:58Z",
+  "kind": "full",
+  "dry_run": true
  },
  "_run_2026_07_20": {
   "new_dates": 14,

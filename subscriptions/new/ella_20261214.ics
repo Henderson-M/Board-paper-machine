@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RJ1-2027-04-28@board-paper-machine.hsj
+DTSTAMP:20261214T123120Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Guy's and St Thomas' NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.guysandstthomas.nhs.uk/about-us/our-board/board-meetings
+URL:https://www.guysandstthomas.nhs.uk/about-us/our-board/board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RJ1-2027-07-21@board-paper-machine.hsj
+DTSTAMP:20261214T123120Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Guy's and St Thomas' NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.guysandstthomas.nhs.uk/about-us/our-board/board-meetings
+URL:https://www.guysandstthomas.nhs.uk/about-us/our-board/board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RJ1-2027-10-20@board-paper-machine.hsj
+DTSTAMP:20261214T123120Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Guy's and St Thomas' NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.guysandstthomas.nhs.uk/about-us/our-board/board-meetings
+URL:https://www.guysandstthomas.nhs.uk/about-us/our-board/board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RPG-2027-01-14@board-paper-machine.hsj
+DTSTAMP:20261214T123120Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Oxleas NHS Foundation Trust — Board of Directors meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://oxleas.nhs.uk/our-board/
+URL:https://oxleas.nhs.uk/our-board/
+END:VEVENT
+END:VCALENDAR

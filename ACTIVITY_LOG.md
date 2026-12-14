@@ -1,3 +1,31 @@
+## 2026-12-14: Full sweep - 2 pack summaries, 4 new dates, 2 withdrawals drafted, nothing sent
+
+Henry asked for a run on Mon 14 Dec. Fetched origin first (0/0). `prescan.py` resolved 147 of 239 orgs; 60 more are
+known no-schedule orgs. Five Sonnet agents covered the rest: three read the 32 orgs the pre-scan could not, one
+checked nine in-window meetings with no pack, and one read nine watchlist pages that returned no links to a plain
+fetch. Before any agent ran, the papers pages for every in-window meeting and all 47 watchlist orgs were read
+deterministically. Re-verify checked 120 dates: 97 confirmed and 8 flagged. Six of the flags were the known false
+alarms (Barnsley, Blackpool, ESNEFT x2, UHB x2); two were real errors that had already been alerted (below).
+
+**Packs:** 2 analysed on Fable: West Yorkshire ICB 15 Dec (agenda + items 16-30 as separate files; per-meeting page
+not linked from the board page) and Sussex Partnership 17 Dec (combined pack). Nothing new on the watchlist; old
+annual reports and URL variants at Calderdale, ENHT and Homerton were baselined into `known_files`, not alerted.
+Hull/NLAG re-uploaded its 10 Dec pack on 8 Dec at 14:19 (about 1.4MB larger, old link 404s) after the 8 Dec
+analysis; asked Henry whether to re-read it.
+
+**Dates:** 4 new, all to Ella: GSTT 28 Apr, 21 Jul and 20 Oct 2027, and Oxleas 14 Jan 2027. Retracted, with
+withdrawals owed: GM ICB 18 Jan 2027 (the page lists the ICB board on 20 Jan, already alerted) to Nick, and
+Somerset 14 Jan 2028 (the page lists 11 Jan 2028, already alerted) to Joe. Not recorded: page print/review stamps
+(Royal Free, Dorset, CUH, Bristol), the LLR/Northants registration deadline, question deadlines (TEWV, Ramsay/RYR),
+the Leeds Teaching members' meeting, Humber 25 Jul 2027 (Sunday), Newcastle "Friday 1 September", UHB event 11/12/2027.
+
+**Health:** 0 broken, 1 degraded (Cheshire and Wirral 25 Nov file still 403). `org_health.py` and
+`reverify_dates.py` both hit `Errno 22` writing `state/org_health.json`, which looks like a OneDrive sync lock;
+recorded with a retry instead.
+
+**Still to do:** Henry approves the send. Manifests: `dates_`, `papers_`, `withdraw_` and
+`runreport_manifest_20261214.json` (6 emails, dry-run checked).
+
 ## 2026-12-11: 11 Dec sweep sent - 20/20 emails
 
 Henry approved the send. The pre-send check found no meeting already alerted on GitHub (0/0 with origin).

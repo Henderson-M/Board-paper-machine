@@ -1,0 +1,17 @@
+[
+ {
+  "id": "dates:ella",
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[Board paper machine] 4 new meeting date(s) detected",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261214_ella_dates.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/subscriptions/new/ella_20261214.ics"
+  ],
+  "_meeting_ids": [
+   "RJ1:2027-04-28",
+   "RJ1:2027-07-21",
+   "RJ1:2027-10-20",
+   "RPG:2027-01-14"
+  ]
+ }
+]

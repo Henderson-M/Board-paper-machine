@@ -18,7 +18,7 @@
   {
    "ods_code": "RBS",
    "papers_url": "https://www.alderhey.nhs.uk/about/publications/?type=board-papers",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.alderhey.nhs.uk/about/publications/extraordinary-trust-board-27th-june-2023/",
@@ -1346,7 +1346,7 @@
   {
    "ods_code": "RJ1",
    "papers_url": "https://www.guysandstthomas.nhs.uk/about-us/our-board/agenda-and-papers",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.guysandstthomas.nhs.uk/media/15030/Board%2Bof%2BDirectors%2Bmeeting%2Bagenda%2B-%2BWednesday%2B22%2BJuly%2B2026",
@@ -1529,7 +1529,7 @@
   {
    "ods_code": "RN3",
    "papers_url": "https://www.gwh.nhs.uk/about-us/trust-board/board-meetings/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.gwh.nhs.uk/media/2kjjakla/150126-trust-board-agenda-papers.pdf",
@@ -1817,7 +1817,7 @@
   {
    "ods_code": "RN7",
    "papers_url": "https://www.dgt.nhs.uk/about-us/trust-management/trust-boardmanagement/trust-board-minutesagendas/navigate/68487/27541",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.dgt.nhs.uk/download_file/27376/289",
@@ -1855,7 +1855,7 @@
   {
    "ods_code": "RNZ",
    "papers_url": "https://www.salisbury.nhs.uk/about-us/the-trust-board/trust-board-meetings/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.salisbury.nhs.uk/media/fcgdest2/8-january-2026-public-trust-board-agenda.pdf",
@@ -1938,7 +1938,7 @@
   {
    "ods_code": "RQX",
    "papers_url": "https://www.homerton.nhs.uk/board-papers/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.homerton.nhs.uk/download/papers-january-2026.pdf?ver=47050&amp;doc=docm93jijm4n19127.pdf",
@@ -2104,6 +2104,12 @@
      "url": "https://www.homerton.nhs.uk/download/november-2026.pdf?ver=51443&amp;doc=docm93jijm4n20849.pdf",
      "title": "November",
      "first_seen": "2026-12-04T10:03:29Z"
+    },
+    {
+     "url": "https://www.homerton.nhs.uk/download/september-2026.pdf?ver=50070&amp;doc=docm93jijm4n20261.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
     }
    ],
    "notes": "[2026-08-17] Added after all five future dates were retracted. Publishes month-only headings (Jan/Mar/May/Jul 2026, all past) and no forward schedule. known_files deliberately empty - baseline on first poll and do NOT alert on that first pass. | [2026-09-15] [2026-09-15] No change: 15 links, latest still July 2026 (public-board-pack-final-22-july-2026). requests fetch works. Note known_files holds each July/Jan/Mar/May 2026 URL twice, once with &amp; and once with & - dedupe on HTML-unescaped URL. | [2026-10-01] No change: latest pack September 2026 (30 Sep meeting), already analysed. | [2026-10-08] \"september-2026.pdf\" reappeared under a new ?ver= query string; it is the 30 Sep 2026 pack already analysed and alerted on 28 Sep. Baselined, no alert. | [2026-11-10] FY25 audit completion certificate found (fy25-certificate-homertonsignedpdf.pdf) - standalone document, not a meeting pack. Analysed and alerted to Matt Discombe + Ella (run-20261110-113740). summaries/RQX_fy25-audit-certificate.md"
@@ -2111,7 +2117,7 @@
   {
    "ods_code": "RR7",
    "papers_url": "https://www.gatesheadhealth.nhs.uk/news/resources_type/board-papers/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.gatesheadhealth.nhs.uk/wp-content/uploads/2026/07/Board-of-Directors-Part-1-29-July-2026-v2.pdf",
@@ -2154,7 +2160,7 @@
   {
    "ods_code": "RRJ",
    "papers_url": "https://roh.nhs.uk/about-us/corporate-information/statutory-documents",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers/462-01-meeting-book-trust-board-public-website-february-2026",
@@ -2892,7 +2898,7 @@
   {
    "ods_code": "RXE",
    "papers_url": "https://www.rdash.nhs.uk/document-sections/board-of-directors/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.rdash.nhs.uk/wp-content/uploads/2026/07/Board-of-Directors-30.07.2026-Agenda-Pack-A.pdf",
@@ -3060,7 +3066,7 @@
   {
    "ods_code": "RBV",
    "papers_url": "https://www.christie.nhs.uk/about-us/the-foundation-trust/about-the-trust/board-of-directors-meetings",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.christie.nhs.uk/media/eh4pymcu/christie-public-board-papers-24092026.pdf",
@@ -3239,7 +3245,7 @@
   {
    "ods_code": "RX7",
    "papers_url": "https://www.nwas.nhs.uk/about/directors/board-meetings/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.nwas.nhs.uk/wp-content/uploads/2026/09/BoD-Part-1-Meeting-Pack-30.09.2026.pdf",
@@ -3427,7 +3433,7 @@
   {
    "ods_code": "RBT",
    "papers_url": "https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.mcht.nhs.uk/download_file/9425a926-03c5-46b4-92b2-4c6bbb8533d5/228",
@@ -3535,7 +3541,7 @@
   {
    "ods_code": "QE1",
    "papers_url": "https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/board/meetings-and-papers",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.healthierlsc.co.uk/download_file/13055/14824",
@@ -4393,7 +4399,7 @@
   {
    "ods_code": "QHL",
    "papers_url": "https://www.birminghamsolihull.icb.nhs.uk/news-and-events/events",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.birminghamsolihull.icb.nhs.uk/download_file/6431/0",
@@ -4406,7 +4412,7 @@
   {
    "ods_code": "QJ2",
    "papers_url": "https://joinedupcarederbyshire.co.uk/derbyshire-integrated-care-board/integrated-care-board-meetings/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://joinedupcarederbyshire.co.uk/download/board-meeting-papers-19-november-2026/?wpdmdl=36620&refresh=6b17df8aad5ef1796726666",
@@ -4659,7 +4665,7 @@
   {
    "ods_code": "QRL",
    "papers_url": "https://www.hantsiow.icb.nhs.uk/icb/integrated-care-board-meetings/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.hantsiow.icb.nhs.uk/download_file/3e0255bd-b697-4254-83c3-20cdeb9d673c/452",
@@ -5027,7 +5033,7 @@
   {
    "ods_code": "QUA",
    "papers_url": "https://www.birminghamsolihull.icb.nhs.uk/news-and-events/events",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.birminghamsolihull.icb.nhs.uk/download_file/6431/0",
@@ -5040,7 +5046,7 @@
   {
    "ods_code": "RAX",
    "papers_url": "https://www.kingstonandrichmond.nhs.uk/about-us/trust-board/board-meetings",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.kingstonandrichmond.nhs.uk/download_file/force/b1d44a12-cd27-4aa9-aa7a-6f660ea594ac/354",
@@ -5068,7 +5074,7 @@
   {
    "ods_code": "RBD",
    "papers_url": "https://dchft.nhs.uk/about-us/trust-board/trust-board-meetings/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://dchft.nhs.uk/wp-content/uploads/2026/10/Oct-26-Board-of-Directors-in-Common-Part-1.pdf",
@@ -5236,7 +5242,7 @@
   {
    "ods_code": "RBL",
    "papers_url": "https://www.wuth.nhs.uk/about-us/who-we-are/board-meetings/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.wuth.nhs.uk/media/36573/group-board-of-directors-in-public-4-november.pdf",
@@ -6094,7 +6100,7 @@
   {
    "ods_code": "RCU",
    "papers_url": "https://www.sheffieldchildrens.nhs.uk/about-us/board-of-directors/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.sheffieldchildrens.nhs.uk/download/347/board/5223/trust-board-committee-structure.pdf",
@@ -6137,7 +6143,7 @@
   {
    "ods_code": "RDU",
    "papers_url": "https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.fhft.nhs.uk/download_file/1aee53b3-1c6b-42b1-a062-755573cd6175/2265",
@@ -6215,7 +6221,7 @@
   {
    "ods_code": "RDY",
    "papers_url": "https://www.dorsethealthcare.nhs.uk/about-us/trust-board",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.dorsethealthcare.nhs.uk/download_file/view/fd19add4-21ae-4e29-8b51-d7838cce701b/282",
@@ -6323,7 +6329,7 @@
   {
    "ods_code": "RFS",
    "papers_url": "https://www.chesterfieldroyal.nhs.uk/about-us/our-board-directors/board-directors-papers-meetings-and-minutes",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.chesterfieldroyal.nhs.uk/download_file/86f6a2ae-9b35-4860-8c32-1d7359f43e74/689",
@@ -6546,7 +6552,7 @@
   {
    "ods_code": "RGM",
    "papers_url": "https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://royalpapworth.nhs.uk/download_file/view/21944/937",
@@ -8209,7 +8215,7 @@
   {
    "ods_code": "RGN",
    "papers_url": "https://www.nwangliaft.nhs.uk/trust-board/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.nwangliaft.nhs.uk/download/board-of-directors-gifts-hospitality-and-sponsorship-2026-v7pdf.pdf?ver=31658&amp;doc=docm93jijm4n17890.pdf",
@@ -8227,7 +8233,7 @@
   {
    "ods_code": "RJ2",
    "papers_url": "https://www.lewishamandgreenwich.nhs.uk/board-meetings",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.lewishamandgreenwich.nhs.uk/download/2026-10-27-trust-board-part-1-public-packpdf.pdf?ver=46064&doc=docm93jijm4n23607.pdf",
@@ -8940,7 +8946,7 @@
   {
    "ods_code": "RJE",
    "papers_url": "https://www.uhnm.nhs.uk/about-us/our-board/trust-board-papers/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.uhnm.nhs.uk/media/ghunc2gp/part-1-trust-board-11-02-26.pdf",
@@ -9313,7 +9319,7 @@
   {
    "ods_code": "RJN",
    "papers_url": "https://trust.eastcheshire.nhs.uk/board/reports-and-meetings/meetings",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://trust.eastcheshire.nhs.uk/application/files/7217/8886/4182/Public_Trust_Board_September_2026_Meeting_Bundle_Numbered.pdf",
@@ -9596,7 +9602,7 @@
   {
    "ods_code": "RJZ",
    "papers_url": "https://www.kch.nhs.uk/about/how-we-are-organised/board-of-directors/minutes-and-agendas/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.kch.nhs.uk/wp-content/uploads/2026/09/KCH-Public-Board-pack-16-September-2026-v3.pdf",
@@ -9784,7 +9790,7 @@
   {
    "ods_code": "RKB",
    "papers_url": "https://www.uhcw.nhs.uk/our-organisation/trust-board-meetings/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Public%20Trust%20Board%20Combined%20Papers%201%20October%202026%20v2_compressed_compressed.pdf",
@@ -9922,7 +9928,7 @@
   {
    "ods_code": "RMY",
    "papers_url": "https://www.nsft.nhs.uk/board-papers/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://cms.nsft.nhs.uk/download/nsft-glossary-.docx?ver=4687&amp;doc=docm93jijm4n2783",
@@ -10530,7 +10536,7 @@
   {
    "ods_code": "RNQ",
    "papers_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.kgh.nhs.uk/download/public-boards-agenda-and-reports-061126-v2pdf.pdf?ver=12333&amp;doc=docm93jijm4n5374.pdf&amp;ver=12335",
@@ -10648,7 +10654,7 @@
   {
    "ods_code": "RNS",
    "papers_url": "https://www.northamptongeneral.nhs.uk/About/Our-Trust-Board/Meeting-and-papers/Meeting-papers.aspx",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.northamptongeneral.nhs.uk/About/Our-Trust-Board/Meeting-and-papers/Downloads/2025/Boards-070225-Public-Agenda-and-Reports-Pack.pdf",
@@ -10891,7 +10897,7 @@
   {
    "ods_code": "RPG",
    "papers_url": "https://oxleas.nhs.uk/our-board/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://oxleas.nhs.uk/download/information-on-attending-meetings-of-the-board-of-directorspdf.pdf?ver=4972&amp;doc=docm93jijm4n2840.pdf",
@@ -10939,7 +10945,7 @@
   {
    "ods_code": "RQW",
    "papers_url": "https://www.pah.nhs.uk/about/board/board-papers/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.pah.nhs.uk/wp-content/uploads/2026/10/TB1.01.10.26-papers-final-v2.pdf",
@@ -11197,7 +11203,7 @@
   {
    "ods_code": "RT2",
    "papers_url": "https://www.penninecare.nhs.uk/boardmeetings",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.penninecare.nhs.uk/download_file/view/5700/243",
@@ -12125,7 +12131,7 @@
   {
    "ods_code": "RW5",
    "papers_url": "https://www.lscft.nhs.uk/about-us/board/board-papers",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.lscft.nhs.uk/download_file/fb5abae7-1ecf-4b3d-bc32-9d05ba4abe61/1439",
@@ -12333,7 +12339,7 @@
   {
    "ods_code": "RWP",
    "papers_url": "https://www.worcsacute.nhs.uk/our-trust/trust-board-meetings-2026/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.worcsacute.nhs.uk/~documents/route%3A/download/4072/",
@@ -12481,7 +12487,7 @@
   {
    "ods_code": "RX3",
    "papers_url": "https://www.tewv.nhs.uk/about/board/papers-previous-board-meetings/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.tewv.nhs.uk/wp-content/uploads/2026/10/Meeting-Book-Board-of-Directors-public-FINAL.pdf",
@@ -12784,7 +12790,7 @@
   {
    "ods_code": "RX4",
    "papers_url": "https://www.cntw.nhs.uk/about-us/trust/our-board-and-governors",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.cntw.nhs.uk/download_file/235c7ed4-28bf-41bc-86a9-950e531faaed/258",
@@ -12832,7 +12838,7 @@
   {
    "ods_code": "RXC",
    "papers_url": "https://www.esht.nhs.uk/about-us/trust-board/meetings-in-public/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.esht.nhs.uk/wp-content/uploads/2026/10/20-October-2026--Trust-Board-meeting-in-public.pdf",
@@ -12870,7 +12876,7 @@
   {
    "ods_code": "RXG",
    "papers_url": "https://www.southwestyorkshire.nhs.uk/about-us-2/how-were-run/our-trust-board/meeting-papers/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.southwestyorkshire.nhs.uk/wp-content/uploads/2018/09/Guidance-for-reserving-matters-to-a-private-session-of-Trust-Board-APPROVED-BY-TB-30.01.18.pdf",
@@ -14263,7 +14269,7 @@
   {
    "ods_code": "RXN",
    "papers_url": "https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.lancsteachinghospitals.nhs.uk/resources/download/wwl-6ab67a43da0216.74454615",
@@ -14466,7 +14472,7 @@
   {
    "ods_code": "RY8",
    "papers_url": "https://dchs.nhs.uk/about-us/our-board",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://dchs.nhs.uk/download_file/view/23243/243",
@@ -14769,7 +14775,7 @@
   {
    "ods_code": "RWH",
    "papers_url": "https://www.enherts-tr.nhs.uk/about/board/board-meetings/",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.enherts-tr.nhs.uk/wp-content/uploads/2025/11/1-Final-Copy-of-Copy-of-Progress-PSII-actions-3rd-sept.pdf",
@@ -14900,6 +14906,30 @@
      "url": "https://www.enherts-tr.nhs.uk/wp-content/uploads/2023/02/Public-Trust-Board-meeting-papers-1-March-2023.pdf",
      "title": "March 2023",
      "first_seen": "2026-11-16T11:05:00Z"
+    },
+    {
+     "url": "https://www.enherts-tr.nhs.uk/wp-content/uploads/2025/01/Renal_PSII_final_report.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.enherts-tr.nhs.uk/wp-content/uploads/2025/01/Public-Trust-Board-Papers-January-2025.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.enherts-tr.nhs.uk/wp-content/uploads/2023/06/Public-Board-papers-5-July.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.enherts-tr.nhs.uk/wp-content/uploads/2023/01/Public-Trust-Board-papers-11-January-2023.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
     }
    ],
    "notes": "[2026-11-16] Added to watchlist: page reads fine via Playwright but only ever shows one next meeting, which lapsed 11 Nov 2026 with no roll-forward yet. No future-dated meeting in state."
@@ -14907,7 +14937,7 @@
   {
    "ods_code": "RWY",
    "papers_url": "https://www.cht.nhs.uk/publications/board-of-directors-meeting-dates-and-papers",
-   "last_checked": "2026-12-11T15:36:04Z",
+   "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
      "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/BoardPapers/2026/Combined_-_Public_Board_of_Directors_-_Thursday_15_January_2026_WEBSITE.pdf",
@@ -15533,6 +15563,240 @@
      "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Provider_Licence_-_Calderdale_and_Huddersfield_NHS_Foundation_Trust.pdf",
      "title": "NHS Provider Licence - G6",
      "first_seen": "2026-11-16T11:05:00Z"
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2025-26/Agenda_-_Annual_Members__Meeting_-_Thursday_10_September_2026.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2025-26/Annual_Report_2025_26_Highlights_-_Website.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2025-26/CHFT_Annual_Members__Meeting_2026_MASTER_VERSION.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2024-25/Agenda_-_Annual_Members_Meeting_-_22_July_2025.docx",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2023-24/Agenda_-_Annual_Members_Meeting_-_19_September_2024_FINAL.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2022-23/CHFT_Annual_Report_Summary_2022-23.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2022-23/2023_-_AMM_Slide_Pack_of_Presentations.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2021-22/Agenda_-_Annual_Members_Meeting_-_29_September_2022_v3.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2021-22/CHFT_AMM_Draft_Presentation_2022_v4_new_template_FINAL.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Membership/meetingMinutes/Council_of_Governors_-_2021/Agenda_AGM_-_28_July_2021_v2.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2025-26/CHFT_2025_26_Annual_Report_and_Accounts_-_Final_160726.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2025-26/CHFT_Quality_Account_2025-2026__FINAL_.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2025-26/Calderdale_and_Huddersfield_NHS_Foundation_Trust_-_Auditor_s_Annual_Report_2025-26.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2024-25/FINAL_-_Annual_Report_with_accounts_and_independent_auditors_report_-_Approved_25_June_2025_-_22_July_2025_WEBSITE.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2024-25/CHFT_Quality_Account_2024-2025__FINAL_.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2024-25/Summary_annual_report_and_accounts_CHFT_2024_25.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2024-25/Annual_report_20242025_accessible_version_.docx",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2024-25/2024-25_Auditors_Annual_Report_Calderdale_and_Huddersfield_NHS_Foundation_Trust.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2023-24/Version_10_Annual_Report_23_24_-_31.07.24_FOR_WEBSITE.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2023-24/CHFT_Annual_Report_summary_2023-24.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2023-24/CHFT_Quality_Account_2023-2024__FINAL_.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2023-24/C_H_NHS_FT_23.24_AAR__FINAL.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2022-23/COMPLETE_FINAL_AR___ACCOUNTS_22_23.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/FOI/Annual_Report_and_Accounts_-_Publications_page/CHFT_Quality_Account__June_2023__FINAL.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2022-23/2022-23_CHFT_AAR_-_FINAL_300623.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2021-22/Calderdale_and_Huddersfield_Annual_Report_2021-22_FINAL.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2021-22/CHFT_Annual_Report_summary_digital_2021-22_art.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2021-22/Calderdale_and_Huddersfield_NHS_FT_-_Audited__Accounts_2021-22.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2021-22/Calderdale_qualtity_account_2022_FINAL.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2021-22/4._FINAL_CHFT_AAR_21-22_-_KPMG_080722.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2020-21/Calderdale_and_Huddersfield_Annual_Report_and_Accounts_2020-21.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/FOI/Annual_Report_and_Accounts_-_Publications_page/CHFT_Annual_Report_summary6_2020-21.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2020-21/ERUK-Final_screen_-Calderdale_summary_Report.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2020-21/1._Calderdale_and_Huddersfield_Audited_Accounts__2020-21_-_signed.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/2020-21/Calderdale_Quality_Account_2021_final.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/Calderdale_and_Huddersfield_Annual_Report_and_Accounts_1920.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/Annual_Report_Summary_2019-2020_Final_Version.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/Annual_Reports/1_Audited__Calderdale_and_Huddersfield_NHS_FT_Accounts__2019-20_-_signed_-_FOR_INTERNET.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/accounts/CHFT_qualtity_account_2020_FINAL.pdf",
+     "title": "",
+     "first_seen": "2026-12-14T12:30:58Z",
+     "baseline_only": true
     }
    ],
    "notes": "[2026-11-16] Added to watchlist: page reads fine via Playwright but only ever shows one next meeting, which lapsed 12 Nov 2026 with no roll-forward yet. No future-dated meeting in state (last pack was for 12 Nov, status papers_found)."

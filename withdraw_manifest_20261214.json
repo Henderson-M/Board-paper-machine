@@ -1,0 +1,26 @@
+[
+ {
+  "id": "withdrawn:nick",
+  "to": "nick.kituno@hsj.co.uk",
+  "subject": "[Board paper machine] 1 meeting(s) withdrawn — please delete from your calendar",
+  "body_file": "./outbox/20261214_nick_withdrawn.md",
+  "attach": [
+   "./subscriptions/withdrawn/nick_20261214.ics"
+  ],
+  "_meeting_ids": [
+   "QOP:2027-01-18"
+  ]
+ },
+ {
+  "id": "withdrawn:joe",
+  "to": "joe.talora@hsj.co.uk",
+  "subject": "[Board paper machine] 1 meeting(s) withdrawn — please delete from your calendar",
+  "body_file": "./outbox/20261214_joe_withdrawn.md",
+  "attach": [
+   "./subscriptions/withdrawn/joe_20261214.ics"
+  ],
+  "_meeting_ids": [
+   "RH5:2028-01-14"
+  ]
+ }
+]

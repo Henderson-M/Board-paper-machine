@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RJ1-2027-10-20@board-paper-machine.hsj
+DTSTAMP:20261214T123214Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Guy's and St Thomas' NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.guysandstthomas.nhs.uk/about-us/our-board/board-meetings
+URL:https://www.guysandstthomas.nhs.uk/about-us/our-board/board-meetings
+END:VEVENT
+END:VCALENDAR

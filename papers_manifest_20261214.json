@@ -1,0 +1,26 @@
+[
+ {
+  "id": "papers:QWO_2026-12-15:henry",
+  "to": "henry.anderson@hsj.co.uk",
+  "subject": "[PAPERS] West Yorkshire ICB board — Tuesday 15 December 2026 — 8 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261214_henry_papers_QWO_2026-12-15.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/QWO_2026-12-15.md"
+  ],
+  "_meeting_ids": [
+   "QWO:2026-12-15"
+  ]
+ },
+ {
+  "id": "papers:RX2_2026-12-17:alison",
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[PAPERS] Sussex Partnership NHS Foundation Trust board — Thursday 17 December 2026 — 9 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261214_alison_papers_RX2_2026-12-17.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RX2_2026-12-17.md"
+  ],
+  "_meeting_ids": [
+   "RX2:2026-12-17"
+  ]
+ }
+]
