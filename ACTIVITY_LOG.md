@@ -1,3 +1,31 @@
+## 2026-12-14: 14 Dec sweep sent - 8/8 emails, after a second search for missing papers and a Hull/NLAG re-read
+
+Henry asked for three things before the send: check the missing packs weren't elsewhere on the trusts' sites, re-read
+the re-uploaded Hull/NLAG pack, then send.
+
+**Second search** (two Sonnet agents, each trust's board page, sitemaps, site search and web search): found
+Whittington's 17 Dec pack (`document.ashx?id=16396`, 327 pages). The first pass missed it because the link has no
+`.pdf` ending and `extract_board_html.py` does not treat `document.ashx?id=` as a download; that is worth fixing.
+Analysed on Fable (4 LEAD / 6 WW / 3 FOI), quotes checked against the text and the image-only corridor care
+infographic. Nothing elsewhere for the rest: Barnsley 3 Dec (no news post, no cancellation notice); Royal Papworth
+3 Dec (agenda only, a 30-minute mostly verbal meeting); WMAS (publishes text agendas only, papers "sent upon request
+to the Trust Secretary"); ROH 2 Dec (date literal in the November book; the 2026 books are in a server-rendered
+folder at `.../board-papers/2026-board-papers`, not a JS dropdown, so the org URL should point there; no December
+book yet); EMAS 22 Dec (not up). Cheshire and Wirral: a headed browser renders the board page, but every
+`/download_file/` link, including September's, returns 403, and `robots.txt` disallows `/download_file`. It needs a
+person to open it.
+
+**Hull/NLAG re-read** (Fable): 176 of 182 quoted passages in the 8 Dec summary appear in the re-uploaded file; the
+other 6 are explained (non-pack quotes or reassembled table cells). Nothing changed. The re-upload appears to add a
+duplicate copy of BIC(26)317, and agenda item 2.5.1 (BIC(26)313) is missing. A supplement covering papers the first
+read only sampled (1 LEAD / 7 WW / 3 FOI, incl. HRI tower block fire enforcement notice "could move to prohibition")
+is at `summaries/RJL_2026-12-10_supplement.md`.
+
+**Send:** pre-send check 0/0 with origin, no meeting already alerted. `send_batch.py` sent 8/8 with no failures:
+1 dates (Ella), 3 papers (Henry, Alison, Matt Discombe), 1 supplement (Henry), 2 withdrawals (Nick, Joe) and the run
+report. Stamped from the ok rows: 4 date, 3 papers, 1 supplement (new `alerts_sent.supplement` field), 2 withdrawn.
+`send_batch.py`'s results JSON carries no timestamp, so stamps use the time the batch finished.
+
 ## 2026-12-14: Full sweep - 2 pack summaries, 4 new dates, 2 withdrawals drafted, nothing sent
 
 Henry asked for a run on Mon 14 Dec. Fetched origin first (0/0). `prescan.py` resolved 147 of 239 orgs; 60 more are
@@ -23,8 +51,7 @@ the Leeds Teaching members' meeting, Humber 25 Jul 2027 (Sunday), Newcastle "Fri
 `reverify_dates.py` both hit `Errno 22` writing `state/org_health.json`, which looks like a OneDrive sync lock;
 recorded with a retry instead.
 
-**Still to do:** Henry approves the send. Manifests: `dates_`, `papers_`, `withdraw_` and
-`runreport_manifest_20261214.json` (6 emails, dry-run checked).
+**Still to do:** nothing; sent later the same day (entry above).
 
 ## 2026-12-11: 11 Dec sweep sent - 20/20 emails
 

@@ -235,13 +235,13 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-05-27T12:45:48Z",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-14T15:49:46Z",
    "alerts_sent": {
     "date": "2026-05-27T12:45:48Z",
     "papers": null,
     "summary": null
    },
-   "notes": "[2026-12-14] (run-20261214-121659) Papers check: nothing_yet. Newest board post on the news listing is 2 Nov 2026 'Board of Directors - Thursday 5 November 2026'; no post mentioning December 2026. Board page lists 'Thursday 3 December 2026 - Education Centre, BHNFT'.",
+   "notes": "[2026-12-14] (run-20261214-121659) Papers check: nothing_yet. Newest board post on the news listing is 2 Nov 2026 'Board of Directors - Thursday 5 November 2026'; no post mentioning December 2026. Board page lists 'Thursday 3 December 2026 - Education Centre, BHNFT'. | [2026-12-14] (run-20261214-121659, second search) No pack on news feed (newest board post 5 Nov), sitemap or site search; guessed slugs 404; no cancellation notice.",
    "last_verified": "2026-12-03T10:46:43Z"
   },
   {
@@ -8080,13 +8080,13 @@
    ],
    "status": "date_found",
    "first_seen": "2026-05-27T14:16:11Z",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-14T15:49:46Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
-   "notes": "[2026-12-03] Only a 1-page agenda published (short meeting, mostly verbal items); not analysed (run-20261203-104047). | [2026-12-08] papers check: agenda_only: No combined meeting/reference pack for 3 Dec on page; previous months have 'Combined meeting and reference packs - 5 November 2026 (.PDF)' (254pp). Page text: 'We are holding our next Board meeting on | [2026-12-14] (run-20261214-121659) Papers check: agenda_only. Only 'Agenda - Meeting of the Board of Directors - 3 December 2026' (already in known_pack_files); no 'Combined meeting and reference packs - 3 December 2026' file, latest is 5 November 2026.",
+   "notes": "[2026-12-03] Only a 1-page agenda published (short meeting, mostly verbal items); not analysed (run-20261203-104047). | [2026-12-08] papers check: agenda_only: No combined meeting/reference pack for 3 Dec on page; previous months have 'Combined meeting and reference packs - 5 November 2026 (.PDF)' (254pp). Page text: 'We are holding our next Board meeting on | [2026-12-14] (run-20261214-121659) Papers check: agenda_only. Only 'Agenda - Meeting of the Board of Directors - 3 December 2026' (already in known_pack_files); no 'Combined meeting and reference packs - 3 December 2026' file, latest is 5 November 2026. | [2026-12-14] (run-20261214-121659, second search) Agenda only; 30-minute Part I (11.35-12.05) of mostly verbal items, so agenda-only is probably complete. No combined pack in sitemap.",
    "last_verified": "2026-12-03T10:46:43Z"
   },
   {
@@ -18219,6 +18219,13 @@
      "url": "https://www.nlg.nhs.uk/wp-content/uploads/2025/10/Board-papers-December-2026.pdf",
      "title": "December 2026 board papers (20.71MB)",
      "first_seen": "2026-12-08T20:24:46Z"
+    },
+    {
+     "url": "https://www.nlg.nhs.uk/wp-content/uploads/2025/10/Board-papers-December-2026-1.pdf",
+     "title": "Board-papers-December-2026-1.pdf (re-upload 8 Dec 14:09; original URL now 404)",
+     "size": 22140434,
+     "pages": 909,
+     "first_seen": "2026-12-14T15:49:46Z"
     }
    ],
    "status": "analysed",
@@ -18227,11 +18234,13 @@
    "alerts_sent": {
     "date": null,
     "papers": "2026-12-08T21:14:31Z",
-    "summary": "2026-12-08T21:14:31Z"
+    "summary": "2026-12-08T21:14:31Z",
+    "supplement": "2026-12-14T15:56:20Z"
    },
-   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RJL_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z.",
+   "notes": "[2026-12-08] Pack analysed (run-20261208-103334) -> summaries/RJL_2026-12-10.md. Papers alert sent 2026-12-08T21:14:31Z. | [2026-12-14] (run-20261214-121659, second search) Re-upload re-read: no change to sent summary; duplicate copy of BIC(26)317 added; BIC(26)313 (item 2.5.1) missing. Supplement written.",
    "last_verified": "2026-12-08T10:35:31Z",
-   "summary_path": "summaries/RJL_2026-12-10.md"
+   "summary_path": "summaries/RJL_2026-12-10.md",
+   "supplement_path": "summaries/RJL_2026-12-10_supplement.md"
   },
   {
    "id": "RJR:2026-07-21",
@@ -26361,14 +26370,14 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-06-05T08:52:37Z",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-14T15:49:46Z",
    "alerts_sent": {
     "date": "2026-11-03T14:05:00Z",
     "papers": null,
     "summary": null,
     "withdrawn": "2026-09-17T17:53:09Z"
    },
-   "notes": "2026-09-17: the WMAS events page lists its forward schedule as Wed 28 Oct 2026, Thu 29 Oct 2026 (Council of Governors), Wed 16 Dec 2026, Wed 27 Jan 2027 and Wed 31 Mar 2027 Public Board Meetings, and nothing else. | [2026-11-02] REINSTATED by run-20261102-105043: 28 Oct 2026 board agenda item 14 'Date and time of the next meeting: Wednesday 25 November 2026'. Was retracted 17 Sep (events page omitted it; withdrawal sent). Events page STILL omits it (lists 16 Dec, 27 Jan, 31 Mar) - trust's own agenda is the fresher, more specific source. | [2026-11-05] run-20261105-094541 reverify_dates.py flagged this MISSING again (events page still omits it, same as always) - NOT re-retracted, since the fresher 28 Oct board-agenda evidence for REINSTATED still stands and the events page has never corrected itself since September. Needs an operator check on whether 25 Nov still stands closer to the date. | [2026-11-10] run-20261110-113740 reverify_dates.py flagged MISSING again (events page still lists only 16 Dec, 27 Jan, 31 Mar - unchanged since Sep). NOT retracted a third time on the same stale-source conflict; flagged in this run's operator report for a closer-to-the-date human check (meeting is in 15 days). | [2026-11-16] reverify_dates.py flagged MISSING again (events page still only lists 16 Dec, 27 Jan, 31 Mar - unchanged since September). This is the fourth run to hit the identical stale-source conflict already documented on 2026-11-02/05/10 - NOT re-retracted, per that established reasoning (the 28 Oct board agenda's \"date of next meeting: Wednesday 25 November 2026\" is the fresher, more specific source and the events page has never been corrected). Meeting is now 9 days away - still needs a human check nearer the date. | [2026-11-19] reverify flagged MISSING a fifth time (events page lists 16 Dec, 27 Jan, 31 Mar). Pack scan: trust board-papers listing has no 25 Nov agenda yet; 28 Oct agenda item 14 still says next meeting Wed 25 Nov 2026. NOT retracted. Needs a human check this week (meeting is 6 days away). | [2026-11-23] Confirmed real: wmas.nhs.uk/publications/board-meeting-25-november-2026/ says the board 'will meet on Wednesday 25 November 2026 at 11:00am'. Agenda is an HTML page, papers referenced but not linked (same as October). reverify's CONTRADICTED flag is a false positive (it reads the events page). The agenda's last item says 'next meeting Wednesday 09 December 2026' while the events page lists 16 Dec - unresolved. | [2026-11-27] Trust page says the board \"will meet on Wednesday 25 November 2026 at 11:00am\" and publishes the agenda as a web page only - no papers or download links. Listing also shows \"Date of next meeting Wednesday 09 December 2026\" (not recorded: not in a schedule). | [2026-12-08] papers check: agenda_only: Page is an HTML agenda listing 'Paper 01'..'Paper 12' but no linked paper files/PDFs found on it (page last reviewed 19/11/2026). Latest minutes are 28 Oct 2026. Page's item 13: 'Date and time of the | [2026-12-14] (run-20261214-121659) Papers check: agenda_only. HTML agenda page for 25 Nov (page last reviewed 19/11/2026); no PDF or document links in HTML.",
+   "notes": "2026-09-17: the WMAS events page lists its forward schedule as Wed 28 Oct 2026, Thu 29 Oct 2026 (Council of Governors), Wed 16 Dec 2026, Wed 27 Jan 2027 and Wed 31 Mar 2027 Public Board Meetings, and nothing else. | [2026-11-02] REINSTATED by run-20261102-105043: 28 Oct 2026 board agenda item 14 'Date and time of the next meeting: Wednesday 25 November 2026'. Was retracted 17 Sep (events page omitted it; withdrawal sent). Events page STILL omits it (lists 16 Dec, 27 Jan, 31 Mar) - trust's own agenda is the fresher, more specific source. | [2026-11-05] run-20261105-094541 reverify_dates.py flagged this MISSING again (events page still omits it, same as always) - NOT re-retracted, since the fresher 28 Oct board-agenda evidence for REINSTATED still stands and the events page has never corrected itself since September. Needs an operator check on whether 25 Nov still stands closer to the date. | [2026-11-10] run-20261110-113740 reverify_dates.py flagged MISSING again (events page still lists only 16 Dec, 27 Jan, 31 Mar - unchanged since Sep). NOT retracted a third time on the same stale-source conflict; flagged in this run's operator report for a closer-to-the-date human check (meeting is in 15 days). | [2026-11-16] reverify_dates.py flagged MISSING again (events page still only lists 16 Dec, 27 Jan, 31 Mar - unchanged since September). This is the fourth run to hit the identical stale-source conflict already documented on 2026-11-02/05/10 - NOT re-retracted, per that established reasoning (the 28 Oct board agenda's \"date of next meeting: Wednesday 25 November 2026\" is the fresher, more specific source and the events page has never been corrected). Meeting is now 9 days away - still needs a human check nearer the date. | [2026-11-19] reverify flagged MISSING a fifth time (events page lists 16 Dec, 27 Jan, 31 Mar). Pack scan: trust board-papers listing has no 25 Nov agenda yet; 28 Oct agenda item 14 still says next meeting Wed 25 Nov 2026. NOT retracted. Needs a human check this week (meeting is 6 days away). | [2026-11-23] Confirmed real: wmas.nhs.uk/publications/board-meeting-25-november-2026/ says the board 'will meet on Wednesday 25 November 2026 at 11:00am'. Agenda is an HTML page, papers referenced but not linked (same as October). reverify's CONTRADICTED flag is a false positive (it reads the events page). The agenda's last item says 'next meeting Wednesday 09 December 2026' while the events page lists 16 Dec - unresolved. | [2026-11-27] Trust page says the board \"will meet on Wednesday 25 November 2026 at 11:00am\" and publishes the agenda as a web page only - no papers or download links. Listing also shows \"Date of next meeting Wednesday 09 December 2026\" (not recorded: not in a schedule). | [2026-12-08] papers check: agenda_only: Page is an HTML agenda listing 'Paper 01'..'Paper 12' but no linked paper files/PDFs found on it (page last reviewed 19/11/2026). Latest minutes are 28 Oct 2026. Page's item 13: 'Date and time of the | [2026-12-14] (run-20261214-121659) Papers check: agenda_only. HTML agenda page for 25 Nov (page last reviewed 19/11/2026); no PDF or document links in HTML. | [2026-12-14] (run-20261214-121659, second search) WMAS publishes text agendas only; papers \"sent upon request to the Trust Secretary\". Content arrives via a later minutes page (board-meeting-minutes-25-november-2026).",
    "date_review": {
     "action": "reinstated",
     "reviewed": "2026-11-02T12:05:00Z",
@@ -27059,7 +27068,8 @@
    "alerts_sent": {
     "date": "2026-06-05T08:56:10Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-12-14T15:56:20Z"
    },
    "notes": "[2026-12-14] (run-20261214-121659) Retracted by Step 5b re-verify: Wrong date. NHS Greater Manchester's meetings page lists the Integrated Care Board meeting on Wednesday 20 January 2027 (already in your calendar). Nothing on the page is a board meeting on 18 January. Withdrawal alert owed.",
    "last_verified": "2026-10-22T09:07:15Z",
@@ -32391,7 +32401,7 @@
    "status": "date_found",
    "pack_files": [],
    "first_seen": "2026-07-01T11:48:28Z",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-14T15:49:46Z",
    "alerts_sent": {
     "date": "2026-07-01T12:00:00Z",
     "papers": null,
@@ -32405,7 +32415,7 @@
     "run": "2026-09-17",
     "evidence": "2026-09-17: the WMAS events page lists its forward schedule as Wed 28 Oct 2026, Thu 29 Oct 2026 (Council of Governors), Wed 16 Dec 2026, Wed 27 Jan 2027 and Wed 31 Mar 2027 Public Board Meetings, and nothing else. This date is not among them: not on the trust's published forward schedule."
    },
-   "notes": "2026-09-17: the WMAS events page lists its forward schedule as Wed 28 Oct 2026, Thu 29 Oct 2026 (Council of Governors), Wed 16 Dec 2026, Wed 27 Jan 2027 and Wed 31 Mar 2027 Public Board Meetings, and nothing else. | [2026-12-11] (run-20261211-151311) Reinstated: WMAS 25 Nov meeting page says next board Wed 9 Dec 2026; agenda page https://www.wmas.nhs.uk/publications/board-meeting-agenda-9-december-2026/ exists with no papers linked. Past - no date alert owed. | [2026-12-14] (run-20261214-121659) Papers check: agenda_only. HTML agenda page only, last reviewed 08/12/2026; no document links."
+   "notes": "2026-09-17: the WMAS events page lists its forward schedule as Wed 28 Oct 2026, Thu 29 Oct 2026 (Council of Governors), Wed 16 Dec 2026, Wed 27 Jan 2027 and Wed 31 Mar 2027 Public Board Meetings, and nothing else. | [2026-12-11] (run-20261211-151311) Reinstated: WMAS 25 Nov meeting page says next board Wed 9 Dec 2026; agenda page https://www.wmas.nhs.uk/publications/board-meeting-agenda-9-december-2026/ exists with no papers linked. Past - no date alert owed. | [2026-12-14] (run-20261214-121659) Papers check: agenda_only. HTML agenda page only, last reviewed 08/12/2026; no document links. | [2026-12-14] (run-20261214-121659, second search) WMAS publishes text agendas only; papers sent on request. Watch for minutes page."
   },
   {
    "ods_code": "QUY",
@@ -36519,13 +36529,13 @@
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-07-23T17:15:00Z",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-14T15:49:46Z",
    "alerts_sent": {
     "date": "2026-07-23T17:40:00Z",
     "papers": null,
     "summary": null
    },
-   "notes": "[2026-12-14] (run-20261214-121659) Papers check: nothing_yet. Page text: 'The next Trust Board meeting takes place on: Date: 22 December 2026, 09:30 hours'; downloads listed are all for 26 November 2026 (agenda + PB-26-202..210), none for 22 Dec.",
+   "notes": "[2026-12-14] (run-20261214-121659) Papers check: nothing_yet. Page text: 'The next Trust Board meeting takes place on: Date: 22 December 2026, 09:30 hours'; downloads listed are all for 26 November 2026 (agenda + PB-26-202..210), none for 22 Dec. | [2026-12-14] (run-20261214-121659, second search) Page still shows 26 Nov papers only.",
    "last_verified": "2026-12-14T12:21:24Z"
   },
   {
@@ -38320,7 +38330,8 @@
    "alerts_sent": {
     "date": "2026-08-17T12:00:00Z",
     "papers": null,
-    "summary": null
+    "summary": null,
+    "withdrawn": "2026-12-14T15:56:20Z"
    },
    "notes": "[2026-12-14] (run-20261214-121659) Retracted by Step 5b re-verify: Wrong date. Somerset's board page lists the January 2028 meeting as Tuesday 11 January 2028 (already in your calendar). 14 January 2028 is not on the page. Withdrawal alert owed.",
    "last_verified": "2026-10-22T09:07:15Z",
@@ -40189,14 +40200,14 @@
     }
    ],
    "first_seen": "2026-09-15T12:00:00Z",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-14T15:49:46Z",
    "last_verified": "2026-11-23T13:12:00Z",
    "alerts_sent": {
     "date": "2026-09-15T13:00:00Z",
     "papers": null,
     "summary": null
    },
-   "notes": "detected 2026-09-15 | [2026-11-16] Pack detected (agenda link \"Click to view the agenda\" at https://www.cwp.nhs.uk/download_file/view/1784/222, found via prescan row-pairing to this date) but UNREADABLE: both requests and headless Playwright got HTTP 403 on the download link. Not attached to pack_files, not marked papers_found - correspondent sent an honest \"pack found but could not be read\" alert instead of a normal papers alert. org_health recorded fail/blocked. | [2026-11-23] Correction: the 'pack' recorded on 16 Nov (download_file/view/1784/222) sits under 'Wednesday 25th November 2020' on the page - a 2020 file, not this meeting's. Removed. The 25 Nov 2026 row has no link yet. | [2026-11-27] Pack detected but NOT readable (run-20261127-100313): the board page lists a document under 'Wednesday 25 November 2026 / At 9.30am - Public' ('Click to view the agenda for this meeting') but the file returns HTTP 403 to requests, headless and headed Playwright, and WebFetch. | [2026-12-08] papers check: unreadable: Page link exists for 25 Nov but the file returned HTTP 403 via headless and headed Playwright, so I could not confirm whether it is a full pack or agenda only (link text says 'agenda'). Did not use br | [2026-12-14] (run-20261214-121659) Papers check: agenda_only. Only link under 'Wednesday 25 November 2026 At 9.30am - Public' is the already-known 'Click to view the agenda for this meeting' file; no further documents listed. Known file was 403 to previous runs."
+   "notes": "detected 2026-09-15 | [2026-11-16] Pack detected (agenda link \"Click to view the agenda\" at https://www.cwp.nhs.uk/download_file/view/1784/222, found via prescan row-pairing to this date) but UNREADABLE: both requests and headless Playwright got HTTP 403 on the download link. Not attached to pack_files, not marked papers_found - correspondent sent an honest \"pack found but could not be read\" alert instead of a normal papers alert. org_health recorded fail/blocked. | [2026-11-23] Correction: the 'pack' recorded on 16 Nov (download_file/view/1784/222) sits under 'Wednesday 25th November 2020' on the page - a 2020 file, not this meeting's. Removed. The 25 Nov 2026 row has no link yet. | [2026-11-27] Pack detected but NOT readable (run-20261127-100313): the board page lists a document under 'Wednesday 25 November 2026 / At 9.30am - Public' ('Click to view the agenda for this meeting') but the file returns HTTP 403 to requests, headless and headed Playwright, and WebFetch. | [2026-12-08] papers check: unreadable: Page link exists for 25 Nov but the file returned HTTP 403 via headless and headed Playwright, so I could not confirm whether it is a full pack or agenda only (link text says 'agenda'). Did not use br | [2026-12-14] (run-20261214-121659) Papers check: agenda_only. Only link under 'Wednesday 25 November 2026 At 9.30am - Public' is the already-known 'Click to view the agenda for this meeting' file; no further documents listed. Known file was 403 to previous runs. | [2026-12-14] (run-20261214-121659, second search) Headed browser renders board page but every /download_file/ link (incl. Sept) returns 403; robots.txt disallows /download_file. Needs a person to open it."
   },
   {
    "id": "RXA:2027-01-27",
@@ -43604,8 +43615,8 @@
    "last_checked": "2026-12-14T12:30:58Z",
    "alerts_sent": {
     "date": "2026-09-24T18:01:28Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-14T15:56:20Z",
+    "summary": "2026-12-14T15:56:20Z"
    },
    "notes": "detected 2026-12-15 via prescan; literal source: 15 December 2026 | [2026-12-14] (run-20261214-121659) Pack detected (15 file(s)) + analysed -> summaries/QWO_2026-12-15.md. Papers alert pending send.",
    "last_verified": "2026-12-14T12:21:24Z",
@@ -45896,18 +45907,27 @@
    "date": "2026-12-17",
    "title": "Trust Board Meeting",
    "source_url": "https://www.whittington.nhs.uk/default.asp?c=20208",
-   "papers_url": null,
-   "pack_files": [],
-   "status": "date_found",
+   "papers_url": "https://www.whittington.nhs.uk/default.asp?c=20208",
+   "pack_files": [
+    {
+     "url": "https://www.whittington.nhs.uk/document.ashx?id=16396",
+     "title": "Board Papers 17 December.pdf",
+     "size": 13053046,
+     "pages": 327,
+     "first_seen": "2026-12-14T15:49:46Z"
+    }
+   ],
+   "status": "analysed",
    "first_seen": "2026-10-29T13:01:39Z",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-14T15:49:46Z",
    "alerts_sent": {
     "date": "2026-10-29T14:04:45Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-14T15:56:20Z",
+    "summary": "2026-12-14T15:56:20Z"
    },
-   "notes": "Literal on page: '17 December 2026 (new date)'. Replaces 26 Nov 2026, which the page no longer lists (26 Nov retracted this run, never alerted). Detected 2026-10-29 (run-20261029-124159). | [2026-12-14] (run-20261214-121659) Papers check: nothing_yet. Page lists '17 December 2026 (new date)' with no download link; meeting is in the future.",
-   "last_verified": "2026-12-14T12:21:24Z"
+   "notes": "Literal on page: '17 December 2026 (new date)'. Replaces 26 Nov 2026, which the page no longer lists (26 Nov retracted this run, never alerted). Detected 2026-10-29 (run-20261029-124159). | [2026-12-14] (run-20261214-121659) Papers check: nothing_yet. Page lists '17 December 2026 (new date)' with no download link; meeting is in the future. | [2026-12-14] (run-20261214-121659, second search) Pack found at document.ashx?id=16396 (extension-less link, missed by extract_board_html first pass). Analysed.",
+   "last_verified": "2026-12-14T12:21:24Z",
+   "summary_path": "summaries/RKE_2026-12-17.md"
   },
   {
    "id": "RKB:2026-12-03",
@@ -49567,8 +49587,8 @@
    "last_verified": "2026-12-14T12:21:24Z",
    "alerts_sent": {
     "date": "2026-11-30T11:36:17Z",
-    "papers": null,
-    "summary": null
+    "papers": "2026-12-14T15:56:20Z",
+    "summary": "2026-12-14T15:56:20Z"
    },
    "notes": "[2026-11-27] Detected via prescan_literal (run-20261127-100313); literal evidence: ouTube channel . Our next Board meeting in public: Thursday 17 December 2026: 10.00 – 13.00, Portland House, Worthing Members of the pub | [2026-12-14] (run-20261214-121659) Pack detected (1 file(s)) + analysed -> summaries/RX2_2026-12-17.md. Papers alert pending send.",
    "detected_method": "prescan_literal",
@@ -51234,18 +51254,18 @@
    "date": "2026-12-02",
    "title": "Board meeting",
    "source_url": "watchlist pack: ROH meeting book November 2026",
-   "papers_url": null,
+   "papers_url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers",
    "pack_files": [],
    "status": "date_found",
    "first_seen": "2026-12-08T10:52:31Z",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-14T15:49:46Z",
    "last_verified": "2026-12-08T10:52:31Z",
    "alerts_sent": {
     "date": null,
     "papers": null,
     "summary": null
    },
-   "notes": "[2026-12-08] Detected (pack, run-20261208-103334); literal evidence: CLOSE: Date of next meeting: Wednesday, 2 December 2026 @ 09:00 | [2026-12-14] (run-20261214-121659) Papers check: nothing_yet. Page only shows annual board-paper compilations (2013-2022 etc.) with no 2026 documents or Dec 2026 meeting book.",
+   "notes": "[2026-12-08] Detected (pack, run-20261208-103334); literal evidence: CLOSE: Date of next meeting: Wednesday, 2 December 2026 @ 09:00 | [2026-12-14] (run-20261214-121659) Papers check: nothing_yet. Page only shows annual board-paper compilations (2013-2022 etc.) with no 2026 documents or Dec 2026 meeting book. | [2026-12-14] (run-20261214-121659, second search) Date literal in Nov meeting book. 2026 books live at https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers (server-rendered folder, not a JS dropdown); 6 books listed, newest November; no December book yet.",
    "detected_method": "pack",
    "_new_run": "run-20261208-103334",
    "date_source": "pack"
@@ -52303,7 +52323,7 @@
    "last_checked": "2026-12-14T12:30:58Z",
    "last_verified": "2026-12-14T12:30:58Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-14T15:56:20Z",
     "papers": null,
     "summary": null
    },
@@ -52325,7 +52345,7 @@
    "last_checked": "2026-12-14T12:30:58Z",
    "last_verified": "2026-12-14T12:30:58Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-14T15:56:20Z",
     "papers": null,
     "summary": null
    },
@@ -52347,7 +52367,7 @@
    "last_checked": "2026-12-14T12:30:58Z",
    "last_verified": "2026-12-14T12:30:58Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-14T15:56:20Z",
     "papers": null,
     "summary": null
    },
@@ -52369,7 +52389,7 @@
    "last_checked": "2026-12-14T12:30:58Z",
    "last_verified": "2026-12-14T12:30:58Z",
    "alerts_sent": {
-    "date": null,
+    "date": "2026-12-14T15:56:20Z",
     "papers": null,
     "summary": null
    },

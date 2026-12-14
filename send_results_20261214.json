@@ -1,0 +1,58 @@
+[
+ {
+  "to": "ella.devereux@hsj.co.uk",
+  "subject": "[Board paper machine] 4 new meeting date(s) detected",
+  "id": "dates:ella",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "henry.anderson@hsj.co.uk",
+  "subject": "[PAPERS] West Yorkshire ICB board \u2014 Tuesday 15 December 2026 \u2014 8 leads",
+  "id": "papers:QWO_2026-12-15:henry",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[PAPERS] Sussex Partnership NHS Foundation Trust board \u2014 Thursday 17 December 2026 \u2014 9 leads",
+  "id": "papers:RX2_2026-12-17:alison",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[PAPERS] Whittington Health NHS Trust board \u2014 Thursday 17 December 2026 \u2014 4 leads",
+  "id": "papers:RKE_2026-12-17:matt-discombe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "henry.anderson@hsj.co.uk",
+  "subject": "[PAPERS \u2014 SUPPLEMENT] Northern Lincolnshire and Goole / Hull joint board \u2014 Thursday 10 December 2026 \u2014 re-uploaded pack, 1 new lead",
+  "id": "papers_supplement:RJL_2026-12-10:henry",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "nick.kituno@hsj.co.uk",
+  "subject": "[Board paper machine] 1 meeting(s) withdrawn \u2014 please delete from your calendar",
+  "id": "withdrawn:nick",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "joe.talora@hsj.co.uk",
+  "subject": "[Board paper machine] 1 meeting(s) withdrawn \u2014 please delete from your calendar",
+  "id": "withdrawn:joe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "henry.anderson@hsj.co.uk",
+  "subject": "[Board paper machine] Run report \u2014 14 Dec 2026 \u2014 4 dates, 3 packs + 1 supplement, 1 org needs attention",
+  "id": "runreport:henry",
+  "ok": true,
+  "err": ""
+ }
+]

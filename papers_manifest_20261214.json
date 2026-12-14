@@ -22,5 +22,17 @@
   "_meeting_ids": [
    "RX2:2026-12-17"
   ]
+ },
+ {
+  "id": "papers:RKE_2026-12-17:matt-discombe",
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[PAPERS] Whittington Health NHS Trust board — Thursday 17 December 2026 — 4 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261214_matt-discombe_papers_RKE_2026-12-17.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RKE_2026-12-17.md"
+  ],
+  "_meeting_ids": [
+   "RKE:2026-12-17"
+  ]
  }
 ]
