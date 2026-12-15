@@ -1,3 +1,18 @@
+## 2026-12-15: Extractor now reads two more extension-less link types; ROH pointed at its 2026 folder
+
+Two fixes from the 14 Dec second search, at Henry's request.
+
+- `extract_board_html.py` now treats ASP.NET `document.ashx?id=N` links (Whittington) and Joomla DOCman links ending
+  `/NNN-slug/file` (ROH) as documents. Tested live: Whittington's board page now gives 35 document links, including the
+  17 Dec pack the first pass missed; ROH's 2026 folder gives its 6 meeting books (before: 0 on both).
+  `test_extract_dates.py` passes. Other sites that use `.ashx` links may show newly visible old files on the next
+  run: check them against `summaries/` and baseline them, don't alert.
+- ROH (RRJ): the org record and the watchlist now point at
+  `roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers` (previous URLs kept as
+  `_previous_url` / `_previous_papers_url`). The watchlist's known files are stored without `/file`, so the `/file`
+  form of all 146 was added to the baseline; a live check shows none of the 6 books looks new. ROH opens a new
+  folder each year: move both URLs to `2027-board-papers` when it appears.
+
 ## 2026-12-14: 14 Dec sweep sent - 8/8 emails, after a second search for missing papers and a Hull/NLAG re-read
 
 Henry asked for three things before the send: check the missing packs weren't elsewhere on the trusts' sites, re-read

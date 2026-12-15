@@ -2159,7 +2159,7 @@
   },
   {
    "ods_code": "RRJ",
-   "papers_url": "https://roh.nhs.uk/about-us/corporate-information/statutory-documents",
+   "papers_url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers",
    "last_checked": "2026-12-14T12:30:58Z",
    "known_files": [
     {
@@ -2891,9 +2891,886 @@
      "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/roh-health-inequalities-annual-reports/536-roh-health-inequalities-annual-report-2025-26",
      "title": "ROH Health Inequalities Annual Report 2025 26",
      "first_seen": "2026-12-11T15:36:04Z"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers/462-01-meeting-book-trust-board-public-website-february-2026/file",
+     "title": "01. Meeting Book Trust Board (Public) Website February 2026",
+     "first_seen": "2026-06-09T19:04:38",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers/490-02-meeting-book-trust-board-public-website-april-2026/file",
+     "title": "02 Meeting Book Trust Board (Public) Website April 2026",
+     "first_seen": "2026-06-09T19:04:38",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2025-board-papers/421-11-meeting-book-trust-board-november-in-public/file",
+     "title": "11. Meeting Book - Trust Board November (In Public) 2025",
+     "first_seen": "2026-06-09T19:04:38",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2025-board-papers/407-09-meeting-book-trust-board-public-september/file",
+     "title": "09 Meeting Book Trust Board (Public) September 2025",
+     "first_seen": "2026-06-09T19:04:38",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2025-board-papers/396-07-meeting-book-trust-board-public-july/file",
+     "title": "07 Meeting Book Trust Board (Public) July 2025",
+     "first_seen": "2026-06-09T19:04:38",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2025-board-papers/389-06-meeting-book-trust-board-public-june/file",
+     "title": "06 Meeting Book Trust Board (Public) June 2025",
+     "first_seen": "2026-06-09T19:04:38",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2025-board-papers/385-05-meeting-book-trust-board-public-may/file",
+     "title": "05 Meeting Book Trust Board (Public) May 2025",
+     "first_seen": "2026-06-09T19:04:38",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2025-board-papers/399-04-meeting-book-trust-board-public-april/file",
+     "title": "04 Meeting Book Trust Board (Public) April 2025",
+     "first_seen": "2026-06-09T19:04:38",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2025-board-papers/397-03-meeting-book-trust-board-public-march-1/file",
+     "title": "03 Meeting Book Trust Board (Public) March 2025",
+     "first_seen": "2026-06-09T19:04:38",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2025-board-papers/375-01-january-2025-1/file",
+     "title": "02. February 2025 Meeting Book - Trust Board (Public)",
+     "first_seen": "2026-06-09T19:04:38",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/this-years-board-papers-1/234-january-2023/file",
+     "title": "01. January 2023",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/this-years-board-papers-1/233-february-2023/file",
+     "title": "02. February 2023",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/this-years-board-papers-1/247-march-2023/file",
+     "title": "03. March 2023",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/this-years-board-papers-1/256-april-2023/file",
+     "title": "04. April 2023",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/this-years-board-papers-1/262-5-may-2023/file",
+     "title": "05. May 2023",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/this-years-board-papers-1/265-5-may-council-of-governors/file",
+     "title": "05. May 2023 - Council of Governors",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/this-years-board-papers-1/282-6-june-2023/file",
+     "title": "06. June 2023",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/this-years-board-papers-1/286-july-2023/file",
+     "title": "07. July 2023",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/this-years-board-papers-1/291-9-september/file",
+     "title": "09. September 2023",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/this-years-board-papers-1/294-10-october-2023/file",
+     "title": "10. October 2023",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/this-years-board-papers-1/300-11-november-2023/file",
+     "title": "11. November 2023",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/this-years-board-papers-1/301-11-november-2023-council-of-governors/file",
+     "title": "11. November 2023 - Council of Governors",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/this-years-board-papers-1/312-12-december-2023/file",
+     "title": "12. December 2023",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2024-board-papers/323-01-january-2024-council-of-governors/file",
+     "title": "01. January 2024 - Council of Governors",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2024-board-papers/325-02-february-2024/file",
+     "title": "02. February 2024",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2024-board-papers/330-03-march-2024/file",
+     "title": "03. March 2024",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2024-board-papers/336-04-april-2024/file",
+     "title": "04. April 2024",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2024-board-papers/337-05-april-2024-council-of-governors/file",
+     "title": "04. April 2024 - Council of Governors",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2024-board-papers/339-06-may-2024/file",
+     "title": "05. May 2024",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2024-board-papers/341-06-june/file",
+     "title": "06. June 2024",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2024-board-papers/349-meeting-book-trust-board-public-1/file",
+     "title": "07. July 2024",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2024-board-papers/355-09-september-2024/file",
+     "title": "09. September 2024",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2024-board-papers/356-10-october-2024/file",
+     "title": "10. October 2024",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2024-board-papers/360-11-november-2024/file",
+     "title": "11. November 2024",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2024-board-papers/368-12-december-2024/file",
+     "title": "12. December 2024",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers/492-03-meeting-book-trust-board-public-june/file",
+     "title": "03 Meeting Book - Trust Board (Public) June 2026",
+     "first_seen": "2026-06-24T12:00:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/476-trust-board-minutes-2012-01-january/file",
+     "title": "Trust Board Minutes   2012   01 January",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/477-trust-board-minutes-2012-02-february/file",
+     "title": "Trust Board Minutes   2012   02 February",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/478-trust-board-minutes-2012-03-march/file",
+     "title": "Trust Board Minutes   2012   03 March",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/479-trust-board-minutes-2012-04-apri/file",
+     "title": "Trust Board Minutes   2012   04 Apri",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/480-trust-board-minutes-2012-05-may/file",
+     "title": "Trust Board Minutes   2012   05 May",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/481-trust-board-minutes-2012-06-june/file",
+     "title": "Trust Board Minutes   2012   06 June",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/482-trust-board-minutes-2012-07-july/file",
+     "title": "Trust Board Minutes   2012   07 July",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/483-trust-board-minutes-2012-09-september/file",
+     "title": "Trust Board Minutes   2012   09 September",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/484-trust-board-minutes-2012-10-october/file",
+     "title": "Trust Board Minutes   2012   10 October",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/485-trust-board-minutes-2012-12-december/file",
+     "title": "Trust Board Minutes   2012   12 December",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/486-trust-board-minutes-2013-01-january/file",
+     "title": "Trust Board Minutes   2013   01 January",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/487-trust-board-minutes-2013-03-march/file",
+     "title": "Trust Board Minutes   2013   03 March",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/488-trust-board-minutes-2013-05-may/file",
+     "title": "Trust Board Minutes   2013   05 May",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/archive/489-trust-board-minutes-2013-07-july/file",
+     "title": "Trust Board Minutes   2013   07 July",
+     "first_seen": "2026-06-29T09:44:06Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers/501-meeting-book-trust-board-public-july-101404-2/file",
+     "title": "04 Meeting Book - Trust Board (Public) July",
+     "first_seen": "2026-07-16T10:06:00Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-general-meeting-minutes/366-roh-agm-2023-minutes/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-general-meeting-minutes/417-2024-agm-minutes/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/1-roh-annual-report-2015-2016/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/10-roh-annual-report-2018-2019/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/11-roh-annual-report-2019-2020/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/12-roh-annual-report-2020-2021/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/197-roh-annual-report-2021-2022/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/2-roh-annual-report-2009-2010/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/3-roh-annual-report-2010-2011/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/302-roh-annual-report-2022-2023/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/364-roh-annual-report-2023-2024/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/4-roh-annual-report-2011-2012/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/413-annual-report-and-accounts-2024-25/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/5-roh-annual-report-2012-2013/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/6-roh-annual-report-2013-2014/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/7-roh-annual-report-2014-2015/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/8-roh-annual-report-2016-2017/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/9-roh-annual-report-2017-2018/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/apprenticeship-levy/243-roh-apprenticeship-levy-report-2017-2018/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/apprenticeship-levy/244-roh-apprenticeship-levy-report-2018-2019/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/apprenticeship-levy/245-roh-apprenticeship-levy-report-2019-2020/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/apprenticeship-levy/246-roh-apprenticeship-levy-report-2021-2022/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/complaints-annual-report/370-patient-experience-annual-report-2023-2024/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/complaints-annual-report/65-annual-complaints-and-patient-experience-report-2021-2022-1/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/complaints-annual-report/66-annual-complaints-and-patient-experience-report-2020-2021/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/infection-prevention-control-ipc-report/226-infection-prevention-and-control-annual-report-2021-22/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/infection-prevention-control-ipc-report/327-ipc-annual-report-2022-23-1/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/infection-prevention-control-ipc-report/408-infection-prevention-and-control-annual-report-2024-25/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/infection-prevention-control-ipc-report/61-infection-prevention-and-control-annual-report-2019-20/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/infection-prevention-control-ipc-report/67-infection-prevention-and-control-annual-report-2020-21/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/provider-selection-regime-annual-summary/514-provider-selection-regime-annual-summary-2025-2026/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/15-roh-quality-account-2007-2008/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/16-roh-quality-account-2008-2009/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/17-roh-quality-account-2009-2010/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/18-roh-quality-account-2010-2011/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/19-roh-quality-account-2011-2012/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/20-roh-quality-account-2012-2013/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/21-roh-quality-account-2013-2014/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/22-roh-quality-account-2014-2015/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/23-roh-quality-account-2016-2017/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/24-roh-quality-account-2019-2020/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/25-roh-quality-account-2020-2021/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/26-roh-quality-account-2021-2022/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/285-roh-quality-account-2022-2023/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/348-roh-quality-account-2023-2024/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/395-roh-quality-account-2024-2025/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/quality-account/518-quality-account-2025-26/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/safeguarding-annual-report/211-safeguarding-annual-report-2021-2022/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/safeguarding-annual-report/212-safeguarding-annual-report-2020-2021/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/safeguarding-annual-report/292-vulnerabilities-annual-report-2022-23/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/safeguarding-annual-report/293-safeguarding-annual-report-2022-2023/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/safeguarding-annual-report/313-safeguarding-annual-report-2022-23/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/safeguarding-annual-report/392-safeguarding-annual-report-2024-2025/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/safeguarding-annual-report/393-trust-vulnerabilties-annual-report-2024-2025/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/safeguarding-annual-report/519-vulnerabilities-annual-report-2025-26/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/safeguarding-annual-report/520-safeguarding-annual-report-2025-26/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/edi-annual-reports/219-roh-equality-and-diversity-report-2021-2022/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/edi-annual-reports/27-roh-equality-and-diversity-report-2016-2017/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/edi-annual-reports/28-roh-equality-and-diversity-report-2017-2018/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/edi-annual-reports/29-roh-equality-and-diversity-report-2018-2019/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/edi-annual-reports/297-roh-equality-and-diversity-report-2022-2023/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/edi-annual-reports/30-roh-equality-and-diversity-report-2019-2020/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/edi-annual-reports/31-roh-equality-and-diversity-report-2020-2021/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/edi-annual-reports/390-roh-equality-and-diversity-report-2024/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/edi-annual-reports/496-roh-equality-and-diversity-report-2025-v2/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/eds/329-nhs-equality-delivery-system-2023/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/eds/380-nhs-equality-delivery-system-2024/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/eds/467-nhs-equality-delivery-system-2025/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/gender-pay-gap/258-gender-pay-gap-report-2021-22-snapshot-date-march-2022/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/gender-pay-gap/335-gender-pay-gap-report-2023/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/gender-pay-gap/381-gender-pay-gap-report-2024/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/gender-pay-gap/473-gender-pay-gap-2025/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/gender-pay-gap/68-gender-pay-gap-report-2021-22/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/gender-pay-gap/69-gender-pay-gap-report-2019-20/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/wdes-workforce-disability-equality-standard-reports/220-wdes-report-2020-2021/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/wdes-workforce-disability-equality-standard-reports/221-wdes-report-2019-20/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/wdes-workforce-disability-equality-standard-reports/222-wdes-data-action-plan-october-22/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/wdes-workforce-disability-equality-standard-reports/298-wdes-report-2022-2023/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/wdes-workforce-disability-equality-standard-reports/362-wdes-report-2023-2024/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/wdes-workforce-disability-equality-standard-reports/415-wdes-report-2024-2025/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/wdes-workforce-disability-equality-standard-reports/71-workforce-disability-equality-standards-wdes-2019-20/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/wres-workforce-race-equality-standard-reports/223-wres-data-action-plan-2022/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/wres-workforce-race-equality-standard-reports/224-wres-report-2020-2021/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/wres-workforce-race-equality-standard-reports/225-wres-report-2019-20/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/wres-workforce-race-equality-standard-reports/299-wres-report-2022-2023/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/wres-workforce-race-equality-standard-reports/363-wres-report-2023-2024/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/equality-and-diversity-report/wres-workforce-race-equality-standard-reports/416-wres-report-2024-2025/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/foundation-trust-documents/331-roh-provider-licence/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/foundation-trust-documents/59-declaration-of-compliance-with-the-terms-of-our-licence-2022/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/foundation-trust-documents/72-roh-foundation-trust-constitution/file",
+     "title": "",
+     "first_seen": "2026-10-22T09:30:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers/524-05-meeting-book-trust-board-public-september-2026/file",
+     "title": "05. Meeting Book Trust Board (Public) September 2026",
+     "first_seen": "2026-12-08T20:24:46Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers/525-06-meeting-book-trust-board-public-november-2026/file",
+     "title": "06. Meeting Book Trust Board (Public) November 2026",
+     "first_seen": "2026-12-08T20:24:46Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/foundation-trust-documents/523-roh-foundation-trust-constitution-1/file",
+     "title": "ROH Foundation Trust Constitution",
+     "first_seen": "2026-12-11T15:36:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/annual-report1/537-roh-annual-report-2025-2026/file",
+     "title": "ROH Annual Report 2025 2026",
+     "first_seen": "2026-12-11T15:36:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
+    },
+    {
+     "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/annual-reporting2/roh-health-inequalities-annual-reports/536-roh-health-inequalities-annual-report-2025-26/file",
+     "title": "ROH Health Inequalities Annual Report 2025 26",
+     "first_seen": "2026-12-11T15:36:04Z",
+     "baseline_note": "2026-12-15 /file variant of an already-known document"
     }
    ],
-   "notes": "[2026-08-03] No change since 16 July; latest board paper still doc 501 (July 2026). Note the deterministic extractor returns 0 pdf_links here even under --playwright, because ROH links are extension-less /doc-men-hidden/ paths - diff raw HTML hrefs filtered on '/board-papers/' instead. | [2026-05-27] Low-confidence URL — kept as-is. Reason: Statutory documents page lists past 2026 board packs (Feb, Apr) but no forward dates page found on the ROH site. News-events page does not list bo [2026-06-29] Baselined 14 pre-existing archive file(s) into known_files (first proper baseline; not new packs). [2026-07-16] New July 2026 meeting book (doc 501) detected; day-of-month not in filename. DATE-UNKNOWN papers alert sent to Caitlin; org stays on watchlist. [2026-08-13] No change: latest board paper still doc 501 (July 2026). Extractor returns 0 even under --playwright (extension-less /doc-men-hidden/ links); WebFetch is the working cross-check here. | [2026-08-17] requests fetch returned 0 links (blocked/JS shell); escalated to WebFetch - latest pack still July 2026 or older, nothing new. | [2026-09-15] [2026-09-15] No change: 51 links, latest still doc 501 (July 2026). Confirmed working method is fetch_with_playwright.py --html then filter raw hrefs on '/board-papers/'. || 2026-09-17: poll returned ZERO document links even after Playwright + --follow-landing; this org holds 51 known files, so an empty read is a fetch failure, not evidence that papers were withdrawn. No alert raised and no baseline written from this read. | [2026-10-01] No change: 2026 tab still stops at the July meeting book, which gives 'Date of next meeting: Wednesday, 9 September 2026' (past). No September pack published."
+   "notes": "[2026-12-15] url set to the 2026 year folder (https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers). The parent board-papers page only lists year folders; the folder page is server-rendered (not a JS dropdown) and lists each meeting book as a DOCman link ending /file, which extract_board_html.py now recognises (6 books found). ROH opens a new folder each year: when a 2027-board-papers folder appears (first 2027 book, likely Feb), move url to it. Baselined the /file variant of every known document (146) so none looks new. | [2026-08-03] No change since 16 July; latest board paper still doc 501 (July 2026). Note the deterministic extractor returns 0 pdf_links here even under --playwright, because ROH links are extension-less /doc-men-hidden/ paths - diff raw HTML hrefs filtered on '/board-papers/' instead. | [2026-05-27] Low-confidence URL — kept as-is. Reason: Statutory documents page lists past 2026 board packs (Feb, Apr) but no forward dates page found on the ROH site. News-events page does not list bo [2026-06-29] Baselined 14 pre-existing archive file(s) into known_files (first proper baseline; not new packs). [2026-07-16] New July 2026 meeting book (doc 501) detected; day-of-month not in filename. DATE-UNKNOWN papers alert sent to Caitlin; org stays on watchlist. [2026-08-13] No change: latest board paper still doc 501 (July 2026). Extractor returns 0 even under --playwright (extension-less /doc-men-hidden/ links); WebFetch is the working cross-check here. | [2026-08-17] requests fetch returned 0 links (blocked/JS shell); escalated to WebFetch - latest pack still July 2026 or older, nothing new. | [2026-09-15] [2026-09-15] No change: 51 links, latest still doc 501 (July 2026). Confirmed working method is fetch_with_playwright.py --html then filter raw hrefs on '/board-papers/'. || 2026-09-17: poll returned ZERO document links even after Playwright + --follow-landing; this org holds 51 known files, so an empty read is a fetch failure, not evidence that papers were withdrawn. No alert raised and no baseline written from this read. | [2026-10-01] No change: 2026 tab still stops at the July meeting book, which gives 'Date of next meeting: Wednesday, 9 September 2026' (past). No September pack published.",
+   "_previous_papers_url": "https://roh.nhs.uk/about-us/corporate-information/statutory-documents"
   },
   {
    "ods_code": "RXE",

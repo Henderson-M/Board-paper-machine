@@ -72,11 +72,19 @@ DOC_EXTS = (".pdf", ".docx", ".doc", ".xlsx", ".xls", ".pptx", ".ppt")
 #   /download_file/<uuid>/258    (CNTW)
 #   /seecmsfile/?id=8713         (York & Scarborough)
 #   /download/july-2026.pdf      (Homerton — also caught by extension)
+#   /document.ashx?id=16396      (Whittington — ASP.NET handler)
+#   /525-06-meeting-book-.../file (ROH — Joomla DOCman)
 # Missing these caused real packs to be dropped on the 2026-07-23 run (WebFetch
 # happened to catch them; the extractor did not). Match on the path only.
+# Whittington's 17 Dec 2026 pack was missed on the 2026-12-14 first pass because
+# document.ashx was not matched; a second search found it.
 _DOWNLOAD_HANDLER_RE = re.compile(
     r"/(?:download[-_]?attachment|download[-_]?file|downloadfile"
-    r"|seecmsfile|getfile|servefile|attachment)\b|/download/",
+    r"|seecmsfile|getfile|servefile|attachment)\b|/download/"
+    r"|/(?:document|documents|download|getdocument|file|getfile)\.ashx$"
+    # Joomla DOCman: /doc-men-hidden/.../2026-board-papers/525-06-meeting-book-.../file
+    # (ROH). The folder page lists only these; without this the extractor saw 0 documents.
+    r"|/\d+-[^/]+/file$",
     re.I)
 
 # Some CMSs never link a document directly. Instead each pack gets its own HTML
