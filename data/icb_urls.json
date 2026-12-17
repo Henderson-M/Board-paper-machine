@@ -348,8 +348,8 @@
   "url_root": "https://www.norfolkandsuffolk.icb.nhs.uk",
   "cluster_id": null,
   "cluster_meeting_url": null,
-  "notes": "Formed 1 April 2026 from Norfolk and Waveney (QMM, improvinglivesnw.org.uk) plus the Suffolk parts of former Suffolk and North East Essex (QJG, suffolkandnortheastessex.icb.nhs.uk). Predecessor sites still host historical packs. [2026-07-16] 15 Jul 2026 meeting excluded (past) || existing_pack_files was empty and status was 'date_found' (not 'analysed') for this meeting, unlike the rest of this batch - treated the 3 documents found as the (not-yet-held) pack rather than as supplementary additions.",
-  "schedule_url": null
+  "notes": "[2026-12-17] schedule_url set to https://www.norfolkandsuffolk.icb.nhs.uk/events/ (probe: ok_schedule). Previous: none | Formed 1 April 2026 from Norfolk and Waveney (QMM, improvinglivesnw.org.uk) plus the Suffolk parts of former Suffolk and North East Essex (QJG, suffolkandnortheastessex.icb.nhs.uk). Predecessor sites still host historical packs. [2026-07-16] 15 Jul 2026 meeting excluded (past) || existing_pack_files was empty and status was 'date_found' (not 'analysed') for this meeting, unlike the rest of this batch - treated the 3 documents found as the (not-yet-held) pack rather than as supplementary additions.",
+  "schedule_url": "https://www.norfolkandsuffolk.icb.nhs.uk/events/"
  },
  {
   "ods_code": "QMF",

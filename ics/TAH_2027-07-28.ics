@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:TAH-2027-07-28@board-paper-machine.hsj
+DTSTAMP:20261217T173125Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Sheffield Health and Social Care NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+URL:https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+END:VEVENT
+END:VCALENDAR

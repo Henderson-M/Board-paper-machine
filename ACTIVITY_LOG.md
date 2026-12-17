@@ -1,3 +1,33 @@
+## 2026-12-17: Full sweep - 1 pack summary, 34 new dates, nothing sent
+
+Henry asked for a run on Thu 17 Dec. Fetched origin first (0/0). `prescan.py` resolved 152 of 239 orgs; 56 more were
+known no-schedule orgs. Four Sonnet agents covered the rest: two read the 21 orgs the pre-scan could not, one checked
+the five in-window meetings with no pack, and one read nine watchlist pages that returned no links to a plain fetch.
+The other 38 watchlist pages were read deterministically. Re-verify checked 91 dates: 71 confirmed, 5 flagged, all
+five the known false alarms (Barnsley, Blackpool, ESNEFT, UHB x2).
+
+**Packs:** 1 analysed on Fable: East Midlands Ambulance 22 Dec (agenda + 9 papers; patient story, F&P committee
+record and reference docs not yet posted). Headline: a December cyber incident with "a resulting data breach".
+Quotes spot-checked against the text. Dorset's 8 Dec pack was re-uploaded as V3 (V2 now 404s); every quote in the
+8 Dec summary is in V3, so it was recorded, not re-analysed. Nothing new on the watchlist; old ENHT pages, a Frimley
+terms of reference and a Calderdale annual-report page were baselined into `known_files`.
+
+**Dates:** 34 to alert: Sheffield Health Partnership x8 (incl. 31 Mar, held since May but never alerted), West
+Yorkshire ICB 23 Mar, Nottinghamshire Healthcare x6, Royal Papworth x6, GOSH x7, ELFT 28 Jan, Royal Berkshire x4
+(board only; governor and membership meetings dropped), Surrey and Sussex 14 Jan. Quietly retracted (never alerted):
+Sheffield 24 Jan 2027 (trust corrected its Sunday typo to 27 Jan) and ELFT 26 Jan 2027 (page says 28 Jan). Not
+recorded: page print/review stamps, TEWV and UH Sussex question deadlines, Countess of Chester members' meeting,
+Humber 25 Jul 2027 (Sunday), Newcastle "Friday 1 September", UHB event, Salisbury page heading date. Airedale lists
+"Wednesday 4 March 2027" (a Thursday) - flagged to Henry.
+
+**Fixes:** Norfolk and Suffolk ICB `schedule_url` set to its events page (the board page lists only past meetings).
+`org_urls.py set` defaults to `--field url`; first attempt overwrote `url` by mistake and was reverted before commit.
+
+**Health:** 0 broken, 0 degraded. Aged out without papers (reported once): WMAS 25 Nov, Cheshire and Wirral 25 Nov.
+
+**Still to do:** Henry approves the send. Manifests: `dates_`, `papers_` and `runreport_manifest_20261217.json`
+(9 emails, dry-run checked).
+
 ## 2026-12-15: Extractor now reads two more extension-less link types; ROH pointed at its 2026 folder
 
 Two fixes from the 14 Dec second search, at Henry's request.

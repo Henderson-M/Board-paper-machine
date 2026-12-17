@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RGM-2027-01-07@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Royal Papworth Hospital NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings
+URL:https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RGM-2027-02-04@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Royal Papworth Hospital NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings
+URL:https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RGM-2027-03-04@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Royal Papworth Hospital NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings
+URL:https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RGM-2027-04-01@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Royal Papworth Hospital NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings
+URL:https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RGM-2027-05-06@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Royal Papworth Hospital NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings
+URL:https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:RGM-2027-06-03@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Royal Papworth Hospital NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings
+URL:https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings
+END:VEVENT
+END:VCALENDAR

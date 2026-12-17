@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:RHA-2027-01-21@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Nottinghamshire Healthcare NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership
+URL:https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership
+END:VEVENT
+BEGIN:VEVENT
+UID:RHA-2027-03-18@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Nottinghamshire Healthcare NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership
+URL:https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership
+END:VEVENT
+BEGIN:VEVENT
+UID:RHA-2027-05-20@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Nottinghamshire Healthcare NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership
+URL:https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership
+END:VEVENT
+BEGIN:VEVENT
+UID:RHA-2027-07-15@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Nottinghamshire Healthcare NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership
+URL:https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership
+END:VEVENT
+BEGIN:VEVENT
+UID:RHA-2027-09-16@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Nottinghamshire Healthcare NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership
+URL:https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership
+END:VEVENT
+BEGIN:VEVENT
+UID:RHA-2027-11-18@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Nottinghamshire Healthcare NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership
+URL:https://www.nottinghamshirehealthcare.nhs.uk/our-board-and-leadership
+END:VEVENT
+END:VCALENDAR

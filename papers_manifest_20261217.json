@@ -1,0 +1,26 @@
+[
+ {
+  "id": "papers:RX9_2026-12-22:annabelle",
+  "to": "annabelle.collins@hsj.co.uk",
+  "subject": "[PAPERS] East Midlands Ambulance Service NHS Trust board — Tuesday 22 December 2026 — 4 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261217_annabelle_papers_RX9_2026-12-22.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RX9_2026-12-22.md"
+  ],
+  "_meeting_ids": [
+   "RX9:2026-12-22"
+  ]
+ },
+ {
+  "id": "papers:RX9_2026-12-22:alison",
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[PAPERS] East Midlands Ambulance Service NHS Trust board — Tuesday 22 December 2026 — 4 leads",
+  "body_file": "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/outbox/20261217_alison_papers_RX9_2026-12-22.md",
+  "attach": [
+   "C:/Users/henry.anderson/OneDrive - HSJ Information Ltd/Documents/My assistant/projects/Board-paper-machine/summaries/RX9_2026-12-22.md"
+  ],
+  "_meeting_ids": [
+   "RX9:2026-12-22"
+  ]
+ }
+]

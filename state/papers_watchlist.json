@@ -18,7 +18,7 @@
   {
    "ods_code": "RBS",
    "papers_url": "https://www.alderhey.nhs.uk/about/publications/?type=board-papers",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.alderhey.nhs.uk/about/publications/extraordinary-trust-board-27th-june-2023/",
@@ -1346,7 +1346,7 @@
   {
    "ods_code": "RJ1",
    "papers_url": "https://www.guysandstthomas.nhs.uk/about-us/our-board/agenda-and-papers",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.guysandstthomas.nhs.uk/media/15030/Board%2Bof%2BDirectors%2Bmeeting%2Bagenda%2B-%2BWednesday%2B22%2BJuly%2B2026",
@@ -1522,6 +1522,31 @@
      "url": "https://www.guysandstthomas.nhs.uk/media/15188/Board%2Bof%2BDirectors%2Bmeeting%2Bpapers%2B-%2BWednesday%2B21%2BOctober%2B2026",
      "title": "Board of Directors meeting papers - Wednesday 21 October 2026 (PDF 7.86MB)",
      "first_seen": "2026-10-18T10:58:59Z"
+    },
+    {
+     "url": "media/15187 (21 Oct 2026 agenda)",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "media/15188 (21 Oct papers)",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "media/15030/15031 (22 Jul)",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "media/14856/14855 (29 Apr)",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "media/14747/14749 (28 Jan)",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
     }
    ],
    "notes": "[2026-08-17] Guy's and St Thomas' - publishes one forward date at a time. Added because every future date we hold for it is unverifiable. known_files is deliberately EMPTY - baseline on the first poll and raise NO alert on that pass (see Step 7b). | [2026-09-15] [2026-09-15] No new files - latest remains 22 Jul 2026. FETCH ROUTE: use WebFetch for this org. requests returns HTTP 403 and fetch_with_playwright.py returns the site's /access-forbidden page while reporting success (same 791,379-byte body whatever the URL), so extract_board_html.py reports 0 links and a live page looks dead. Baseline extended from 14 to 31 files - the 2023 and 2024 meetings plus an 'IT critical incident review' document were previously unrecorded. Next meeting 21 Oct 2026; papers not yet published. || 2026-09-17: poll returned ZERO document links even after Playwright + --follow-landing; this org holds 31 known files, so an empty read is a fetch failure, not evidence that papers were withdrawn. No alert raised and no baseline written from this read. | [2026-10-01] Deterministic poll returned 0 links (access-forbidden shell). Date agent read the page with headed real Chrome: next meeting 21 October 2026, no new papers. | [2026-10-18] 2026-10-18: 21 Oct 2026 agenda (media/15187) and papers (media/15188) now published. | [2026-10-29] Poll blocked again (Access forbidden to headless Chromium)."
@@ -1529,7 +1554,7 @@
   {
    "ods_code": "RN3",
    "papers_url": "https://www.gwh.nhs.uk/about-us/trust-board/board-meetings/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.gwh.nhs.uk/media/2kjjakla/150126-trust-board-agenda-papers.pdf",
@@ -1817,7 +1842,7 @@
   {
    "ods_code": "RN7",
    "papers_url": "https://www.dgt.nhs.uk/about-us/trust-management/trust-boardmanagement/trust-board-minutesagendas/navigate/68487/27541",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.dgt.nhs.uk/download_file/27376/289",
@@ -1848,6 +1873,36 @@
      "url": "https://www.dgt.nhs.uk/download_file/ed050e05-c7b4-4d99-a320-e674ed06a58f/289",
      "title": "Trust Board Papers - December 2026",
      "first_seen": "2026-12-08T20:24:46Z"
+    },
+    {
+     "url": "download_file/27376 Oct 2026",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "26953 Aug",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "26417 Jun",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "26243 Apr",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "25509 Feb",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "ed050e05-... Dec 2026",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
     }
    ],
    "notes": "added 2026-09-17 by run-20260917-162940: no future-dated meeting in state after this sweep. known_files is EMPTY - the next poll must baseline it before raising any alert, or every document on the page will look new. | [2026-10-01] Document-library block ID changed from 58107 to 68487 (page edited 1 Oct 2026), so the old /navigate/58107/27541 folder URL now returns the shell with no links. Year folders are linked from the parent page: read the '2026' href there rather than hard-coding the block ID. October 2026 pack (1 Oct meeting) found and analysed; baseline now holds all five 2026 packs."
@@ -1855,7 +1910,7 @@
   {
    "ods_code": "RNZ",
    "papers_url": "https://www.salisbury.nhs.uk/about-us/the-trust-board/trust-board-meetings/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.salisbury.nhs.uk/media/fcgdest2/8-january-2026-public-trust-board-agenda.pdf",
@@ -1931,6 +1986,41 @@
      "url": "https://www.salisbury.nhs.uk/media/3tulf2nc/2026-09-03-bsw-group-board-public-agenda-papers-v1.pdf",
      "title": "BSW Hospitals Group Board 3 September 2026",
      "first_seen": "2026-12-11T15:36:04Z"
+    },
+    {
+     "url": "BSW Hospitals Group Board 5 Nov 2026",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "3 Sep",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "2 Jul 2026",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "15 Jun",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "13 May",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "5 Mar",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "8 Jan Trust Board",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
     }
    ],
    "notes": "[2026-09-10] 10 Sept 2026 meeting confirmed in state has NO pack published yet as of 2026-09-10. Also: this trust publishes an additional 'BSW Hospitals Group Board' joint-board pack in the same board-papers-2026 folder (2 July 2026 seen) - worth deciding whether the machine should track this as a second meeting stream for RNZ or leave to the BSW lead org if one is tracked separately. | [2026-08-17] Added after all four fabricated 2027 dates were retracted. Page publishes a single '2026' heading (8 Jan, 5 Mar, 13 May, 15 Jun) - all past. No forward schedule published. | [2026-09-15] [2026-09-15] No new files. The 2026 board-papers folder still holds only the five meetings up to BSW 2 July; no pack for the 10 Sept 2026 meeting, and no 2026-27 forward dates on the meetings page. Suggest changing papers_url to https://www.salisbury.nhs.uk/about-us/the-trust-board/board-papers/board-papers-2026/ - the current papers_url has zero documents on it, so it can never trigger. || 2026-09-17: poll returned ZERO document links even after Playwright + --follow-landing; this org holds 6 known files, so an empty read is a fetch failure, not evidence that papers were withdrawn. No alert raised and no baseline written from this read. | [2026-10-01] No change. board-papers-2026 folder still holds only the five meetings up to BSW 2 July; schedule page lists only 8 Jan, 5 Mar, 13 May, 15 Jun 2026. The three later dates held in state (23 Jul, 10 Sep, 24 Sep) were header-widget artefacts and are retracted. | [2026-10-18] 2026-10-18: meetings page body now publishes a schedule: 3 Sep 2026 (past, no pack in board-papers-2026), 10 Nov 2026, 7 Jan 2027, 4 Mar 2027. No new files. | [2026-12-08] Salisbury's papers page now carries BSW Hospitals Group Board packs (3 Sep, 5 Nov 2026), already analysed under RN3/RD1. No Salisbury-only board pack since 15 Jun 2026. Candidate for the BSW cluster."
@@ -1938,7 +2028,7 @@
   {
    "ods_code": "RQX",
    "papers_url": "https://www.homerton.nhs.uk/board-papers/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.homerton.nhs.uk/download/papers-january-2026.pdf?ver=47050&amp;doc=docm93jijm4n19127.pdf",
@@ -2117,7 +2207,7 @@
   {
    "ods_code": "RR7",
    "papers_url": "https://www.gatesheadhealth.nhs.uk/news/resources_type/board-papers/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.gatesheadhealth.nhs.uk/wp-content/uploads/2026/07/Board-of-Directors-Part-1-29-July-2026-v2.pdf",
@@ -2160,7 +2250,7 @@
   {
    "ods_code": "RRJ",
    "papers_url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://roh.nhs.uk/doc-men-hidden/corporate-information/board-papers/2026-board-papers/462-01-meeting-book-trust-board-public-website-february-2026",
@@ -3775,7 +3865,7 @@
   {
    "ods_code": "RXE",
    "papers_url": "https://www.rdash.nhs.uk/document-sections/board-of-directors/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.rdash.nhs.uk/wp-content/uploads/2026/07/Board-of-Directors-30.07.2026-Agenda-Pack-A.pdf",
@@ -3943,7 +4033,7 @@
   {
    "ods_code": "RBV",
    "papers_url": "https://www.christie.nhs.uk/about-us/the-foundation-trust/about-the-trust/board-of-directors-meetings",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.christie.nhs.uk/media/eh4pymcu/christie-public-board-papers-24092026.pdf",
@@ -4122,7 +4212,7 @@
   {
    "ods_code": "RX7",
    "papers_url": "https://www.nwas.nhs.uk/about/directors/board-meetings/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.nwas.nhs.uk/wp-content/uploads/2026/09/BoD-Part-1-Meeting-Pack-30.09.2026.pdf",
@@ -4310,7 +4400,7 @@
   {
    "ods_code": "RBT",
    "papers_url": "https://www.mcht.nhs.uk/about-us/board-directors/board-papers-and-minutes",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.mcht.nhs.uk/download_file/9425a926-03c5-46b4-92b2-4c6bbb8533d5/228",
@@ -4411,6 +4501,11 @@
      "url": "https://www.mcht.nhs.uk/download_file/2b121fca-1cc7-4e1a-b2f1-a8f889742648/228",
      "title": "Board of Directors Bundle Part I (Public) - 26 November 2026 v3.0",
      "first_seen": "2026-12-08T20:24:46Z"
+    },
+    {
+     "url": "download_file bundles for 2 Jun, 30 Jul, 24 Sep, 26 Nov 2026 + summaries (all known)",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
     }
    ],
    "notes": "[2026-10-01] Added: org_urls probe verdict ok_no_schedule (reads fine under Playwright, latest content 24 Sep 2026, no future dates), and every future date held in state is unverified. The deterministic extractor returns 0 document links here even under Playwright, so known_files is EMPTY: baseline on the next poll via raw anchors and raise no alert on that pass. | [2026-10-05] known_files baselined; latest is the 24 Sep 2026 bundle, already analysed 22 Sep. No alert. | [2026-10-18] 2026-10-18: host unreachable (all fetch methods timed out incl. site root). Retry next run."
@@ -4418,7 +4513,7 @@
   {
    "ods_code": "QE1",
    "papers_url": "https://www.lancashireandsouthcumbria.icb.nhs.uk/about-us/board/meetings-and-papers",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.healthierlsc.co.uk/download_file/13055/14824",
@@ -5269,6 +5364,11 @@
      "url": "https://www.healthierlsc.co.uk/download_file/12424/13861",
      "title": "Item 20 - Matters in private report.pdf",
      "first_seen": "2026-12-08T20:24:46Z"
+    },
+    {
+     "url": "landing pages per meeting; latest previous: .../previous-board-meetings/5-november-2026-board-meeting (33 healthierlsc download_file docs, all known)",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
     }
    ],
    "notes": "Baselined 2026-11-10T13:00:00Z (run-20261110-113740) from no_forward_schedule prescan - not alerted (baseline only)."
@@ -5276,7 +5376,7 @@
   {
    "ods_code": "QHL",
    "papers_url": "https://www.birminghamsolihull.icb.nhs.uk/news-and-events/events",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.birminghamsolihull.icb.nhs.uk/download_file/6431/0",
@@ -5289,7 +5389,7 @@
   {
    "ods_code": "QJ2",
    "papers_url": "https://joinedupcarederbyshire.co.uk/derbyshire-integrated-care-board/integrated-care-board-meetings/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://joinedupcarederbyshire.co.uk/download/board-meeting-papers-19-november-2026/?wpdmdl=36620&refresh=6b17df8aad5ef1796726666",
@@ -5535,6 +5635,11 @@
      "url": "https://joinedupcarederbyshire.co.uk/download/nhs-derby-and-derbyshire-ccg-governing-body-register-of-interests/?wpdmdl=8431&refresh=6b17df8b1d5531796726667",
      "title": "nhs-derby-and-derbyshire-ccg-governing-body-register-of-interests",
      "first_seen": "2026-12-08T20:24:46Z"
+    },
+    {
+     "url": "49 wpdm download links (latest: board-meeting-papers-19-november-2026 wpdmdl=36620)",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
     }
    ],
    "notes": "Baselined 2026-11-10T13:00:00Z (run-20261110-113740) from no_forward_schedule prescan - not alerted (baseline only)."
@@ -5542,7 +5647,7 @@
   {
    "ods_code": "QRL",
    "papers_url": "https://www.hantsiow.icb.nhs.uk/icb/integrated-care-board-meetings/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.hantsiow.icb.nhs.uk/download_file/3e0255bd-b697-4254-83c3-20cdeb9d673c/452",
@@ -5903,6 +6008,11 @@
      "url": "https://www.hantsiow.icb.nhs.uk/download_file/6371/452",
      "title": "4 Feb Public Board meeting papers FINAL.pdf",
      "first_seen": "2026-12-08T20:24:46Z"
+    },
+    {
+     "url": "meeting navigate pages, latest navigate/7549/23515 = 4 November 2026 (19 docs, all known)",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
     }
    ],
    "notes": "Baselined 2026-11-10T13:00:00Z (run-20261110-113740) from no_forward_schedule prescan - not alerted (baseline only)."
@@ -5910,7 +6020,7 @@
   {
    "ods_code": "QUA",
    "papers_url": "https://www.birminghamsolihull.icb.nhs.uk/news-and-events/events",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.birminghamsolihull.icb.nhs.uk/download_file/6431/0",
@@ -5923,7 +6033,7 @@
   {
    "ods_code": "RAX",
    "papers_url": "https://www.kingstonandrichmond.nhs.uk/about-us/trust-board/board-meetings",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.kingstonandrichmond.nhs.uk/download_file/force/b1d44a12-cd27-4aa9-aa7a-6f660ea594ac/354",
@@ -5951,7 +6061,7 @@
   {
    "ods_code": "RBD",
    "papers_url": "https://dchft.nhs.uk/about-us/trust-board/trust-board-meetings/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://dchft.nhs.uk/wp-content/uploads/2026/10/Oct-26-Board-of-Directors-in-Common-Part-1.pdf",
@@ -6112,6 +6222,11 @@
      "url": "https://dchft.nhs.uk/wp-content/uploads/2026/12/Board-of-Directors-Part-1-Paper-Pack-V2.pdf",
      "title": "",
      "first_seen": "2026-12-08T20:24:46Z"
+    },
+    {
+     "url": "https://dchft.nhs.uk/wp-content/uploads/2026/12/Board-of-Directors-in-Common-Paper-Pack-Pt-1-V3.pdf",
+     "title": "Tuesday, 8 December 2026",
+     "first_seen": "2026-12-17T17:31:12Z"
     }
    ],
    "notes": "Baselined 2026-11-10T13:00:00Z (run-20261110-113740) from no_forward_schedule prescan - not alerted (baseline only)."
@@ -6119,7 +6234,7 @@
   {
    "ods_code": "RBL",
    "papers_url": "https://www.wuth.nhs.uk/about-us/who-we-are/board-meetings/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.wuth.nhs.uk/media/36573/group-board-of-directors-in-public-4-november.pdf",
@@ -6977,7 +7092,7 @@
   {
    "ods_code": "RCU",
    "papers_url": "https://www.sheffieldchildrens.nhs.uk/about-us/board-of-directors/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.sheffieldchildrens.nhs.uk/download/347/board/5223/trust-board-committee-structure.pdf",
@@ -7020,7 +7135,7 @@
   {
    "ods_code": "RDU",
    "papers_url": "https://www.fhft.nhs.uk/about-us/how-we-are-run/trust-board",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.fhft.nhs.uk/download_file/1aee53b3-1c6b-42b1-a062-755573cd6175/2265",
@@ -7091,6 +7206,11 @@
      "url": "https://www.fhft.nhs.uk/download_file/fb1e9204-46ac-4f8c-a21d-6bd91fcfd123/2265",
      "title": "Board Register of Interest Updated December 2026",
      "first_seen": "2026-12-11T15:36:04Z"
+    },
+    {
+     "url": "https://www.fhft.nhs.uk/download_file/02744cdb-6ba2-4a17-80b6-06b3e9a1f118/2265",
+     "title": "New Hospital Programme committee terms of reference",
+     "first_seen": "2026-12-17T17:31:12Z"
     }
    ],
    "notes": "Baselined 2026-11-10T13:00:00Z (run-20261110-113740) from no_forward_schedule prescan - not alerted (baseline only)."
@@ -7098,7 +7218,7 @@
   {
    "ods_code": "RDY",
    "papers_url": "https://www.dorsethealthcare.nhs.uk/about-us/trust-board",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.dorsethealthcare.nhs.uk/download_file/view/fd19add4-21ae-4e29-8b51-d7838cce701b/282",
@@ -7206,7 +7326,7 @@
   {
    "ods_code": "RFS",
    "papers_url": "https://www.chesterfieldroyal.nhs.uk/about-us/our-board-directors/board-directors-papers-meetings-and-minutes",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.chesterfieldroyal.nhs.uk/download_file/86f6a2ae-9b35-4860-8c32-1d7359f43e74/689",
@@ -7429,7 +7549,7 @@
   {
    "ods_code": "RGM",
    "papers_url": "https://royalpapworth.nhs.uk/our-hospital/how-we-are-run/our-board-directors/board-directors-meetings",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://royalpapworth.nhs.uk/download_file/view/21944/937",
@@ -9092,7 +9212,7 @@
   {
    "ods_code": "RGN",
    "papers_url": "https://www.nwangliaft.nhs.uk/trust-board/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.nwangliaft.nhs.uk/download/board-of-directors-gifts-hospitality-and-sponsorship-2026-v7pdf.pdf?ver=31658&amp;doc=docm93jijm4n17890.pdf",
@@ -9110,7 +9230,7 @@
   {
    "ods_code": "RJ2",
    "papers_url": "https://www.lewishamandgreenwich.nhs.uk/board-meetings",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.lewishamandgreenwich.nhs.uk/download/2026-10-27-trust-board-part-1-public-packpdf.pdf?ver=46064&doc=docm93jijm4n23607.pdf",
@@ -9816,6 +9936,11 @@
      "url": "https://www.lewishamandgreenwich.nhs.uk/download/10th-december-2013-minutespart1-unconfirmedpdf.pdf?ver=45466&doc=docm93jijm4n23247.pdf",
      "title": "10th December 2013 - Minutes-Part-1 unconfirmed.pdf [pdf] 250KB",
      "first_seen": "2026-12-08T20:24:46Z"
+    },
+    {
+     "url": "140 download links, all known",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
     }
    ],
    "notes": "Baselined 2026-11-10T13:00:00Z (run-20261110-113740) from no_forward_schedule prescan - not alerted (baseline only)."
@@ -9823,7 +9948,7 @@
   {
    "ods_code": "RJE",
    "papers_url": "https://www.uhnm.nhs.uk/about-us/our-board/trust-board-papers/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.uhnm.nhs.uk/media/ghunc2gp/part-1-trust-board-11-02-26.pdf",
@@ -10196,7 +10321,7 @@
   {
    "ods_code": "RJN",
    "papers_url": "https://trust.eastcheshire.nhs.uk/board/reports-and-meetings/meetings",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://trust.eastcheshire.nhs.uk/application/files/7217/8886/4182/Public_Trust_Board_September_2026_Meeting_Bundle_Numbered.pdf",
@@ -10479,7 +10604,7 @@
   {
    "ods_code": "RJZ",
    "papers_url": "https://www.kch.nhs.uk/about/how-we-are-organised/board-of-directors/minutes-and-agendas/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.kch.nhs.uk/wp-content/uploads/2026/09/KCH-Public-Board-pack-16-September-2026-v3.pdf",
@@ -10667,7 +10792,7 @@
   {
    "ods_code": "RKB",
    "papers_url": "https://www.uhcw.nhs.uk/our-organisation/trust-board-meetings/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Public%20Trust%20Board%20Combined%20Papers%201%20October%202026%20v2_compressed_compressed.pdf",
@@ -10805,7 +10930,7 @@
   {
    "ods_code": "RMY",
    "papers_url": "https://www.nsft.nhs.uk/board-papers/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://cms.nsft.nhs.uk/download/nsft-glossary-.docx?ver=4687&amp;doc=docm93jijm4n2783",
@@ -11413,7 +11538,7 @@
   {
    "ods_code": "RNQ",
    "papers_url": "https://www.kgh.nhs.uk/board-of-directors-and-board-meetings",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.kgh.nhs.uk/download/public-boards-agenda-and-reports-061126-v2pdf.pdf?ver=12333&amp;doc=docm93jijm4n5374.pdf&amp;ver=12335",
@@ -11531,7 +11656,7 @@
   {
    "ods_code": "RNS",
    "papers_url": "https://www.northamptongeneral.nhs.uk/About/Our-Trust-Board/Meeting-and-papers/Meeting-papers.aspx",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.northamptongeneral.nhs.uk/About/Our-Trust-Board/Meeting-and-papers/Downloads/2025/Boards-070225-Public-Agenda-and-Reports-Pack.pdf",
@@ -11774,7 +11899,7 @@
   {
    "ods_code": "RPG",
    "papers_url": "https://oxleas.nhs.uk/our-board/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://oxleas.nhs.uk/download/information-on-attending-meetings-of-the-board-of-directorspdf.pdf?ver=4972&amp;doc=docm93jijm4n2840.pdf",
@@ -11822,7 +11947,7 @@
   {
    "ods_code": "RQW",
    "papers_url": "https://www.pah.nhs.uk/about/board/board-papers/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.pah.nhs.uk/wp-content/uploads/2026/10/TB1.01.10.26-papers-final-v2.pdf",
@@ -12080,7 +12205,7 @@
   {
    "ods_code": "RT2",
    "papers_url": "https://www.penninecare.nhs.uk/boardmeetings",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.penninecare.nhs.uk/download_file/view/5700/243",
@@ -13008,7 +13133,7 @@
   {
    "ods_code": "RW5",
    "papers_url": "https://www.lscft.nhs.uk/about-us/board/board-papers",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.lscft.nhs.uk/download_file/fb5abae7-1ecf-4b3d-bc32-9d05ba4abe61/1439",
@@ -13216,7 +13341,7 @@
   {
    "ods_code": "RWP",
    "papers_url": "https://www.worcsacute.nhs.uk/our-trust/trust-board-meetings-2026/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.worcsacute.nhs.uk/~documents/route%3A/download/4072/",
@@ -13364,7 +13489,7 @@
   {
    "ods_code": "RX3",
    "papers_url": "https://www.tewv.nhs.uk/about/board/papers-previous-board-meetings/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.tewv.nhs.uk/wp-content/uploads/2026/10/Meeting-Book-Board-of-Directors-public-FINAL.pdf",
@@ -13667,7 +13792,7 @@
   {
    "ods_code": "RX4",
    "papers_url": "https://www.cntw.nhs.uk/about-us/trust/our-board-and-governors",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.cntw.nhs.uk/download_file/235c7ed4-28bf-41bc-86a9-950e531faaed/258",
@@ -13715,7 +13840,7 @@
   {
    "ods_code": "RXC",
    "papers_url": "https://www.esht.nhs.uk/about-us/trust-board/meetings-in-public/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.esht.nhs.uk/wp-content/uploads/2026/10/20-October-2026--Trust-Board-meeting-in-public.pdf",
@@ -13753,7 +13878,7 @@
   {
    "ods_code": "RXG",
    "papers_url": "https://www.southwestyorkshire.nhs.uk/about-us-2/how-were-run/our-trust-board/meeting-papers/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.southwestyorkshire.nhs.uk/wp-content/uploads/2018/09/Guidance-for-reserving-matters-to-a-private-session-of-Trust-Board-APPROVED-BY-TB-30.01.18.pdf",
@@ -15139,6 +15264,26 @@
      "url": "https://www.southwestyorkshire.nhs.uk/wp-content/uploads/2026/12/Approved-Trust-Board-Public-Minutes-27.10.26-1.pdf",
      "title": "",
      "first_seen": "2026-12-08T20:24:46Z"
+    },
+    {
+     "url": "wp-content/uploads/2026/11/Trust-Board-01.12.26-v2.pdf",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "2026/10/Public-agenda-and-papers-27.10.26.pdf",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "2026/12/Approved-Trust-Board-Public-Minutes-27.10.26-1.pdf",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "(+ 2026 Jan-Sep papers/minutes)",
+     "title": "",
+     "first_seen": "2026-12-17T17:31:12Z"
     }
    ],
    "notes": "Baselined 2026-11-10T13:00:00Z (run-20261110-113740) from no_forward_schedule prescan - not alerted (baseline only)."
@@ -15146,7 +15291,7 @@
   {
    "ods_code": "RXN",
    "papers_url": "https://www.lancsteachinghospitals.nhs.uk/board-meetings-and-papers",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.lancsteachinghospitals.nhs.uk/resources/download/wwl-6ab67a43da0216.74454615",
@@ -15349,7 +15494,7 @@
   {
    "ods_code": "RY8",
    "papers_url": "https://dchs.nhs.uk/about-us/our-board",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://dchs.nhs.uk/download_file/view/23243/243",
@@ -15652,7 +15797,7 @@
   {
    "ods_code": "RWH",
    "papers_url": "https://www.enherts-tr.nhs.uk/about/board/board-meetings/",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.enherts-tr.nhs.uk/wp-content/uploads/2025/11/1-Final-Copy-of-Copy-of-Progress-PSII-actions-3rd-sept.pdf",
@@ -15807,6 +15952,26 @@
      "title": "",
      "first_seen": "2026-12-14T12:30:58Z",
      "baseline_only": true
+    },
+    {
+     "url": "https://www.enherts-tr.nhs.uk/gp-professionals/publications/patient-safety-incident-investigation-psii-report-into-closure-of-bedford-renal-unit-in-february-2024/",
+     "title": "Following a presentation at both public and private Trust Board on Wednesday 15 January, full findings from a recent Patient Safety Incident Investigation (PSII) report into the temporary closure of Bedford Renal Unit in February 2024 have been published.",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "https://www.enherts-tr.nhs.uk/gp-professionals/publications/board-papers-january-2025/",
+     "title": "January 2025",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "https://www.enherts-tr.nhs.uk/gp-professionals/publications/board-meeting-july-2023/",
+     "title": "July 2023",
+     "first_seen": "2026-12-17T17:31:12Z"
+    },
+    {
+     "url": "https://www.enherts-tr.nhs.uk/gp-professionals/publications/board-meeting-january-2023/",
+     "title": "January 2023",
+     "first_seen": "2026-12-17T17:31:12Z"
     }
    ],
    "notes": "[2026-11-16] Added to watchlist: page reads fine via Playwright but only ever shows one next meeting, which lapsed 11 Nov 2026 with no roll-forward yet. No future-dated meeting in state."
@@ -15814,7 +15979,7 @@
   {
    "ods_code": "RWY",
    "papers_url": "https://www.cht.nhs.uk/publications/board-of-directors-meeting-dates-and-papers",
-   "last_checked": "2026-12-14T12:30:58Z",
+   "last_checked": "2026-12-17T17:31:12Z",
    "known_files": [
     {
      "url": "https://www.cht.nhs.uk/fileadmin/site_setup/contentUploads/About_us/Publications/BoardPapers/2026/Combined_-_Public_Board_of_Directors_-_Thursday_15_January_2026_WEBSITE.pdf",
@@ -16674,14 +16839,19 @@
      "title": "",
      "first_seen": "2026-12-14T12:30:58Z",
      "baseline_only": true
+    },
+    {
+     "url": "https://www.cht.nhs.uk/publications/annual-reports-and-annual-general-meeting",
+     "title": "Annual Reports and Annual Members' Meeting",
+     "first_seen": "2026-12-17T17:31:12Z"
     }
    ],
    "notes": "[2026-11-16] Added to watchlist: page reads fine via Playwright but only ever shows one next meeting, which lapsed 12 Nov 2026 with no roll-forward yet. No future-dated meeting in state (last pack was for 12 Nov, status papers_found)."
   }
  ],
- "_last_updated": "2026-11-16T11:05:00Z",
+ "_last_updated": "2026-12-17T17:31:12Z",
  "_last_poll": {
-  "at": "2026-11-16T11:05:00Z",
-  "run_id": "run-20261116-105038"
+  "at": "2026-12-17T17:31:12Z",
+  "run_id": "run-20261217-171724"
  }
 }

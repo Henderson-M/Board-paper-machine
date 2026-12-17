@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSJ//Board paper machine//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:QWO-2027-03-23@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:West Yorkshire ICB — ICB Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.westyorkshire.icb.nhs.uk/meetings/integrated-care-board
+URL:https://www.westyorkshire.icb.nhs.uk/meetings/integrated-care-board
+END:VEVENT
+BEGIN:VEVENT
+UID:TAH-2027-01-27@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Sheffield Health and Social Care NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+URL:https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+END:VEVENT
+BEGIN:VEVENT
+UID:TAH-2027-03-31@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Sheffield Health and Social Care NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+URL:https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+END:VEVENT
+BEGIN:VEVENT
+UID:TAH-2027-05-26@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Sheffield Health and Social Care NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+URL:https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+END:VEVENT
+BEGIN:VEVENT
+UID:TAH-2027-07-28@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Sheffield Health and Social Care NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+URL:https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+END:VEVENT
+BEGIN:VEVENT
+UID:TAH-2027-09-29@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Sheffield Health and Social Care NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+URL:https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+END:VEVENT
+BEGIN:VEVENT
+UID:TAH-2027-11-24@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Sheffield Health and Social Care NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+URL:https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+END:VEVENT
+BEGIN:VEVENT
+UID:TAH-2028-01-26@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Sheffield Health and Social Care NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+URL:https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+END:VEVENT
+BEGIN:VEVENT
+UID:TAH-2028-03-29@board-paper-machine.hsj
+DTSTAMP:20261217T173146Z
+DTSTART;VALUE=DATE:20280329
+DTEND;VALUE=DATE:20280330
+SUMMARY:Sheffield Health and Social Care NHS Foundation Trust — Board meeting
+DESCRIPTION:Detected by Board paper machine. Source: https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+URL:https://www.sheffieldpartnership.nhs.uk/about-us/board-directors
+END:VEVENT
+END:VCALENDAR
