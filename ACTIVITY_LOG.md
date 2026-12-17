@@ -1,3 +1,9 @@
+## 2026-12-17: 17 Dec sweep sent - 9/9 emails
+
+Henry approved the send. The pre-send check found no meeting already alerted on GitHub (0/0 with origin).
+`send_batch.py` sent all 9 emails with no failures: 6 dates, 2 papers (EMAS 22 Dec to Annabelle and Alison) and the
+run report. Stamped from the ok rows only: 34 date, 1 papers.
+
 ## 2026-12-17: Full sweep - 1 pack summary, 34 new dates, nothing sent
 
 Henry asked for a run on Thu 17 Dec. Fetched origin first (0/0). `prescan.py` resolved 152 of 239 orgs; 56 more were

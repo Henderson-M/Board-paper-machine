@@ -1,0 +1,65 @@
+[
+ {
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[Board paper machine] 1 new meeting date(s) detected",
+  "id": "dates:alison",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "annabelle.collins@hsj.co.uk",
+  "subject": "[Board paper machine] 6 new meeting date(s) detected",
+  "id": "dates:annabelle",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "henry.anderson@hsj.co.uk",
+  "subject": "[Board paper machine] 9 new meeting date(s) detected",
+  "id": "dates:henry",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "james.illman@hsj.co.uk",
+  "subject": "[Board paper machine] 6 new meeting date(s) detected",
+  "id": "dates:james",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "matt.discombe@hsj.co.uk",
+  "subject": "[Board paper machine] 8 new meeting date(s) detected",
+  "id": "dates:matt-discombe",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "mimi.launder@hsj.co.uk",
+  "subject": "[Board paper machine] 4 new meeting date(s) detected",
+  "id": "dates:mimi",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "annabelle.collins@hsj.co.uk",
+  "subject": "[PAPERS] East Midlands Ambulance Service NHS Trust board \u2014 Tuesday 22 December 2026 \u2014 4 leads",
+  "id": "papers:RX9_2026-12-22:annabelle",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "alison.moore@hsj.co.uk",
+  "subject": "[PAPERS] East Midlands Ambulance Service NHS Trust board \u2014 Tuesday 22 December 2026 \u2014 4 leads",
+  "id": "papers:RX9_2026-12-22:alison",
+  "ok": true,
+  "err": ""
+ },
+ {
+  "to": "henry.anderson@hsj.co.uk",
+  "subject": "[Board paper machine] Run report \u2014 17 Dec 2026 \u2014 34 dates, 1 pack, 0 orgs need attention",
+  "id": "runreport:henry",
+  "ok": true,
+  "err": ""
+ }
+]
